@@ -1,0 +1,54 @@
+#!/usr/bin/env python
+"""ChEMBL 36: download chemreps, parse to RDKit binary chunks, draw the seeded 100k subsamples used in the paper.
+
+  python data/scripts/prepare_chembl.py --out data/chembl36 [--seeds 0 1]
+
+Source:  https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_36/chembl_36_chemreps.txt.gz
+Terms:   ChEMBL is licensed CC BY-SA 3.0 (attribution; share-alike): https://www.ebi.ac.uk/chembl/  (see also https://chembl.gitbook.io/chembl-interface-documentation/about)
+Expected SHA-256 of the file used in the paper: f9c2fa730ac5000da9b0c0d4033c99bfd8fe2b99950f19df1d842c6e73dd7cc4 (2,854,815 rows; 2,854,800 parse with RDKit 2026.03.6)
+Outputs: <out>/chunks/chunk_NNN.pkl (250k molecules each: (chembl_ids, RDKit-binary blobs)), <out>/chunks/subsample100k[_seedK]_idx.npy
+Subsamples: seed 0 = np.random.default_rng(0).choice(N, 100000, replace=False) (sorted); seed K>=1 = the same draw from the complement of seed 0
+(seed 1 = compiler statistics only, disjoint from the seed-0 evaluation sample). Both were checked against the archived index files."""
+import argparse, gzip, hashlib, os, pickle, sys, urllib.request
+import numpy as np
+
+URL = "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_36/chembl_36_chemreps.txt.gz"
+SHA = "f9c2fa730ac5000da9b0c0d4033c99bfd8fe2b99950f19df1d842c6e73dd7cc4"
+CH = 250_000
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 24), b""): h.update(b)
+    return h.hexdigest()
+
+def subsample(n, seed, k=100_000, exclude=None):
+    if seed == 0 or exclude is None: return np.sort(np.random.default_rng(seed).choice(n, k, replace=False))
+    rest = np.setdiff1d(np.arange(n), exclude); return np.sort(rest[np.random.default_rng(seed).choice(len(rest), k, replace=False)])
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--out", default="data/chembl36"); ap.add_argument("--seeds", type=int, nargs="*", default=[0, 1]); a = ap.parse_args()
+    from rdkit import Chem, RDLogger; RDLogger.DisableLog("rdApp.*")
+    print("ChEMBL terms: CC BY-SA 3.0, https://www.ebi.ac.uk/chembl/ ; cite the ChEMBL papers")
+    os.makedirs(a.out + "/chunks", exist_ok=True); gz = a.out + "/chembl_36_chemreps.txt.gz"
+    if not os.path.exists(gz): print("downloading", URL); urllib.request.urlretrieve(URL, gz)
+    got = sha256(gz); print("sha256", got); 
+    if got != SHA: sys.exit("checksum mismatch (expected %s): not the file used in the paper" % SHA)
+    ids, blobs, chunk, total, allids, fails = [], [], 0, 0, [], []
+    def flush():
+        nonlocal ids, blobs, chunk
+        if ids: pickle.dump((ids, blobs), open("%s/chunks/chunk_%03d.pkl" % (a.out, chunk), "wb"), protocol=4); chunk += 1; ids, blobs = [], []
+    with gzip.open(gz, "rt") as f:
+        hdr = f.readline().rstrip("\n").split("\t"); ci, si = hdr.index("chembl_id"), hdr.index("canonical_smiles")
+        for line in f:
+            p = line.rstrip("\n").split("\t"); total += 1; m = Chem.MolFromSmiles(p[si])
+            if m is None: fails.append(p[ci]); continue
+            ids.append(p[ci]); allids.append(p[ci]); blobs.append(m.ToBinary())
+            if len(ids) == CH: flush()
+    flush(); n = len(allids); print("rows", total, "parsed", n, "failed", len(fails))
+    s0 = subsample(n, 0); np.save(a.out + "/chunks/subsample100k_idx.npy", s0)
+    for s in a.seeds:
+        if s: np.save("%s/chunks/subsample100k_seed%d_idx.npy" % (a.out, s), subsample(n, s, exclude=s0))
+    open(a.out + "/chunks/chembl_ids_seed0.txt", "w").write("\n".join(allids[i] for i in s0) + "\n")
+
+if __name__ == "__main__": main()

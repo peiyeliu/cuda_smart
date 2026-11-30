@@ -1,0 +1,24 @@
+# Full environment + nvMolKit 0.7.0 (baseline comparisons; conda-forge, CUDA 12.9 build).
+name: cuda-smarts-baselines
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.10
+  - rdkit=2026.03.6
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=3.1.1
+  - matplotlib-base=3.11.2
+  - pytest=9.2.0
+  - pip
+  # build toolchain for the CPU engine (OpenMP) and the wheel build
+  - cmake>=3.24
+  - make
+  - cxx-compiler
+  - scikit-build-core>=0.10
+  - cuda-version=12.9
+  - cuda-nvcc=12.9.86
+  - cuda-cudart-dev=12.9.79
+  - cuda-cupti=12.9.79
+  - gxx_linux-64=14.4.0
+  - nvmolkit=0.7.0

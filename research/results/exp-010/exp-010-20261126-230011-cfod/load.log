@@ -1,0 +1,364 @@
+2026-11-26 23:00:15 |  23:00:15 up 10:50,  1 user,  load average: 0.44, 0.34, 3.94
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-26 23:05:15 |  23:05:15 up 10:55,  1 user,  load average: 21.85, 13.93, 8.88
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:10:15 |  23:10:15 up 11:00,  1 user,  load average: 22.03, 18.89, 12.42
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:15:16 |  23:15:16 up 11:05,  1 user,  load average: 22.10, 20.79, 15.04
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:20:16 |  23:20:16 up 11:10,  1 user,  load average: 22.07, 21.40, 16.89
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:25:16 |  23:25:16 up 11:15,  1 user,  load average: 20.02, 21.31, 18.14
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:30:16 |  23:30:16 up 11:20,  1 user,  load average: 21.63, 21.43, 19.09
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:35:17 |  23:35:17 up 11:25,  1 user,  load average: 20.70, 21.18, 19.64
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-26 23:40:17 |  23:40:17 up 11:30,  1 user,  load average: 20.79, 20.78, 19.90
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-26 23:45:17 |  23:45:17 up 11:35,  1 user,  load average: 20.25, 20.17, 19.90
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-26 23:50:18 |  23:50:18 up 11:40,  1 user,  load average: 20.97, 20.30, 19.99
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-26 23:55:18 |  23:55:18 up 11:45,  1 user,  load average: 21.40, 20.43, 20.11
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 00:00:18 |  00:00:18 up 11:50,  1 user,  load average: 20.94, 20.71, 20.33
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 00:05:18 |  00:05:18 up 11:55,  1 user,  load average: 20.90, 21.00, 20.56
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 00:10:19 |  00:10:19 up 12:00,  1 user,  load average: 21.33, 21.34, 20.85
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-27 00:15:19 |  00:15:19 up 12:05,  1 user,  load average: 22.16, 21.52, 21.06
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 00:20:19 |  00:20:19 up 12:10,  1 user,  load average: 20.32, 20.75, 20.86
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-27 00:25:19 |  00:25:19 up 12:15,  1 user,  load average: 21.80, 20.42, 20.60
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 18 GB RAM available
+
+2026-11-27 00:30:20 |  00:30:20 up 12:20,  1 user,  load average: 21.89, 21.00, 20.79
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 00:35:20 |  00:35:20 up 12:25,  1 user,  load average: 21.00, 20.97, 20.81
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 19 GB RAM available
+
+2026-11-27 00:40:20 |  00:40:20 up 12:30,  1 user,  load average: 24.44, 22.65, 21.52
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 23 GB RAM available
+
+2026-11-27 00:45:21 |  00:45:21 up 12:35,  1 user,  load average: 23.67, 22.55, 21.77
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 00:50:21 |  00:50:21 up 12:40,  1 user,  load average: 23.35, 22.55, 22.00
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 00:55:22 |  00:55:22 up 12:45,  1 user,  load average: 20.05, 21.61, 21.89
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:00:22 |  01:00:22 up 12:50,  1 user,  load average: 24.55, 23.52, 22.65
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:05:23 |  01:05:23 up 12:55,  1 user,  load average: 24.01, 23.05, 22.57
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:10:23 |  01:10:23 up 13:00,  1 user,  load average: 24.24, 22.71, 22.42
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:15:24 |  01:15:24 up 13:05,  1 user,  load average: 23.60, 22.06, 22.14
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:20:24 |  01:20:24 up 13:10,  1 user,  load average: 23.62, 22.38, 22.22
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:25:24 |  01:25:24 up 13:15,  1 user,  load average: 24.03, 22.62, 22.34
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:30:25 |  01:30:25 up 13:20,  1 user,  load average: 22.44, 22.26, 22.32
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:35:25 |  01:35:25 up 13:25,  1 user,  load average: 18.67, 20.95, 21.91
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:40:26 |  01:40:26 up 13:30,  1 user,  load average: 16.85, 21.45, 22.05
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 20 GB RAM available
+
+2026-11-27 01:45:26 |  01:45:26 up 13:35,  1 user,  load average: 21.75, 21.65, 22.02
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 01:50:26 |  01:50:26 up 13:40,  1 user,  load average: 21.13, 21.32, 21.77
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 01:55:26 |  01:55:26 up 13:45,  1 user,  load average: 22.10, 21.77, 21.85
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 02:00:27 |  02:00:27 up 13:50,  1 user,  load average: 21.77, 21.62, 21.77
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 02:05:27 |  02:05:27 up 13:55,  1 user,  load average: 20.22, 21.39, 21.68
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 02:10:27 |  02:10:27 up 14:00,  1 user,  load average: 22.01, 21.78, 21.77
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 02:15:28 |  02:15:28 up 14:05,  1 user,  load average: 21.49, 21.61, 21.71
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 02:20:28 |  02:20:28 up 14:10,  1 user,  load average: 18.73, 20.26, 21.20
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 02:25:28 |  02:25:28 up 14:15,  1 user,  load average: 19.23, 20.17, 20.96
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 02:30:28 |  02:30:28 up 14:20,  1 user,  load average: 20.32, 20.06, 20.69
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 02:35:29 |  02:35:29 up 14:25,  1 user,  load average: 19.66, 20.15, 20.59
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 02:40:29 |  02:40:29 up 14:30,  1 user,  load average: 20.45, 20.45, 20.59
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 02:45:29 |  02:45:29 up 14:35,  1 user,  load average: 21.42, 21.01, 20.82
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 02:50:29 |  02:50:29 up 14:40,  1 user,  load average: 20.81, 20.99, 20.87
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 02:55:30 |  02:55:30 up 14:45,  1 user,  load average: 22.38, 21.40, 21.06
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 03:00:30 |  03:00:30 up 14:50,  1 user,  load average: 20.50, 20.91, 20.97
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 03:05:30 |  03:05:30 up 14:55,  1 user,  load average: 17.68, 19.25, 20.31
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 03:10:30 |  03:10:30 up 15:00,  1 user,  load average: 21.41, 20.37, 20.50
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 18 GB RAM available
+
+2026-11-27 03:15:31 |  03:15:31 up 15:05,  1 user,  load average: 21.37, 20.99, 20.75
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-27 03:20:31 |  03:20:31 up 15:10,  1 user,  load average: 21.69, 21.05, 20.81
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 18 GB RAM available
+
+2026-11-27 03:25:31 |  03:25:31 up 15:15,  1 user,  load average: 21.86, 21.53, 21.10
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 03:30:31 |  03:30:31 up 15:20,  1 user,  load average: 20.46, 21.23, 21.12
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 03:35:32 |  03:35:32 up 15:25,  1 user,  load average: 22.00, 21.65, 21.34
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 03:40:32 |  03:40:32 up 15:30,  1 user,  load average: 21.36, 21.43, 21.33
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 03:45:32 |  03:45:32 up 15:35,  1 user,  load average: 22.02, 21.61, 21.43
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 03:50:32 |  03:50:32 up 15:40,  1 user,  load average: 21.93, 21.65, 21.50
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 03:55:33 |  03:55:33 up 15:45,  1 user,  load average: 21.30, 21.61, 21.54
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 04:00:33 |  04:00:33 up 15:50,  1 user,  load average: 20.07, 20.78, 21.23
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 04:05:33 |  04:05:33 up 15:55,  1 user,  load average: 19.04, 20.09, 20.87
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 04:10:33 |  04:10:33 up 16:00,  1 user,  load average: 21.43, 20.57, 20.83
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 04:15:34 |  04:15:34 up 16:05,  1 user,  load average: 21.05, 20.44, 20.69
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 04:20:34 |  04:20:34 up 16:10,  1 user,  load average: 20.00, 20.80, 20.83
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 04:25:34 |  04:25:34 up 16:15,  1 user,  load average: 22.00, 21.42, 21.09
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 04:30:35 |  04:30:35 up 16:20,  1 user,  load average: 21.13, 21.38, 21.18
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 04:35:35 |  04:35:35 up 16:25,  1 user,  load average: 21.38, 20.94, 21.01
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 04:40:35 |  04:40:35 up 16:30,  1 user,  load average: 18.03, 20.17, 20.74
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-27 04:45:35 |  04:45:35 up 16:35,  1 user,  load average: 18.84, 19.25, 20.23
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 18 GB RAM available
+
+2026-11-27 04:50:35 |  04:50:35 up 16:40,  1 user,  load average: 20.87, 20.29, 20.44
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 04:55:36 |  04:55:36 up 16:45,  1 user,  load average: 21.47, 20.62, 20.52
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 19 GB RAM available
+
+2026-11-27 05:00:36 |  05:00:36 up 16:50,  1 user,  load average: 22.47, 21.34, 20.81
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:05:36 |  05:05:36 up 16:55,  1 user,  load average: 21.79, 21.68, 21.12
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:10:37 |  05:10:37 up 17:00,  1 user,  load average: 22.30, 21.90, 21.37
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:15:37 |  05:15:37 up 17:05,  1 user,  load average: 22.26, 21.83, 21.46
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:20:37 |  05:20:37 up 17:10,  1 user,  load average: 20.67, 21.44, 21.41
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:25:37 |  05:25:37 up 17:15,  1 user,  load average: 22.02, 21.77, 21.57
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:30:38 |  05:30:38 up 17:20,  1 user,  load average: 21.75, 21.63, 21.56
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 05:35:38 |  05:35:38 up 17:25,  1 user,  load average: 21.31, 21.35, 21.48
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 05:40:38 |  05:40:38 up 17:30,  1 user,  load average: 20.59, 20.73, 21.18
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 14 GB RAM available
+
+2026-11-27 05:45:38 |  05:45:38 up 17:35,  1 user,  load average: 20.62, 20.06, 20.72
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 05:50:39 |  05:50:39 up 17:40,  1 user,  load average: 20.77, 20.33, 20.65
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 05:55:39 |  05:55:39 up 17:45,  1 user,  load average: 21.26, 20.64, 20.67
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 06:00:39 |  06:00:39 up 17:50,  1 user,  load average: 21.35, 21.14, 20.88
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 06:05:39 |  06:05:39 up 17:55,  1 user,  load average: 22.20, 21.54, 21.12
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 06:10:40 |  06:10:40 up 18:00,  1 user,  load average: 21.58, 20.95, 20.95
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 06:15:40 |  06:15:40 up 18:05,  1 user,  load average: 21.17, 20.79, 20.87
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 06:20:40 |  06:20:40 up 18:10,  1 user,  load average: 19.94, 20.23, 20.60
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 06:25:40 |  06:25:40 up 18:15,  1 user,  load average: 21.38, 20.29, 20.46
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 18 GB RAM available
+
+2026-11-27 06:30:41 |  06:30:41 up 18:20,  1 user,  load average: 18.74, 20.06, 20.38
+cuda_smart   job exp-010-20261126-230011-cfod [running] exit=- code=ed3d25c7c2+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-230011-cfod.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+

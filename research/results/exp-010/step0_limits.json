@@ -1,0 +1,198 @@
+{
+ "medchem": {
+  "n_patterns": 2458,
+  "n_unique": 2240,
+  "rdkit_patterns": 28,
+  "rdkit_reasons": {
+   "> 32 steps": 26,
+   "other compiler rejection": 1,
+   "bond stereo/direction": 1
+  },
+  "max_steps_supported": 49,
+  "n_over_max_steps": 26,
+  "sub_catalogs": 3,
+  "subs": [
+   {
+    "patterns": 1280,
+    "K": 181,
+    "R": 74,
+    "max_steps": 32,
+    "max_env_per_pattern": 63
+   },
+   {
+    "patterns": 850,
+    "K": 693,
+    "R": 607,
+    "max_steps": 29,
+    "max_env_per_pattern": 30
+   },
+   {
+    "patterns": 300,
+    "K": 558,
+    "R": 478,
+    "max_steps": 19,
+    "max_env_per_pattern": 26
+   }
+  ],
+  "limits": {
+   "KMAX": 1000,
+   "NMAX": 1280,
+   "BMAX": 1300,
+   "MAXSTEPS": 32
+  },
+  "compile_s": 7.34
+ },
+ "rdfilters_all": {
+  "n_patterns": 1251,
+  "n_unique": 1139,
+  "rdkit_patterns": 25,
+  "rdkit_reasons": {
+   "> 32 steps": 25
+  },
+  "max_steps_supported": 49,
+  "n_over_max_steps": 25,
+  "sub_catalogs": 1,
+  "subs": [
+   {
+    "patterns": 1226,
+    "K": 530,
+    "R": 337,
+    "max_steps": 32,
+    "max_env_per_pattern": 61
+   }
+  ],
+  "limits": {
+   "KMAX": 1000,
+   "NMAX": 1280,
+   "BMAX": 1300,
+   "MAXSTEPS": 32
+  },
+  "compile_s": 3.13
+ },
+ "rdfilters_default": {
+  "n_patterns": 91,
+  "n_unique": 91,
+  "rdkit_patterns": 0,
+  "rdkit_reasons": {},
+  "max_steps_supported": 19,
+  "n_over_max_steps": 0,
+  "sub_catalogs": 1,
+  "subs": [
+   {
+    "patterns": 91,
+    "K": 96,
+    "R": 26,
+    "max_steps": 19,
+    "max_env_per_pattern": 5
+   }
+  ],
+  "limits": {
+   "KMAX": 1000,
+   "NMAX": 1280,
+   "BMAX": 1300,
+   "MAXSTEPS": 32
+  },
+  "compile_s": 0.12
+ },
+ "klekota_roth": {
+  "n_patterns": 4860,
+  "n_unique": 4860,
+  "rdkit_patterns": 2,
+  "rdkit_reasons": {
+   "> 32 steps": 2
+  },
+  "max_steps_supported": 40,
+  "n_over_max_steps": 2,
+  "sub_catalogs": 4,
+  "subs": [
+   {
+    "patterns": 1280,
+    "K": 12,
+    "R": 0,
+    "max_steps": 31,
+    "max_env_per_pattern": 0
+   },
+   {
+    "patterns": 1280,
+    "K": 14,
+    "R": 0,
+    "max_steps": 32,
+    "max_env_per_pattern": 0
+   },
+   {
+    "patterns": 1280,
+    "K": 17,
+    "R": 0,
+    "max_steps": 31,
+    "max_env_per_pattern": 0
+   },
+   {
+    "patterns": 1018,
+    "K": 32,
+    "R": 0,
+    "max_steps": 28,
+    "max_env_per_pattern": 0
+   }
+  ],
+  "limits": {
+   "KMAX": 1000,
+   "NMAX": 1280,
+   "BMAX": 1300,
+   "MAXSTEPS": 32
+  },
+  "compile_s": 11.06
+ },
+ "fr": {
+  "n_patterns": 85,
+  "n_unique": 84,
+  "rdkit_patterns": 0,
+  "rdkit_reasons": {},
+  "max_steps_supported": 11,
+  "n_over_max_steps": 0,
+  "sub_catalogs": 1,
+  "subs": [
+   {
+    "patterns": 85,
+    "K": 109,
+    "R": 68,
+    "max_steps": 11,
+    "max_env_per_pattern": 9
+   }
+  ],
+  "limits": {
+   "KMAX": 1000,
+   "NMAX": 1280,
+   "BMAX": 1300,
+   "MAXSTEPS": 32
+  },
+  "compile_s": 0.06
+ },
+ "laggner": {
+  "n_patterns": 306,
+  "n_unique": 305,
+  "rdkit_patterns": 5,
+  "rdkit_reasons": {
+   "other compiler rejection": 3,
+   "bond stereo/direction": 2
+  },
+  "max_steps_supported": 8,
+  "n_over_max_steps": 0,
+  "sub_catalogs": 1,
+  "subs": [
+   {
+    "patterns": 301,
+    "K": 289,
+    "R": 170,
+    "max_steps": 8,
+    "max_env_per_pattern": 13
+   }
+  ],
+  "limits": {
+   "KMAX": 1000,
+   "NMAX": 1280,
+   "BMAX": 1300,
+   "MAXSTEPS": 32
+  },
+  "compile_s": 0.24
+ }
+}

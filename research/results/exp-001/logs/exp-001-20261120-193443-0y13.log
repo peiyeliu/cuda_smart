@@ -1,0 +1,343 @@
+[jobrunner] job exp-001-20261120-193443-0y13 start 2026-11-21T03:34:43+00:00 gpus=[0] cpus=8
+[jobrunner] code: 84f2f7af888b3e5bac14c9eb76774374e671be33 (uncommitted changes snapshotted, base e2fe054c496d) run dir <job-runs>/exp-001-20261120-193443-0y13
+[jobrunner] cmd: bash experiments/exp-001/e3_batch_sweep.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261120-193443-0y13
+E3sweep_raw_dfs_b1024: 100000 mols, 1127 patterns, load 4.5s
+rep 0 wall 30.74s clk_med 2557.5 min 172.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 4537.0
+[jobrunner gpu 19:35:44] 0, 64 %, 4537 MiB, 24463 MiB, 50.90
+rep 1 wall 28.47s clk_med 2542.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 4537.0
+rep 2 wall 31.73s clk_med 2572.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 4537.0
+[jobrunner gpu 19:36:44] 0, 61 %, 4537 MiB, 24463 MiB, 51.30
+rep 3 wall 30.90s clk_med 2610.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 4537.0
+rep 4 wall 31.39s clk_med 2512.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 4537.0
+[jobrunner gpu 19:37:44] 0, 73 %, 4537 MiB, 24463 MiB, 51.40
+rep 5 wall 30.58s clk_med 2591.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 4537.0
+median 30.901067630002217 cv 0.04181522443444389
+E3sweep_raw_dfs_b16384: 100000 mols, 1127 patterns, load 4.6s
+[jobrunner gpu 19:38:44] 0, 100 %, 23878 MiB, 24463 MiB, 51.70
+[jobrunner gpu 19:39:44] 0, 100 %, 23911 MiB, 24463 MiB, 52.60
+[jobrunner gpu 19:40:45] 0, 100 %, 23912 MiB, 24463 MiB, 52.80
+[jobrunner gpu 19:41:46] 0, 100 %, 23912 MiB, 24463 MiB, 53.10
+[jobrunner gpu 19:42:46] 0, 100 %, 23912 MiB, 24463 MiB, 53.20
+[jobrunner gpu 19:43:47] 0, 100 %, 23912 MiB, 24463 MiB, 53.50
+[jobrunner gpu 19:44:47] 0, 100 %, 23912 MiB, 24463 MiB, 53.70
+[jobrunner gpu 19:45:48] 0, 100 %, 23912 MiB, 24463 MiB, 53.90
+[jobrunner gpu 19:46:49] 0, 100 %, 23912 MiB, 24463 MiB, 54.00
+[jobrunner gpu 19:47:49] 0, 100 %, 23912 MiB, 24463 MiB, 54.20
+[jobrunner gpu 19:48:52] 0, 100 %, 23912 MiB, 24463 MiB, 54.30
+[jobrunner gpu 19:49:53] 0, 100 %, 23912 MiB, 24463 MiB, 54.70
+[jobrunner gpu 19:50:53] 0, 100 %, 23912 MiB, 24463 MiB, 54.60
+[jobrunner gpu 19:51:53] 0, 100 %, 23912 MiB, 24463 MiB, 54.50
+[jobrunner gpu 19:52:54] 0, 100 %, 23912 MiB, 24463 MiB, 54.20
+[jobrunner gpu 19:53:54] 0, 100 %, 23861 MiB, 24463 MiB, 54.00
+[jobrunner gpu 19:54:55] 0, 100 %, 23861 MiB, 24463 MiB, 53.80
+[jobrunner gpu 19:55:55] 0, 100 %, 23861 MiB, 24463 MiB, 53.40
+[jobrunner gpu 19:56:55] 0, 100 %, 23861 MiB, 24463 MiB, 53.20
+[jobrunner gpu 19:57:56] 0, 100 %, 23861 MiB, 24463 MiB, 53.10
+[jobrunner gpu 19:58:57] 0, 100 %, 23861 MiB, 24463 MiB, 52.90
+[jobrunner gpu 19:59:57] 0, 100 %, 23861 MiB, 24463 MiB, 53.10
+[jobrunner gpu 20:00:57] 0, 100 %, 23861 MiB, 24463 MiB, 53.40
+[jobrunner gpu 20:01:58] 0, 100 %, 23861 MiB, 24463 MiB, 53.50
+[jobrunner gpu 20:02:59] 0, 100 %, 23861 MiB, 24463 MiB, 53.70
+[jobrunner gpu 20:03:59] 0, 100 %, 23861 MiB, 24463 MiB, 54.00
+[jobrunner gpu 20:05:00] 0, 100 %, 23861 MiB, 24463 MiB, 54.10
+[jobrunner gpu 20:06:00] 0, 100 %, 23861 MiB, 24463 MiB, 54.20
+[jobrunner gpu 20:07:01] 0, 100 %, 23861 MiB, 24463 MiB, 54.20
+[jobrunner gpu 20:08:01] 0, 100 %, 23861 MiB, 24463 MiB, 54.40
+[jobrunner gpu 20:09:01] 0, 100 %, 23861 MiB, 24463 MiB, 54.70
+[jobrunner gpu 20:10:02] 0, 100 %, 23861 MiB, 24463 MiB, 54.30
+[jobrunner gpu 20:11:03] 0, 100 %, 23860 MiB, 24463 MiB, 54.20
+[jobrunner gpu 20:12:04] 0, 100 %, 23860 MiB, 24463 MiB, 53.90
+[jobrunner gpu 20:13:04] 0, 100 %, 23860 MiB, 24463 MiB, 53.50
+[jobrunner gpu 20:14:04] 0, 100 %, 23860 MiB, 24463 MiB, 53.40
+[jobrunner gpu 20:15:05] 0, 100 %, 23860 MiB, 24463 MiB, 53.20
+[jobrunner gpu 20:16:05] 0, 100 %, 23860 MiB, 24463 MiB, 53.10
+[jobrunner gpu 20:17:05] 0, 100 %, 23860 MiB, 24463 MiB, 53.00
+[jobrunner gpu 20:18:06] 0, 100 %, 23860 MiB, 24463 MiB, 53.10
+[jobrunner gpu 20:19:07] 0, 100 %, 23860 MiB, 24463 MiB, 53.40
+[jobrunner gpu 20:20:07] 0, 100 %, 23860 MiB, 24463 MiB, 53.50
+[jobrunner gpu 20:21:07] 0, 100 %, 23860 MiB, 24463 MiB, 53.70
+[jobrunner gpu 20:22:08] 0, 100 %, 23860 MiB, 24463 MiB, 53.90
+[jobrunner gpu 20:23:09] 0, 100 %, 23860 MiB, 24463 MiB, 54.00
+[jobrunner gpu 20:24:10] 0, 100 %, 23860 MiB, 24463 MiB, 54.00
+[jobrunner gpu 20:25:10] 0, 100 %, 23860 MiB, 24463 MiB, 54.20
+[jobrunner gpu 20:26:11] 0, 100 %, 23860 MiB, 24463 MiB, 54.20
+[jobrunner gpu 20:27:11] 0, 100 %, 23860 MiB, 24463 MiB, 54.40
+[jobrunner gpu 20:28:12] 0, 100 %, 23860 MiB, 24463 MiB, 54.50
+[jobrunner gpu 20:29:12] 0, 100 %, 23860 MiB, 24463 MiB, 54.30
+[jobrunner gpu 20:30:12] 0, 100 %, 23860 MiB, 24463 MiB, 54.00
+[jobrunner gpu 20:31:13] 0, 100 %, 23860 MiB, 24463 MiB, 53.70
+[jobrunner gpu 20:32:13] 0, 100 %, 23860 MiB, 24463 MiB, 53.50
+[jobrunner gpu 20:33:13] 0, 100 %, 23860 MiB, 24463 MiB, 53.00
+[jobrunner gpu 20:34:14] 0, 100 %, 23883 MiB, 24463 MiB, 51.80
+[jobrunner gpu 20:35:14] 0, 100 %, 23883 MiB, 24463 MiB, 52.90
+[jobrunner gpu 20:36:15] 0, 100 %, 23883 MiB, 24463 MiB, 52.80
+[jobrunner gpu 20:37:15] 0, 100 %, 23883 MiB, 24463 MiB, 53.00
+[jobrunner gpu 20:38:15] 0, 100 %, 23883 MiB, 24463 MiB, 53.20
+[jobrunner gpu 20:39:15] 0, 100 %, 23883 MiB, 24463 MiB, 53.40
+[jobrunner gpu 20:40:16] 0, 100 %, 23883 MiB, 24463 MiB, 53.50
+[jobrunner gpu 20:41:16] 0, 100 %, 23883 MiB, 24463 MiB, 53.50
+[jobrunner gpu 20:42:17] 0, 100 %, 23883 MiB, 24463 MiB, 53.80
+[jobrunner gpu 20:43:17] 0, 100 %, 23883 MiB, 24463 MiB, 53.90
+[jobrunner gpu 20:44:17] 0, 100 %, 23883 MiB, 24463 MiB, 54.10
+[jobrunner gpu 20:45:18] 0, 100 %, 23883 MiB, 24463 MiB, 54.20
+[jobrunner gpu 20:46:18] 0, 100 %, 23883 MiB, 24463 MiB, 54.30
+[jobrunner gpu 20:47:19] 0, 100 %, 23883 MiB, 24463 MiB, 54.30
+rep 0 wall 4212.91s clk_med 2820.0 min 0.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 23912.0
+[jobrunner gpu 20:48:19] 0, 3 %, 23928 MiB, 24463 MiB, 48.10
+[jobrunner gpu 20:49:19] 0, 100 %, 23928 MiB, 24463 MiB, 53.80
+[jobrunner gpu 20:50:19] 0, 100 %, 23928 MiB, 24463 MiB, 53.70
+[jobrunner gpu 20:51:19] 0, 100 %, 23928 MiB, 24463 MiB, 53.40
+[jobrunner gpu 20:52:19] 0, 100 %, 23928 MiB, 24463 MiB, 53.40
+[jobrunner gpu 20:53:19] 0, 100 %, 23910 MiB, 24463 MiB, 52.00
+[jobrunner gpu 20:54:19] 0, 100 %, 23910 MiB, 24463 MiB, 52.70
+[jobrunner gpu 20:55:20] 0, 100 %, 23910 MiB, 24463 MiB, 52.70
+[jobrunner gpu 20:56:21] 0, 100 %, 23910 MiB, 24463 MiB, 52.80
+[jobrunner gpu 20:57:21] 0, 100 %, 23910 MiB, 24463 MiB, 52.90
+[jobrunner gpu 20:58:21] 0, 100 %, 23910 MiB, 24463 MiB, 52.60
+[jobrunner gpu 20:59:21] 0, 100 %, 23910 MiB, 24463 MiB, 53.30
+[jobrunner gpu 21:00:22] 0, 100 %, 23910 MiB, 24463 MiB, 53.40
+[jobrunner gpu 21:01:22] 0, 100 %, 23910 MiB, 24463 MiB, 53.70
+[jobrunner gpu 21:02:23] 0, 100 %, 23910 MiB, 24463 MiB, 53.80
+[jobrunner gpu 21:03:24] 0, 100 %, 23910 MiB, 24463 MiB, 53.90
+[jobrunner gpu 21:04:25] 0, 100 %, 23910 MiB, 24463 MiB, 54.00
+[jobrunner gpu 21:05:25] 0, 100 %, 23910 MiB, 24463 MiB, 54.10
+rep 1 wall 1057.43s clk_med 2820.0 min 0.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 23928.0
+[jobrunner gpu 21:06:25] 0, 100 %, 23919 MiB, 24463 MiB, 53.00
+[jobrunner gpu 21:07:25] 0, 100 %, 23919 MiB, 24463 MiB, 53.60
+[jobrunner gpu 21:08:25] 0, 100 %, 23919 MiB, 24463 MiB, 53.50
+[jobrunner gpu 21:09:25] 0, 100 %, 23919 MiB, 24463 MiB, 54.10
+[jobrunner gpu 21:10:25] 0, 100 %, 23919 MiB, 24463 MiB, 54.00
+[jobrunner gpu 21:11:25] 0, 100 %, 23919 MiB, 24463 MiB, 53.50
+[jobrunner gpu 21:12:25] 0, 100 %, 23919 MiB, 24463 MiB, 53.50
+[jobrunner gpu 21:13:26] 0, 100 %, 23919 MiB, 24463 MiB, 53.20
+[jobrunner gpu 21:14:26] 0, 100 %, 23919 MiB, 24463 MiB, 52.90
+[jobrunner gpu 21:15:26] 0, 100 %, 23919 MiB, 24463 MiB, 53.00
+[jobrunner gpu 21:16:26] 0, 2 %, 6415 MiB, 24463 MiB, 47.90
+rep 2 wall 636.13s clk_med 2812.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 23919.0
+[jobrunner gpu 21:17:26] 0, 100 %, 23947 MiB, 24463 MiB, 52.10
+[jobrunner gpu 21:18:26] 0, 100 %, 23947 MiB, 24463 MiB, 52.30
+[jobrunner gpu 21:19:27] 0, 100 %, 23947 MiB, 24463 MiB, 52.70
+[jobrunner gpu 21:20:27] 0, 100 %, 23947 MiB, 24463 MiB, 51.50
+[jobrunner gpu 21:21:27] 0, 100 %, 23947 MiB, 24463 MiB, 54.00
+[jobrunner gpu 21:22:27] 0, 100 %, 23947 MiB, 24463 MiB, 53.20
+[jobrunner gpu 21:23:27] 0, 100 %, 23947 MiB, 24463 MiB, 53.40
+[jobrunner gpu 21:24:27] 0, 100 %, 23947 MiB, 24463 MiB, 53.50
+[jobrunner gpu 21:25:27] 0, 100 %, 23947 MiB, 24463 MiB, 53.60
+rep 3 wall 578.81s clk_med 2790.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 23947.0
+[jobrunner gpu 21:26:27] 0, 100 %, 23947 MiB, 24463 MiB, 52.50
+[jobrunner gpu 21:27:27] 0, 100 %, 23947 MiB, 24463 MiB, 53.50
+[jobrunner gpu 21:28:28] 0, 100 %, 23947 MiB, 24463 MiB, 53.10
+[jobrunner gpu 21:29:28] 0, 100 %, 23947 MiB, 24463 MiB, 53.60
+[jobrunner gpu 21:30:28] 0, 100 %, 23947 MiB, 24463 MiB, 52.70
+[jobrunner gpu 21:31:28] 0, 100 %, 23947 MiB, 24463 MiB, 53.50
+[jobrunner gpu 21:32:28] 0, 100 %, 23947 MiB, 24463 MiB, 53.70
+[jobrunner gpu 21:33:28] 0, 100 %, 23947 MiB, 24463 MiB, 53.80
+[jobrunner gpu 21:34:28] 0, 100 %, 23947 MiB, 24463 MiB, 53.90
+[jobrunner gpu 21:35:29] 0, 100 %, 23947 MiB, 24463 MiB, 53.90
+rep 4 wall 590.71s clk_med 2805.0 min 0.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 23947.0
+[jobrunner gpu 21:36:29] 0, 100 %, 23947 MiB, 24463 MiB, 52.20
+rep 5 wall 41.51s clk_med 2482.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 23947.0
+median 590.7108353690055 cv 0.6213626264491935
+E3sweep_raw_dfs_b131072: 100000 mols, 1127 patterns, load 4.7s
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 119, in main
+    if a.mode == 'raw': run_raw(mols, qs, a.algo, a.batch, a.chunk, hits)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 82, in run_raw
+    r = hasSubstructMatch(mols[s:s + chunk], qs, cfg)
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substructure.py", line 277, in hasSubstructMatch
+    return _hasSubstructMatch(targets, queries, config._as_native())
+RuntimeError: Encountered CUDA error 2: out of memory
+FAILED raw dfs 131072
+E3sweep_raw_dfs_b1048576: 100000 mols, 1127 patterns, load 4.1s
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 119, in main
+    if a.mode == 'raw': run_raw(mols, qs, a.algo, a.batch, a.chunk, hits)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 82, in run_raw
+    r = hasSubstructMatch(mols[s:s + chunk], qs, cfg)
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substructure.py", line 277, in hasSubstructMatch
+    return _hasSubstructMatch(targets, queries, config._as_native())
+RuntimeError: Encountered CUDA error 2: out of memory
+FAILED raw dfs 1048576
+E3sweep_raw_gsi_b1024: 100000 mols, 1127 patterns, load 4.7s
+[jobrunner gpu 21:37:29] 0, 0 %, 395 MiB, 24463 MiB, 45.50
+rep 0 wall 37.08s clk_med 2538.5 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 5355.0
+rep 1 wall 35.58s clk_med 2516.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 5355.0
+[jobrunner gpu 21:38:29] 0, 76 %, 5355 MiB, 24463 MiB, 50.00
+rep 2 wall 36.61s clk_med 2535.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 5355.0
+[jobrunner gpu 21:39:29] 0, 79 %, 5355 MiB, 24463 MiB, 51.80
+rep 3 wall 36.32s clk_med 2527.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 5355.0
+rep 4 wall 37.85s clk_med 2542.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 5355.0
+[jobrunner gpu 21:40:29] 0, 89 %, 5307 MiB, 24463 MiB, 52.50
+rep 5 wall 36.15s clk_med 2505.0 min 180.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 5371.0
+median 36.32176116899791 cv 0.02306220910991991
+E3sweep_raw_gsi_b16384: 100000 mols, 1127 patterns, load 4.9s
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 119, in main
+    if a.mode == 'raw': run_raw(mols, qs, a.algo, a.batch, a.chunk, hits)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 82, in run_raw
+    r = hasSubstructMatch(mols[s:s + chunk], qs, cfg)
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substructure.py", line 277, in hasSubstructMatch
+    return _hasSubstructMatch(targets, queries, config._as_native())
+RuntimeError: Encountered CUDA error 2: out of memory
+FAILED raw gsi 16384
+E3sweep_raw_gsi_b131072: 100000 mols, 1127 patterns, load 4.4s
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 119, in main
+    if a.mode == 'raw': run_raw(mols, qs, a.algo, a.batch, a.chunk, hits)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 82, in run_raw
+    r = hasSubstructMatch(mols[s:s + chunk], qs, cfg)
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substructure.py", line 277, in hasSubstructMatch
+    return _hasSubstructMatch(targets, queries, config._as_native())
+RuntimeError: Encountered CUDA error 2: out of memory
+FAILED raw gsi 131072
+E3sweep_raw_gsi_b1048576: 100000 mols, 1127 patterns, load 4.8s
+[jobrunner gpu 21:41:29] 0, 0 %, 115 MiB, 24463 MiB, 42.00
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Bad CUDA return code: out of memory /home/conda/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work/src/utils/device_vector.h 100
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 119, in main
+    if a.mode == 'raw': run_raw(mols, qs, a.algo, a.batch, a.chunk, hits)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 82, in run_raw
+    r = hasSubstructMatch(mols[s:s + chunk], qs, cfg)
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substructure.py", line 277, in hasSubstructMatch
+    return _hasSubstructMatch(targets, queries, config._as_native())
+RuntimeError: Encountered CUDA error 2: out of memory
+FAILED raw gsi 1048576
+E3sweep_lib_dfs_b1024: 100000 mols, 1127 patterns, load 4.7s
+lib build 3.5s maxConcurrent=29
+rep 0 wall 7.42s clk_med 2321.0 min 1567.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 11786.0
+rep 1 wall 7.64s clk_med 2017.0 min 817.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 13674.0
+rep 2 wall 7.55s clk_med 1890.0 min 225.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 14826.0
+rep 3 wall 7.50s clk_med 1889.5 min 232.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 15370.0
+rep 4 wall 7.66s clk_med 2115.0 min 225.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 15370.0
+[jobrunner gpu 21:42:30] 0, 35 %, 15370 MiB, 24463 MiB, 47.60
+rep 5 wall 7.50s clk_med 1905.0 min 225.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 15370.0
+median 7.548683561006328 cv 0.009985569315222256
+E3sweep_lib_dfs_b16384: 100000 mols, 1127 patterns, load 4.8s
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 113, in main
+    lib.addMols(mols); lib.finalize(); build = time.time() - t0
+                       ~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substruct_library.py", line 134, in finalize
+    self._native.finalize()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Substructure library cannot fit one query below 85% of GPU memory
+FAILED lib dfs 16384
+E3sweep_lib_dfs_b131072: 100000 mols, 1127 patterns, load 4.5s
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 113, in main
+    lib.addMols(mols); lib.finalize(); build = time.time() - t0
+                       ~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substruct_library.py", line 134, in finalize
+    self._native.finalize()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Substructure library cannot fit one query below 85% of GPU memory
+FAILED lib dfs 131072
+E3sweep_lib_dfs_b1048576: 100000 mols, 1127 patterns, load 4.6s
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 113, in main
+    lib.addMols(mols); lib.finalize(); build = time.time() - t0
+                       ~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substruct_library.py", line 134, in finalize
+    self._native.finalize()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Substructure library cannot fit one query below 85% of GPU memory
+FAILED lib dfs 1048576
+E3sweep_lib_gsi_b1024: 100000 mols, 1127 patterns, load 4.9s
+lib build 3.8s maxConcurrent=15
+rep 0 wall 9.20s clk_med 2055.0 min 1140.0 thr ['0x0000000000000004'] mem 13342.0
+[jobrunner gpu 21:43:30] 0, 55 %, 13342 MiB, 24463 MiB, 48.00
+rep 1 wall 9.39s clk_med 1830.0 min 225.0 thr ['0x0000000000000004'] mem 13342.0
+rep 2 wall 9.35s clk_med 1920.0 min 232.0 thr ['0x0000000000000004'] mem 14430.0
+rep 3 wall 9.32s clk_med 1890.0 min 232.0 thr ['0x0000000000000004'] mem 14430.0
+rep 4 wall 9.33s clk_med 1837.5 min 225.0 thr ['0x0000000000000004'] mem 14430.0
+rep 5 wall 9.32s clk_med 1882.0 min 232.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 14430.0
+median 9.333440087997587 cv 0.0029758802091304
+E3sweep_lib_gsi_b16384: 100000 mols, 1127 patterns, load 4.6s
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 113, in main
+    lib.addMols(mols); lib.finalize(); build = time.time() - t0
+                       ~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substruct_library.py", line 134, in finalize
+    self._native.finalize()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Substructure library cannot fit one query below 85% of GPU memory
+[jobrunner gpu 21:44:30] 0, 0 %, 594 MiB, 24463 MiB, 43.10
+FAILED lib gsi 16384
+E3sweep_lib_gsi_b131072: 100000 mols, 1127 patterns, load 4.1s
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 113, in main
+    lib.addMols(mols); lib.finalize(); build = time.time() - t0
+                       ~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substruct_library.py", line 134, in finalize
+    self._native.finalize()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Substructure library cannot fit one query below 85% of GPU memory
+FAILED lib gsi 131072
+E3sweep_lib_gsi_b1048576: 100000 mols, 1127 patterns, load 4.2s
+Traceback (most recent call last):
+  File "<repo>/experiments/exp-001/nv_bench.py", line 143, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/experiments/exp-001/nv_bench.py", line 113, in main
+    lib.addMols(mols); lib.finalize(); build = time.time() - t0
+                       ~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/substruct_library.py", line 134, in finalize
+    self._native.finalize()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Substructure library cannot fit one query below 85% of GPU memory
+FAILED lib gsi 1048576
+[jobrunner] job exp-001-20261120-193443-0y13 exit code 0 at 2026-11-21T05:44:53+00:00

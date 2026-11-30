@@ -1,0 +1,297 @@
+{
+ "1155": {
+  "patterns": 1155,
+  "supported": 1155,
+  "steps_gt32": 0,
+  "K_bits": 552,
+  "R_env": 366,
+  "compile_whole_s": 1.3150634765625,
+  "whole": {
+   "n_sub": 1,
+   "bits_sum": 918,
+   "bits_whole": 918,
+   "overhead": 1.0,
+   "k_max": 552,
+   "part_sizes": [
+    1155
+   ],
+   "part_K": [
+    552
+   ],
+   "part_R": [
+    366
+   ]
+  },
+  "naive": {
+   "n_sub": 1,
+   "bits_sum": 918,
+   "bits_whole": 918,
+   "overhead": 1.0,
+   "k_max": 552,
+   "compile_s": 0.9239749908447266,
+   "part_sizes": [
+    1155
+   ],
+   "part_K": [
+    552
+   ],
+   "part_R": [
+    366
+   ]
+  },
+  "grouped": {
+   "n_sub": 1,
+   "bits_sum": 918,
+   "bits_whole": 918,
+   "overhead": 1.0,
+   "k_max": 552,
+   "compile_s": 0.9925670623779297,
+   "part_sizes": [
+    1155
+   ],
+   "part_K": [
+    552
+   ],
+   "part_R": [
+    366
+   ]
+  }
+ },
+ "2000": {
+  "patterns": 2000,
+  "supported": 2000,
+  "steps_gt32": 1,
+  "K_bits": 670,
+  "R_env": 431,
+  "compile_whole_s": 1.7815587520599365,
+  "naive": {
+   "n_sub": 2,
+   "bits_sum": 1205,
+   "bits_whole": 1101,
+   "overhead": 1.0944595821980019,
+   "k_max": 579,
+   "compile_s": 1.324491262435913,
+   "part_sizes": [
+    1280,
+    719
+   ],
+   "part_K": [
+    579,
+    169
+   ],
+   "part_R": [
+    383,
+    74
+   ]
+  },
+  "grouped": {
+   "n_sub": 2,
+   "bits_sum": 1141,
+   "bits_whole": 1101,
+   "overhead": 1.036330608537693,
+   "k_max": 602,
+   "compile_s": 1.4581892490386963,
+   "part_sizes": [
+    1280,
+    719
+   ],
+   "part_K": [
+    108,
+    602
+   ],
+   "part_R": [
+    63,
+    368
+   ]
+  }
+ },
+ "3000": {
+  "patterns": 3000,
+  "supported": 2999,
+  "steps_gt32": 2,
+  "K_bits": 776,
+  "R_env": 485,
+  "compile_whole_s": 1.7900846004486084,
+  "naive": {
+   "n_sub": 3,
+   "bits_sum": 1502,
+   "bits_whole": 1261,
+   "overhead": 1.1911181601903251,
+   "k_max": 579,
+   "compile_s": 1.8319668769836426,
+   "part_sizes": [
+    1280,
+    1280,
+    437
+   ],
+   "part_K": [
+    579,
+    244,
+    137
+   ],
+   "part_R": [
+    383,
+    109,
+    50
+   ]
+  },
+  "grouped": {
+   "n_sub": 3,
+   "bits_sum": 1369,
+   "bits_whole": 1261,
+   "overhead": 1.085646312450436,
+   "k_max": 628,
+   "compile_s": 2.1919353008270264,
+   "part_sizes": [
+    1280,
+    1280,
+    437
+   ],
+   "part_K": [
+    100,
+    153,
+    628
+   ],
+   "part_R": [
+    63,
+    41,
+    384
+   ]
+  }
+ },
+ "5000": {
+  "patterns": 5000,
+  "supported": 4996,
+  "steps_gt32": 2,
+  "K_bits": 892,
+  "R_env": 564,
+  "compile_whole_s": 2.9882707595825195,
+  "naive": {
+   "n_sub": 4,
+   "bits_sum": 1967,
+   "bits_whole": 1456,
+   "overhead": 1.3509615384615385,
+   "k_max": 579,
+   "compile_s": 3.0471396446228027,
+   "part_sizes": [
+    1280,
+    1280,
+    1280,
+    1154
+   ],
+   "part_K": [
+    579,
+    244,
+    236,
+    213
+   ],
+   "part_R": [
+    383,
+    109,
+    109,
+    94
+   ]
+  },
+  "grouped": {
+   "n_sub": 4,
+   "bits_sum": 1560,
+   "bits_whole": 1456,
+   "overhead": 1.0714285714285714,
+   "k_max": 807,
+   "compile_s": 3.9933319091796875,
+   "part_sizes": [
+    1280,
+    1280,
+    1280,
+    1154
+   ],
+   "part_K": [
+    99,
+    27,
+    50,
+    807
+   ],
+   "part_R": [
+    63,
+    28,
+    13,
+    473
+   ]
+  }
+ },
+ "7605": {
+  "patterns": 7605,
+  "supported": 7597,
+  "steps_gt32": 2,
+  "K_bits": 1056,
+  "R_env": 684,
+  "compile_whole_s": 4.527350664138794,
+  "naive": {
+   "n_sub": 6,
+   "bits_sum": 2761,
+   "bits_whole": 1740,
+   "overhead": 1.5867816091954023,
+   "k_max": 579,
+   "compile_s": 4.602996826171875,
+   "part_sizes": [
+    1280,
+    1280,
+    1280,
+    1280,
+    1280,
+    1195
+   ],
+   "part_K": [
+    579,
+    244,
+    236,
+    225,
+    273,
+    259
+   ],
+   "part_R": [
+    383,
+    109,
+    109,
+    98,
+    124,
+    122
+   ]
+  },
+  "grouped": {
+   "n_sub": 7,
+   "bits_sum": 1921,
+   "bits_whole": 1740,
+   "overhead": 1.104022988505747,
+   "k_max": 791,
+   "compile_s": 6.646054744720459,
+   "part_sizes": [
+    1280,
+    1280,
+    1280,
+    1280,
+    1280,
+    1093,
+    102
+   ],
+   "part_K": [
+    95,
+    48,
+    27,
+    38,
+    60,
+    791,
+    159
+   ],
+   "part_R": [
+    63,
+    21,
+    28,
+    13,
+    15,
+    509,
+    54
+   ]
+  }
+ }
+}

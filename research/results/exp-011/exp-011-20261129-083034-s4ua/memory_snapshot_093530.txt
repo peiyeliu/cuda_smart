@@ -1,0 +1,50 @@
+Sun Nov 29 09:35:33 PST 2026
+               total        used        free      shared  buff/cache   available
+Mem:           31820       31808         161          75         209          11
+Swap:           8192        8191           0
+    PID    PPID   RSS    VSZ     TIME STAT ELAPSED COMMAND
+1780876 1766408 3569280 82624564 00:09:07 Sl   290 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780897 1780876 1571536 3163924 00:00:56 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780898 1780876 1545564 3165876 00:00:56 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780899 1780876 1544144 3171628 00:00:58 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780900 1780876 1539524 3158304 00:00:54 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780905 1780876 1533576 3178672 00:00:34 D     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780906 1780876 1519936 3077416 00:00:47 R     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780896 1780876 1515560 3162372 00:00:54 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780895 1780876 1496996 3151056 00:00:54 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780903 1780876 1493688 3075348 00:00:56 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780893 1780876 1491156 3151516 00:00:53 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780901 1780876 1420548 3083544 00:00:53 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780904 1780876 1416672 3166168 00:00:56 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780894 1780876 1349604 3049824 00:00:51 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780914 1780876 1332920 3113396 00:00:26 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780908 1780876 1276964 3230224 00:00:28 R     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780902 1780876 1245952 3019444 00:00:50 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780913 1780876 1236620 2972628 00:00:24 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780912 1780876 1088204 3041776 00:00:25 S     288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780907 1780876 895076 3338348 00:00:31 D      288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780909 1780876 224976 2874852 00:00:23 S      288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780910 1780876 207744 2797412 00:00:22 S      288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1780911 1780876 118176 2808852 00:00:22 S      288 <conda>/envs/cs_v5/bin/python <job-runs>/exp-011-20261129-083034-s4ua/experiments/exp-011/harness_arm.py --workload w1b --arm G_new -
+1766408 1766405  5960 170012 00:02:05 Sl      4024 <conda>/envs/cs_v5/bin/python experiments/exp-011/harness_session.py --session X1a --config experiments/exp-011/step0_config.json --out <home>/repository/
+== 1780876
+VmRSS:	 3569280 kB
+RssAnon:	 3557952 kB
+RssFile:	    3648 kB
+RssShmem:	    7680 kB
+VmSwap:	  348672 kB
+Threads:	31
+== 1780897
+VmRSS:	 1571536 kB
+RssAnon:	 1568080 kB
+RssFile:	    3456 kB
+RssShmem:	       0 kB
+VmSwap:	  100608 kB
+Threads:	1
+== 1780906
+VmRSS:	 1519936 kB
+RssAnon:	 1516864 kB
+RssFile:	    3072 kB
+RssShmem:	       0 kB
+VmSwap:	   65856 kB
+Threads:	1

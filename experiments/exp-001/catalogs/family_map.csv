@@ -1,0 +1,1586 @@
+family,entry_idx,description,pattern_id
+PAINS_A,0,ene_six_het_A(483),0
+PAINS_A,1,hzone_phenol_A(479),1
+PAINS_A,2,anil_di_alk_A(478),2
+PAINS_A,3,indol_3yl_alk(461),3
+PAINS_A,4,quinone_A(370),4
+PAINS_A,5,azo_A(324),5
+PAINS_A,6,imine_one_A(321),6
+PAINS_A,7,mannich_A(296),7
+PAINS_A,8,anil_di_alk_B(251),8
+PAINS_A,9,anil_di_alk_C(246),9
+PAINS_A,10,ene_rhod_A(235),10
+PAINS_A,11,hzone_phenol_B(215),11
+PAINS_A,12,ene_five_het_A(201),12
+PAINS_A,13,anil_di_alk_D(198),13
+PAINS_A,14,imine_one_isatin(189),14
+PAINS_A,15,anil_di_alk_E(186),15
+PAINS_B,0,thiaz_ene_A(128),16
+PAINS_B,1,pyrrole_A(118),17
+PAINS_B,2,catechol_A(92),18
+PAINS_B,3,ene_five_het_B(90),19
+PAINS_B,4,imine_one_fives(89),20
+PAINS_B,5,ene_five_het_C(85),21
+PAINS_B,6,hzone_pipzn(79),22
+PAINS_B,7,keto_keto_beta_A(68),23
+PAINS_B,8,hzone_pyrrol(64),24
+PAINS_B,9,ene_one_ene_A(57),25
+PAINS_B,10,cyano_ene_amine_A(56),26
+PAINS_B,11,ene_five_one_A(55),27
+PAINS_B,12,cyano_pyridone_A(54),28
+PAINS_B,13,anil_alk_ene(51),29
+PAINS_B,14,amino_acridine_A(46),30
+PAINS_B,15,ene_five_het_D(46),31
+PAINS_B,16,thiophene_amino_Aa(45),32
+PAINS_B,17,ene_five_het_E(44),33
+PAINS_B,18,sulfonamide_A(43),34
+PAINS_B,19,thio_ketone(43),35
+PAINS_B,20,sulfonamide_B(41),36
+PAINS_B,21,anil_no_alk(40),37
+PAINS_B,22,thiophene_amino_Ab(40),38
+PAINS_B,23,het_pyridiniums_A(39),39
+PAINS_B,24,anthranil_one_A(38),40
+PAINS_B,25,cyano_imine_A(37),41
+PAINS_B,26,diazox_sulfon_A(36),42
+PAINS_B,27,hzone_anil_di_alk(35),43
+PAINS_B,28,rhod_sat_A(33),44
+PAINS_B,29,hzone_enamin(30),45
+PAINS_B,30,pyrrole_B(29),46
+PAINS_B,31,thiophene_hydroxy(28),47
+PAINS_B,32,cyano_pyridone_B(27),48
+PAINS_B,33,imine_one_sixes(27),49
+PAINS_B,34,dyes5A(27),50
+PAINS_B,35,naphth_amino_A(25),51
+PAINS_B,36,naphth_amino_B(25),52
+PAINS_B,37,ene_one_ester(24),53
+PAINS_B,38,thio_dibenzo(23),54
+PAINS_B,39,cyano_cyano_A(23),55
+PAINS_B,40,hzone_acyl_naphthol(22),56
+PAINS_B,41,het_65_A(21),57
+PAINS_B,42,imidazole_A(19),58
+PAINS_B,43,ene_cyano_A(19),59
+PAINS_B,44,anthranil_acid_A(19),60
+PAINS_B,45,dyes3A(19),61
+PAINS_B,46,dhp_bis_amino_CN(19),62
+PAINS_B,47,het_6_tetrazine(18),63
+PAINS_B,48,ene_one_hal(17),64
+PAINS_B,49,cyano_imine_B(17),65
+PAINS_B,50,thiaz_ene_B(17),66
+PAINS_B,51,ene_rhod_B(16),67
+PAINS_B,52,thio_carbonate_A(15),68
+PAINS_B,53,anil_di_alk_furan_A(15),69
+PAINS_B,54,ene_five_het_F(15),70
+PAINS_C,0,anil_di_alk_F(14),71
+PAINS_C,1,hzone_anil(14),72
+PAINS_C,2,het_5_pyrazole_OH(14),73
+PAINS_C,3,het_thio_666_A(13),74
+PAINS_C,4,styrene_A(13),75
+PAINS_C,5,ene_rhod_C(13),76
+PAINS_C,6,dhp_amino_CN_A(13),77
+PAINS_C,7,cyano_imine_C(12),78
+PAINS_C,8,thio_urea_A(12),79
+PAINS_C,9,thiophene_amino_B(12),80
+PAINS_C,10,keto_keto_beta_B(12),81
+PAINS_C,11,keto_phenone_A(11),82
+PAINS_C,12,cyano_pyridone_C(11),83
+PAINS_C,13,thiaz_ene_C(11),84
+PAINS_C,14,hzone_thiophene_A(11),85
+PAINS_C,15,ene_quin_methide(10),86
+PAINS_C,16,het_thio_676_A(10),87
+PAINS_C,17,ene_five_het_G(10),88
+PAINS_C,18,acyl_het_A(9),89
+PAINS_C,19,anil_di_alk_G(9),90
+PAINS_C,20,dhp_keto_A(9),91
+PAINS_C,21,thio_urea_B(9),92
+PAINS_C,22,anil_alk_bim(9),93
+PAINS_C,23,imine_imine_A(9),94
+PAINS_C,24,thio_urea_C(9),95
+PAINS_C,25,imine_one_fives_B(9),96
+PAINS_C,26,dhp_amino_CN_B(9),97
+PAINS_C,27,anil_OC_no_alk_A(8),98
+PAINS_C,28,het_thio_66_one(8),99
+PAINS_C,29,styrene_B(8),100
+PAINS_C,30,het_thio_5_A(8),101
+PAINS_C,31,anil_di_alk_ene_A(8),102
+PAINS_C,32,ene_rhod_D(8),103
+PAINS_C,33,ene_rhod_E(8),104
+PAINS_C,34,anil_OH_alk_A(8),105
+PAINS_C,35,pyrrole_C(8),106
+PAINS_C,36,thio_urea_D(8),107
+PAINS_C,37,thiaz_ene_D(8),108
+PAINS_C,38,ene_rhod_F(8),109
+PAINS_C,39,thiaz_ene_E(8),110
+PAINS_C,40,het_65_B(7),111
+PAINS_C,41,keto_keto_beta_C(7),112
+PAINS_C,42,het_66_A(7),113
+PAINS_C,43,thio_urea_E(7),114
+PAINS_C,44,thiophene_amino_C(7),115
+PAINS_C,45,hzone_phenone(7),116
+PAINS_C,46,ene_rhod_G(7),117
+PAINS_C,47,ene_cyano_B(7),118
+PAINS_C,48,dhp_amino_CN_C(7),119
+PAINS_C,49,het_5_A(7),120
+PAINS_C,50,ene_five_het_H(6),121
+PAINS_C,51,thio_amide_A(6),122
+PAINS_C,52,ene_cyano_C(6),123
+PAINS_C,53,hzone_furan_A(6),124
+PAINS_C,54,anil_di_alk_H(6),125
+PAINS_C,55,het_65_C(6),126
+PAINS_C,56,thio_urea_F(6),127
+PAINS_C,57,ene_five_het_I(6),128
+PAINS_C,58,keto_keto_gamma(5),129
+PAINS_C,59,quinone_B(5),130
+PAINS_C,60,het_6_pyridone_OH(5),131
+PAINS_C,61,hzone_naphth_A(5),132
+PAINS_C,62,thio_ester_A(5),133
+PAINS_C,63,ene_misc_A(5),134
+PAINS_C,64,cyano_pyridone_D(5),135
+PAINS_C,65,het_65_Db(5),136
+PAINS_C,66,het_666_A(5),137
+PAINS_C,67,diazox_sulfon_B(5),138
+PAINS_C,68,anil_NH_alk_A(5),139
+PAINS_C,69,sulfonamide_C(5),140
+PAINS_C,70,het_thio_N_55(5),141
+PAINS_C,71,keto_keto_beta_D(5),142
+PAINS_C,72,ene_rhod_H(5),143
+PAINS_C,73,imine_ene_A(5),144
+PAINS_C,74,het_thio_656a(5),145
+PAINS_C,75,pyrrole_D(5),146
+PAINS_C,76,pyrrole_E(5),147
+PAINS_C,77,thio_urea_G(5),148
+PAINS_C,78,anisol_A(5),149
+PAINS_C,79,pyrrole_F(5),150
+PAINS_C,80,dhp_amino_CN_D(5),151
+PAINS_C,81,thiazole_amine_A(4),152
+PAINS_C,82,het_6_imidate_A(4),153
+PAINS_C,83,anil_OC_no_alk_B(4),154
+PAINS_C,84,styrene_C(4),155
+PAINS_C,85,azulene(4),156
+PAINS_C,86,furan_acid_A(4),157
+PAINS_C,87,cyano_pyridone_E(4),158
+PAINS_C,88,anil_alk_thio(4),159
+PAINS_C,89,anil_di_alk_I(4),160
+PAINS_C,90,het_thio_6_furan(4),161
+PAINS_C,91,anil_di_alk_ene_B(4),162
+PAINS_C,92,imine_one_B(4),163
+PAINS_C,93,anil_OC_alk_A(4),164
+PAINS_C,94,ene_five_het_J(4),165
+PAINS_C,95,pyrrole_G(4),166
+PAINS_C,96,ene_five_het_K(4),167
+PAINS_C,97,cyano_ene_amine_B(4),168
+PAINS_C,98,thio_ester_B(4),169
+PAINS_C,99,ene_five_het_L(4),170
+PAINS_C,100,hzone_thiophene_B(4),171
+PAINS_C,101,dhp_amino_CN_E(4),172
+PAINS_C,102,het_5_B(4),173
+PAINS_C,103,imine_imine_B(3),174
+PAINS_C,104,thiazole_amine_B(3),175
+PAINS_C,105,imine_ene_one_A(3),176
+PAINS_C,106,diazox_A(3),177
+PAINS_C,107,ene_one_A(3),178
+PAINS_C,108,anil_OC_no_alk_C(3),179
+PAINS_C,109,thiazol_SC_A(3),180
+PAINS_C,110,het_666_B(3),181
+PAINS_C,111,furan_A(3),182
+PAINS_C,112,colchicine_A(3),183
+PAINS_C,113,thiophene_C(3),184
+PAINS_C,114,anil_OC_alk_B(3),185
+PAINS_C,115,het_thio_66_A(3),186
+PAINS_C,116,rhod_sat_B(3),187
+PAINS_C,117,ene_rhod_I(3),188
+PAINS_C,118,keto_thiophene(3),189
+PAINS_C,119,imine_imine_C(3),190
+PAINS_C,120,het_65_pyridone_A(3),191
+PAINS_C,121,thiazole_amine_C(3),192
+PAINS_C,122,het_thio_pyr_A(3),193
+PAINS_C,123,melamine_A(3),194
+PAINS_C,124,anil_NH_alk_B(3),195
+PAINS_C,125,rhod_sat_C(3),196
+PAINS_C,126,thiophene_amino_D(3),197
+PAINS_C,127,anil_OC_alk_C(3),198
+PAINS_C,128,het_thio_65_A(3),199
+PAINS_C,129,het_thio_656b(3),200
+PAINS_C,130,thiazole_amine_D(3),201
+PAINS_C,131,thio_urea_H(3),202
+PAINS_C,132,cyano_pyridone_F(3),203
+PAINS_C,133,rhod_sat_D(3),204
+PAINS_C,134,ene_rhod_J(3),205
+PAINS_C,135,imine_phenol_A(3),206
+PAINS_C,136,thio_carbonate_B(3),207
+PAINS_C,137,het_thio_N_5A(3),208
+PAINS_C,138,het_thio_N_65A(3),209
+PAINS_C,139,anil_di_alk_J(3),210
+PAINS_C,140,pyrrole_H(3),211
+PAINS_C,141,ene_cyano_D(3),212
+PAINS_C,142,cyano_cyano_B(3),213
+PAINS_C,143,ene_five_het_M(3),214
+PAINS_C,144,cyano_ene_amine_C(3),215
+PAINS_C,145,thio_urea_I(3),216
+PAINS_C,146,dhp_amino_CN_F(3),217
+PAINS_C,147,anthranil_acid_B(3),218
+PAINS_C,148,diazox_B(3),219
+PAINS_C,149,thio_aldehyd_A(3),220
+PAINS_C,150,thio_amide_B(2),221
+PAINS_C,151,imidazole_B(2),222
+PAINS_C,152,thiazole_amine_E(2),223
+PAINS_C,153,thiazole_amine_F(2),224
+PAINS_C,154,thio_ester_C(2),225
+PAINS_C,155,ene_one_B(2),226
+PAINS_C,156,quinone_C(2),227
+PAINS_C,157,keto_naphthol_A(2),228
+PAINS_C,158,thio_amide_C(2),229
+PAINS_C,159,phthalimide_misc(2),230
+PAINS_C,160,sulfonamide_D(2),231
+PAINS_C,161,anil_NH_alk_C(2),232
+PAINS_C,162,het_65_E(2),233
+PAINS_C,163,hzide_naphth(2),234
+PAINS_C,164,anisol_B(2),235
+PAINS_C,165,thio_carbam_ene(2),236
+PAINS_C,166,thio_amide_D(2),237
+PAINS_C,167,het_65_Da(2),238
+PAINS_C,168,thiophene_D(2),239
+PAINS_C,169,het_thio_6_ene(2),240
+PAINS_C,170,cyano_keto_A(2),241
+PAINS_C,171,anthranil_acid_C(2),242
+PAINS_C,172,naphth_amino_C(2),243
+PAINS_C,173,naphth_amino_D(2),244
+PAINS_C,174,thiazole_amine_G(2),245
+PAINS_C,175,het_66_B(2),246
+PAINS_C,176,coumarin_A(2),247
+PAINS_C,177,anthranil_acid_D(2),248
+PAINS_C,178,het_66_C(2),249
+PAINS_C,179,thiophene_amino_E(2),250
+PAINS_C,180,het_6666_A(2),251
+PAINS_C,181,sulfonamide_E(2),252
+PAINS_C,182,anil_di_alk_K(2),253
+PAINS_C,183,het_5_C(2),254
+PAINS_C,184,ene_six_het_B(2),255
+PAINS_C,185,steroid_A(2),256
+PAINS_C,186,het_565_A(2),257
+PAINS_C,187,thio_imine_ium(2),258
+PAINS_C,188,anthranil_acid_E(2),259
+PAINS_C,189,hzone_furan_B(2),260
+PAINS_C,190,thiophene_E(2),261
+PAINS_C,191,ene_misc_B(2),262
+PAINS_C,192,het_thio_5_B(2),263
+PAINS_C,193,thiophene_amino_F(2),264
+PAINS_C,194,anil_OC_alk_D(2),265
+PAINS_C,195,tert_butyl_A(2),266
+PAINS_C,196,thio_urea_J(2),267
+PAINS_C,197,het_thio_65_B(2),268
+PAINS_C,198,coumarin_B(2),269
+PAINS_C,199,thio_urea_K(2),270
+PAINS_C,200,thiophene_amino_G(2),271
+PAINS_C,201,anil_NH_alk_D(2),272
+PAINS_C,202,het_thio_5_C(2),273
+PAINS_C,203,thio_keto_het(2),274
+PAINS_C,204,het_thio_N_5B(2),275
+PAINS_C,205,quinone_D(2),276
+PAINS_C,206,anil_di_alk_furan_B(2),277
+PAINS_C,207,ene_six_het_C(2),278
+PAINS_C,208,het_55_A(2),279
+PAINS_C,209,het_thio_65_C(2),280
+PAINS_C,210,hydroquin_A(2),281
+PAINS_C,211,anthranil_acid_F(2),282
+PAINS_C,212,pyrrole_I(2),283
+PAINS_C,213,thiophene_amino_H(2),284
+PAINS_C,214,imine_one_fives_C(2),285
+PAINS_C,215,keto_phenone_zone_A(2),286
+PAINS_C,216,dyes7A(2),287
+PAINS_C,217,het_pyridiniums_B(2),288
+PAINS_C,218,het_5_D(2),289
+PAINS_C,219,thiazole_amine_H(1),290
+PAINS_C,220,thiazole_amine_I(1),291
+PAINS_C,221,het_thio_N_5C(1),292
+PAINS_C,222,sulfonamide_F(1),293
+PAINS_C,223,thiazole_amine_J(1),294
+PAINS_C,224,het_65_F(1),295
+PAINS_C,225,keto_keto_beta_E(1),296
+PAINS_C,226,ene_five_one_B(1),297
+PAINS_C,227,keto_keto_beta_zone(1),298
+PAINS_C,228,thio_urea_L(1),299
+PAINS_C,229,het_thio_urea_ene(1),300
+PAINS_C,230,cyano_amino_het_A(1),301
+PAINS_C,231,tetrazole_hzide(1),302
+PAINS_C,232,imine_naphthol_A(1),303
+PAINS_C,233,misc_anisole_A(1),304
+PAINS_C,234,het_thio_665(1),305
+PAINS_C,235,anil_di_alk_L(1),306
+PAINS_C,236,colchicine_B(1),307
+PAINS_C,237,misc_aminoacid_A(1),308
+PAINS_C,238,imidazole_amino_A(1),309
+PAINS_C,239,phenol_sulfite_A(1),310
+PAINS_C,240,het_66_D(1),311
+PAINS_C,241,misc_anisole_B(1),312
+PAINS_C,242,tetrazole_A(1),313
+PAINS_C,243,het_65_G(1),314
+PAINS_C,244,misc_trityl_A(1),315
+PAINS_C,245,misc_pyridine_OC(1),316
+PAINS_C,246,het_6_hydropyridone(1),317
+PAINS_C,247,misc_stilbene(1),318
+PAINS_C,248,misc_imidazole(1),319
+PAINS_C,249,anil_NH_no_alk_A(1),320
+PAINS_C,250,het_6_imidate_B(1),321
+PAINS_C,251,anil_alk_B(1),322
+PAINS_C,252,styrene_anil_A(1),323
+PAINS_C,253,misc_aminal_acid(1),324
+PAINS_C,254,anil_no_alk_D(1),325
+PAINS_C,255,anil_alk_C(1),326
+PAINS_C,256,misc_anisole_C(1),327
+PAINS_C,257,het_465_misc(1),328
+PAINS_C,258,anthranil_acid_G(1),329
+PAINS_C,259,anil_di_alk_M(1),330
+PAINS_C,260,anthranil_acid_H(1),331
+PAINS_C,261,thio_urea_M(1),332
+PAINS_C,262,thiazole_amine_K(1),333
+PAINS_C,263,het_thio_5_imine_A(1),334
+PAINS_C,264,thio_amide_E(1),335
+PAINS_C,265,het_thio_676_B(1),336
+PAINS_C,266,sulfonamide_G(1),337
+PAINS_C,267,thio_thiomorph_Z(1),338
+PAINS_C,268,naphth_ene_one_A(1),339
+PAINS_C,269,naphth_ene_one_B(1),340
+PAINS_C,270,amino_acridine_A(1),341
+PAINS_C,271,keto_phenone_B(1),342
+PAINS_C,272,hzone_acid_A(1),343
+PAINS_C,273,sulfonamide_H(1),344
+PAINS_C,274,het_565_indole(1),345
+PAINS_C,275,pyrrole_J(1),346
+PAINS_C,276,pyrazole_amino_B(1),347
+PAINS_C,277,pyrrole_K(1),348
+PAINS_C,278,anthranil_acid_I(1),349
+PAINS_C,279,thio_amide_F(1),350
+PAINS_C,280,ene_one_C(1),351
+PAINS_C,281,het_65_H(1),352
+PAINS_C,282,cyano_imine_D(1),353
+PAINS_C,283,cyano_misc_A(1),354
+PAINS_C,284,ene_misc_C(1),355
+PAINS_C,285,het_66_E(1),356
+PAINS_C,286,keto_keto_beta_F(1),357
+PAINS_C,287,misc_naphthimidazole(1),358
+PAINS_C,288,naphth_ene_one_C(1),359
+PAINS_C,289,keto_phenone_C(1),360
+PAINS_C,290,coumarin_C(1),361
+PAINS_C,291,thio_est_cyano_A(1),362
+PAINS_C,292,het_65_imidazole(1),363
+PAINS_C,293,anthranil_acid_J(1),364
+PAINS_C,294,colchicine_het(1),365
+PAINS_C,295,ene_misc_D(1),366
+PAINS_C,296,indole_3yl_alk_B(1),367
+PAINS_C,297,anil_OH_no_alk_A(1),368
+PAINS_C,298,thiazole_amine_L(1),369
+PAINS_C,299,pyrazole_amino_A(1),370
+PAINS_C,300,het_thio_N_5D(1),371
+PAINS_C,301,anil_alk_indane(1),372
+PAINS_C,302,anil_di_alk_N(1),373
+PAINS_C,303,het_666_C(1),374
+PAINS_C,304,ene_one_D(1),375
+PAINS_C,305,anil_di_alk_indol(1),376
+PAINS_C,306,anil_no_alk_indol_A(1),377
+PAINS_C,307,dhp_amino_CN_G(1),378
+PAINS_C,308,anil_di_alk_dhp(1),379
+PAINS_C,309,anthranil_amide_A(1),380
+PAINS_C,310,hzone_anthran_Z(1),381
+PAINS_C,311,ene_one_amide_A(1),382
+PAINS_C,312,het_76_A(1),383
+PAINS_C,313,thio_urea_N(1),384
+PAINS_C,314,anil_di_alk_coum(1),385
+PAINS_C,315,ene_one_amide_B(1),386
+PAINS_C,316,het_thio_656c(1),387
+PAINS_C,317,het_5_ene(1),388
+PAINS_C,318,thio_imide_A(1),389
+PAINS_C,319,dhp_amidine_A(1),390
+PAINS_C,320,thio_urea_O(1),391
+PAINS_C,321,anil_di_alk_O(1),392
+PAINS_C,322,thio_urea_P(1),393
+PAINS_C,323,het_pyraz_misc(1),394
+PAINS_C,324,diazox_C(1),395
+PAINS_C,325,diazox_D(1),396
+PAINS_C,326,misc_cyclopropane(1),397
+PAINS_C,327,imine_ene_one_B(1),398
+PAINS_C,328,coumarin_D(1),399
+PAINS_C,329,misc_furan_A(1),400
+PAINS_C,330,rhod_sat_E(1),401
+PAINS_C,331,rhod_sat_imine_A(1),402
+PAINS_C,332,rhod_sat_F(1),403
+PAINS_C,333,het_thio_5_imine_B(1),404
+PAINS_C,334,het_thio_5_imine_C(1),405
+PAINS_C,335,ene_five_het_N(1),406
+PAINS_C,336,thio_carbam_A(1),407
+PAINS_C,337,misc_anilide_A(1),408
+PAINS_C,338,misc_anilide_B(1),409
+PAINS_C,339,mannich_B(1),410
+PAINS_C,340,mannich_catechol_A(1),411
+PAINS_C,341,anil_alk_D(1),412
+PAINS_C,342,het_65_I(1),413
+PAINS_C,343,misc_urea_A(1),414
+PAINS_C,344,imidazole_C(1),415
+PAINS_C,345,styrene_imidazole_A(1),416
+PAINS_C,346,thiazole_amine_M(1),417
+PAINS_C,347,misc_pyrrole_thiaz(1),418
+PAINS_C,348,pyrrole_L(1),419
+PAINS_C,349,het_thio_65_D(1),420
+PAINS_C,350,ene_misc_E(1),421
+PAINS_C,351,thio_cyano_A(1),422
+PAINS_C,352,cyano_amino_het_B(1),423
+PAINS_C,353,cyano_pyridone_G(1),424
+PAINS_C,354,het_65_J(1),425
+PAINS_C,355,ene_one_yne_A(1),426
+PAINS_C,356,anil_OH_no_alk_B(1),427
+PAINS_C,357,hzone_acyl_misc_A(1),428
+PAINS_C,358,thiophene_F(1),429
+PAINS_C,359,anil_OC_alk_E(1),430
+PAINS_C,360,anil_OC_alk_F(1),431
+PAINS_C,361,het_65_K(1),432
+PAINS_C,362,het_65_L(1),433
+PAINS_C,363,coumarin_E(1),434
+PAINS_C,364,coumarin_F(1),435
+PAINS_C,365,coumarin_G(1),436
+PAINS_C,366,coumarin_H(1),437
+PAINS_C,367,het_thio_67_A(1),438
+PAINS_C,368,sulfonamide_I(1),439
+PAINS_C,369,het_65_mannich(1),440
+PAINS_C,370,anil_alk_A(1),441
+PAINS_C,371,het_5_inium(1),442
+PAINS_C,372,anil_di_alk_P(1),443
+PAINS_C,373,thio_urea_Q(1),444
+PAINS_C,374,thio_pyridine_A(1),445
+PAINS_C,375,melamine_B(1),446
+PAINS_C,376,misc_phthal_thio_N(1),447
+PAINS_C,377,hzone_acyl_misc_B(1),448
+PAINS_C,378,tert_butyl_B(1),449
+PAINS_C,379,diazox_E(1),450
+PAINS_C,380,anil_NH_no_alk_B(1),451
+PAINS_C,381,anil_no_alk_A(1),452
+PAINS_C,382,anil_no_alk_B(1),453
+PAINS_C,383,thio_ene_amine_A(1),454
+PAINS_C,384,het_55_B(1),455
+PAINS_C,385,cyanamide_A(1),456
+PAINS_C,386,ene_one_one_A(1),457
+PAINS_C,387,ene_six_het_D(1),458
+PAINS_C,388,ene_cyano_E(1),459
+PAINS_C,389,ene_cyano_F(1),460
+PAINS_C,390,hzone_furan_C(1),461
+PAINS_C,391,anil_no_alk_C(1),462
+PAINS_C,392,hzone_acid_D(1),463
+PAINS_C,393,hzone_furan_E(1),464
+PAINS_C,394,het_6_pyridone_NH2(1),465
+PAINS_C,395,imine_one_fives_D(1),466
+PAINS_C,396,pyrrole_M(1),467
+PAINS_C,397,pyrrole_N(1),468
+PAINS_C,398,pyrrole_O(1),469
+PAINS_C,399,ene_cyano_G(1),470
+PAINS_C,400,sulfonamide_J(1),471
+PAINS_C,401,misc_pyrrole_benz(1),472
+PAINS_C,402,thio_urea_R(1),473
+PAINS_C,403,ene_one_one_B(1),474
+PAINS_C,404,dhp_amino_CN_H(1),475
+PAINS_C,405,het_66_anisole(1),476
+PAINS_C,406,thiazole_amine_N(1),477
+PAINS_C,407,het_pyridiniums_C(1),478
+PAINS_C,408,het_5_E(1),479
+BRENK,0,>_2_ester_groups,480
+BRENK,1,2-halo_pyridine,481
+BRENK,2,acid_halide,482
+BRENK,3,acyclic_C=C-O,483
+BRENK,4,acyl_cyanide,484
+BRENK,5,acyl_hydrazine,485
+BRENK,6,aldehyde,486
+BRENK,7,Aliphatic_long_chain,487
+BRENK,8,alkyl_halide,488
+BRENK,9,amidotetrazole,489
+BRENK,10,aniline,490
+BRENK,11,azepane,491
+BRENK,12,Azido_group,492
+BRENK,13,Azo_group,493
+BRENK,14,azocane,494
+BRENK,15,benzidine,495
+BRENK,16,beta-keto/anhydride,496
+BRENK,17,biotin_analogue,497
+BRENK,18,Carbo_cation/anion,498
+BRENK,19,catechol,499
+BRENK,20,charged_oxygen_or_sulfur_atoms,500
+BRENK,21,chinone_1,501
+BRENK,22,chinone_2,502
+BRENK,23,conjugated_nitrile_group,503
+BRENK,24,crown_ether,504
+BRENK,25,cumarine,505
+BRENK,26,cyanamide,506
+BRENK,27,cyanate_/aminonitrile_/thiocyanate,507
+BRENK,28,cyanohydrins,508
+BRENK,29,cycloheptane_1,509
+BRENK,30,cycloheptane_2,510
+BRENK,31,cyclooctane_1,511
+BRENK,32,cyclooctane_2,512
+BRENK,33,diaminobenzene_1,513
+BRENK,34,diaminobenzene_2,514
+BRENK,35,diaminobenzene_3,515
+BRENK,36,diazo_group,516
+BRENK,37,diketo_group,517
+BRENK,38,disulphide,518
+BRENK,39,enamine,519
+BRENK,40,ester_of_HOBT,520
+BRENK,41,four_member_lactones,521
+BRENK,42,halogenated_ring_1,522
+BRENK,43,halogenated_ring_2,523
+BRENK,44,heavy_metal,524
+BRENK,45,het-C-het_not_in_ring,525
+BRENK,46,hydantoin,526
+BRENK,47,hydrazine,527
+BRENK,48,hydroquinone,528
+BRENK,49,hydroxamic_acid,529
+BRENK,50,imine_1,530
+BRENK,51,imine_2,531
+BRENK,52,iodine,532
+BRENK,53,isocyanate,533
+BRENK,54,isolated_alkene,534
+BRENK,55,ketene,535
+BRENK,56,"methylidene-1,3-dithiole",536
+BRENK,57,Michael_acceptor_1,537
+BRENK,58,Michael_acceptor_2,538
+BRENK,59,Michael_acceptor_3,539
+BRENK,60,Michael_acceptor_4,540
+BRENK,61,Michael_acceptor_5,541
+BRENK,62,N_oxide,542
+BRENK,63,"N-acyl-2-amino-5-mercapto-1,3,4-_thiadiazole",543
+BRENK,64,N-C-halo,544
+BRENK,65,N-halo,545
+BRENK,66,N-hydroxyl_pyridine,546
+BRENK,67,nitro_group,547
+BRENK,68,N-nitroso,548
+BRENK,69,oxime_1,549
+BRENK,70,oxime_2,550
+BRENK,71,Oxygen-nitrogen_single_bond,551
+BRENK,72,Perfluorinated_chain,552
+BRENK,73,peroxide,553
+BRENK,74,phenol_ester,554
+BRENK,75,phenyl_carbonate,555
+BRENK,76,phosphor,556
+BRENK,77,phthalimide,557
+BRENK,78,Polycyclic_aromatic_hydrocarbon_1,558
+BRENK,79,Polycyclic_aromatic_hydrocarbon_2,559
+BRENK,80,Polycyclic_aromatic_hydrocarbon_3,560
+BRENK,81,polyene,561
+BRENK,82,quaternary_nitrogen_1,562
+BRENK,83,quaternary_nitrogen_2,563
+BRENK,84,quaternary_nitrogen_3,564
+BRENK,85,saponine_derivative,565
+BRENK,86,silicon_halogen,566
+BRENK,87,stilbene,567
+BRENK,88,sulfinic_acid,568
+BRENK,89,Sulfonic_acid_1,569
+BRENK,90,Sulfonic_acid_2,570
+BRENK,91,sulfonyl_cyanide,571
+BRENK,92,sulfur_oxygen_single_bond,572
+BRENK,93,sulphate,573
+BRENK,94,sulphur_nitrogen_single_bond,574
+BRENK,95,Thiobenzothiazole_1,575
+BRENK,96,thiobenzothiazole_2,576
+BRENK,97,Thiocarbonyl_group,577
+BRENK,98,thioester,578
+BRENK,99,thiol_1,579
+BRENK,100,thiol_2,580
+BRENK,101,Three-membered_heterocycle,581
+BRENK,102,triflate,582
+BRENK,103,triphenyl_methyl-silyl,583
+BRENK,104,triple_bond,584
+NIH,0,2halo_pyrazine_3EWG,585
+NIH,1,2halo_pyrazine_5EWG,586
+NIH,2,2halo_pyridazine_3EWG,587
+NIH,3,2halo_pyridazine_5EWG,588
+NIH,4,2halo_pyridine_3EWG,589
+NIH,5,2halo_pyridine_5EWG,590
+NIH,6,2halo_pyrimidine_5EWG,591
+NIH,7,3halo_pyridazine_2EWG,592
+NIH,8,3halo_pyridazine_4EWG,593
+NIH,9,4_pyridone_3_5_EWG,594
+NIH,10,4halo_pyridine_3EWG,595
+NIH,11,4halo_pyrimidine_2_6EWG,596
+NIH,12,4halo_pyrimidine_5EWG,597
+NIH,13,CH2_S#O_3_ring,598
+NIH,14,HOBT_ester,599
+NIH,15,NO_phosphonate,600
+NIH,16,acrylate,601
+NIH,17,activated_4mem_ring,602
+NIH,18,activated_S#O_3_ring,603
+NIH,19,activated_acetylene,604
+NIH,20,activated_diazo,605
+NIH,21,activated_vinyl_ester,606
+NIH,22,activated_vinyl_sulfonate,607
+NIH,23,acyclic_imide,608
+NIH,24,acyl_123_triazole,609
+NIH,25,acyl_134_triazole,610
+NIH,26,acyl_activated_NO,611
+NIH,27,acyl_cyanide,612
+NIH,28,acyl_imidazole,613
+NIH,29,acyl_pyrazole,614
+NIH,30,aldehyde,615
+NIH,31,alpha_dicarbonyl,616
+NIH,32,alpha_halo_EWG,617
+NIH,33,alpha_halo_amine,618
+NIH,34,alpha_halo_carbonyl,619
+NIH,35,alpha_halo_heteroatom,620
+NIH,36,alpha_halo_heteroatom_tert,621
+NIH,37,anhydride,622
+NIH,38,aryl_phosphonate,623
+NIH,39,aryl_thiocarbonyl,624
+NIH,40,azide,625
+NIH,41,aziridine_diazirine,626
+NIH,42,azo_amino,627
+NIH,43,azo_aryl,628
+NIH,44,azo_filter1,629
+NIH,45,azo_filter2,630
+NIH,46,azo_filter3,631
+NIH,47,azo_filter4,632
+NIH,48,bad_boron,633
+NIH,49,bad_cations,634
+NIH,50,benzidine_like,635
+NIH,51,beta_lactone,636
+NIH,52,betalactam,637
+NIH,53,betalactam_EWG,638
+NIH,54,bis_activated_aryl_ester,639
+NIH,55,bis_keto_olefin,640
+NIH,56,boron_warhead,641
+NIH,57,branched_polycyclic_aromatic,642
+NIH,58,carbodiimide_iso#thio#cyanate,643
+NIH,59,carbonyl_halide,644
+NIH,60,contains_metal,645
+NIH,61,crown_ether,646
+NIH,62,cyano_phosphonate,647
+NIH,63,cyanohydrin,648
+NIH,64,diamino_sulfide,649
+NIH,65,diazo_carbonyl,650
+NIH,66,diazonium,651
+NIH,67,dicarbonyl_sulfonamide,652
+NIH,68,disulfide_acyclic,653
+NIH,69,disulfonyliminoquinone,654
+NIH,70,double_trouble_warhead,655
+NIH,71,flavanoid,656
+NIH,72,four_nitriles,657
+NIH,73,gte_10_carbon_sb_chain,658
+NIH,74,gte_2_N_quats,659
+NIH,75,gte_2_free_phos,660
+NIH,76,gte_2_sulfonic_acid,661
+NIH,77,gte_3_COOH,662
+NIH,78,gte_3_iodine,663
+NIH,79,gte_4_basic_N,664
+NIH,80,gte_4_nitro,665
+NIH,81,gte_5_phenolic_OH,666
+NIH,82,gte_7_aliphatic_OH,667
+NIH,83,gte_7_total_hal,668
+NIH,84,gte_8_CF2_or_CH2,669
+NIH,85,halo_5heterocycle_bis_EWG,670
+NIH,86,halo_acrylate,671
+NIH,87,halo_imino,672
+NIH,88,halo_olefin_bis_EWG,673
+NIH,89,halo_phenolic_carbonyl,674
+NIH,90,halo_phenolic_sulfonyl,675
+NIH,91,halogen_heteroatom,676
+NIH,92,hetero_silyl,677
+NIH,93,hydrazine,678
+NIH,94,hydrazothiourea,679
+NIH,95,hydroxamate_warhead,680
+NIH,96,hyperval_sulfur,681
+NIH,97,isonitrile,682
+NIH,98,keto_def_heterocycle,683
+NIH,99,linear_polycyclic_aromatic_I,684
+NIH,100,linear_polycyclic_aromatic_II,685
+NIH,101,maleimide_etc,686
+NIH,102,meldrums_acid_deriv,687
+NIH,103,monofluoroacetate,688
+NIH,104,nitrone,689
+NIH,105,nitrosamine,690
+NIH,106,non_ring_CH2O_acetal,691
+NIH,107,non_ring_acetal,692
+NIH,108,non_ring_ketal,693
+NIH,109,ortho_hydroiminoquinone,694
+NIH,110,ortho_hydroquinone,695
+NIH,111,ortho_nitrophenyl_carbonyl,696
+NIH,112,ortho_quinone,697
+NIH,113,oxaziridine,698
+NIH,114,oxime,699
+NIH,115,oxonium,700
+NIH,116,para_hydroiminoquinone,701
+NIH,117,para_hydroquinone,702
+NIH,118,para_nitrophenyl_ester,703
+NIH,119,para_quinone,704
+NIH,120,paraquat_like,705
+NIH,121,pentafluorophenylester,706
+NIH,122,perchloro_cp,707
+NIH,123,perhalo_dicarbonyl_phenyl,708
+NIH,124,perhalo_phenyl,709
+NIH,125,peroxide,710
+NIH,126,phenolate_bis_EWG,639
+NIH,127,phos_serine_warhead,711
+NIH,128,phos_threonine_warhead,712
+NIH,129,phos_tyrosine_warhead,713
+NIH,130,phosphite,714
+NIH,131,phosphonium,715
+NIH,132,phosphorane,716
+NIH,133,phosphorous_nitrogen_bond,717
+NIH,134,phosphorus_phosphorus_bond,718
+NIH,135,phosphorus_sulfur_bond,719
+NIH,136,polyene,720
+NIH,137,polyhalo_phenol_a,721
+NIH,138,polyhalo_phenol_b,722
+NIH,139,polyhalo_phenol_c,723
+NIH,140,polyhalo_phenol_d,724
+NIH,141,polyhalo_phenol_e,723
+NIH,142,polysulfide,725
+NIH,143,porphyrin,726
+NIH,144,primary_halide_sulfate,727
+NIH,145,quat_N_N,728
+NIH,146,quat_N_acyl,729
+NIH,147,quinone_methide,730
+NIH,148,rhodanine,731
+NIH,149,secondary_halide_sulfate,732
+NIH,150,sulf_D2_nitrogen,733
+NIH,151,sulf_D2_oxygen_D2,734
+NIH,152,sulf_D3_nitrogen,735
+NIH,153,sulfite_sulfate_ester,736
+NIH,154,sulfonium,737
+NIH,155,sulfonyl_anhydride,738
+NIH,156,sulfonyl_halide,739
+NIH,157,sulfonyl_heteroatom,740
+NIH,158,sulphonyl_cyanide,571
+NIH,159,tertiary_halide_sulfate,741
+NIH,160,thio_hydroxamate,742
+NIH,161,thio_xanthate,743
+NIH,162,thiocarbonate,744
+NIH,163,thioester,745
+NIH,164,thiol_warhead,746
+NIH,165,thiopyrylium,747
+NIH,166,thiosulfoxide,748
+NIH,167,triamide,749
+NIH,168,triaryl_phosphine_oxide,750
+NIH,169,trichloromethyl_ketone,751
+NIH,170,triflate,582
+NIH,171,trifluoroacetate_ester,752
+NIH,172,trifluoroacetate_thioester,753
+NIH,173,trifluoromethyl_ketone,754
+NIH,174,trihalovinyl_heteroatom,755
+NIH,175,trinitro_aromatic,756
+NIH,176,trinitromethane_derivative,757
+NIH,177,tris_activated_aryl_ester,758
+NIH,178,trisub_bis_act_olefin,759
+NIH,179,vinyl_carbonyl_EWG,760
+ZINC,0,Non-Hydrogen_atoms,761
+ZINC,1,carbons,762
+ZINC,2,"N,O,S",763
+ZINC,3,Sulfonyl_halides,764
+ZINC,4,Acid_halides,765
+ZINC,5,Alkyl_halides,766
+ZINC,6,Phosphenes,767
+ZINC,7,Heptanes,768
+ZINC,8,Perchlorates,769
+ZINC,9,Fluorines,770
+ZINC,10,"Cl,Br,I",771
+ZINC,11,Carbazides,772
+ZINC,12,Acid_anhydrides,773
+ZINC,13,Peroxides,553
+ZINC,14,Iso(thio)cyanates,774
+ZINC,15,Thiocyanates,775
+ZINC,16,Phosphoranes,716
+ZINC,17,P/S_halides,776
+ZINC,18,Cyanohydrines,508
+ZINC,19,Carbazides,772
+ZINC,20,Sulfate_esters,777
+ZINC,21,Sulfonates,778
+ZINC,22,Pentafluorophenyl_esters,706
+ZINC,23,Paranitrophenyl_esters,779
+ZINC,24,HOBt_esters,520
+ZINC,25,Triflates,582
+ZINC,26,Lawesson's_reagents,780
+ZINC,27,Phosphoramides,781
+ZINC,28,Aromatic_azides,782
+ZINC,29,"Quaternary_C,Cl,I,P,S",783
+ZINC,30,Beta_carbonyl_quaternary_N,784
+ZINC,31,Acylhydrazides,785
+ZINC,32,Chloramidines,786
+ZINC,33,Isonitriles,682
+ZINC,34,Triacyloximes,787
+ZINC,35,Acyl_cyanides,484
+ZINC,36,Sulfonyl_cyanides,571
+ZINC,37,Cyanophosphonates,788
+ZINC,38,Azocyanamides,789
+ZINC,39,Azoalkanals,790
+ZINC,40,"(Thio)epoxides,aziridines",791
+ZINC,41,Benzylic_quaternary_N,792
+ZINC,42,Thioesters,793
+ZINC,43,Diand_Triphosphates,794
+ZINC,44,Aminooxy(oxo),795
+ZINC,45,nitros,796
+ZINC,46,Imines,797
+ZINC,47,Acrylonitriles,798
+ZINC,48,Propenals,799
+ZINC,49,Quaternary_N,800
+CHEMBL_BMS,0,2halo_pyrazine_3EWG,585
+CHEMBL_BMS,1,2halo_pyrazine_5EWG,586
+CHEMBL_BMS,2,2halo_pyridazine_3EWG,587
+CHEMBL_BMS,3,2halo_pyridazine_5EWG,588
+CHEMBL_BMS,4,2halo_pyridine_3EWG,589
+CHEMBL_BMS,5,2halo_pyridine_5EWG,590
+CHEMBL_BMS,6,2halo_pyrimidine_5EWG,591
+CHEMBL_BMS,7,3halo_pyridazine_2EWG,592
+CHEMBL_BMS,8,3halo_pyridazine_4EWG,593
+CHEMBL_BMS,9,4_pyridone_3_5_EWG,594
+CHEMBL_BMS,10,4halo_pyridine_3EWG,595
+CHEMBL_BMS,11,4halo_pyrimidine_2_6EWG,596
+CHEMBL_BMS,12,4halo_pyrimidine_5EWG,597
+CHEMBL_BMS,13,CH2_S#O_3_ring,598
+CHEMBL_BMS,14,HOBT_ester,599
+CHEMBL_BMS,15,NO_phosphonate,600
+CHEMBL_BMS,16,acrylate,601
+CHEMBL_BMS,17,activated_4mem_ring,602
+CHEMBL_BMS,18,activated_S#O_3_ring,603
+CHEMBL_BMS,19,activated_acetylene,604
+CHEMBL_BMS,20,activated_diazo,605
+CHEMBL_BMS,21,activated_vinyl_ester,606
+CHEMBL_BMS,22,activated_vinyl_sulfonate,607
+CHEMBL_BMS,23,acyclic_imide,608
+CHEMBL_BMS,24,acyl_123_triazole,609
+CHEMBL_BMS,25,acyl_134_triazole,610
+CHEMBL_BMS,26,acyl_activated_NO,611
+CHEMBL_BMS,27,acyl_cyanide,612
+CHEMBL_BMS,28,acyl_imidazole,613
+CHEMBL_BMS,29,acyl_pyrazole,614
+CHEMBL_BMS,30,aldehyde,615
+CHEMBL_BMS,31,alpha_dicarbonyl,616
+CHEMBL_BMS,32,alpha_halo_EWG,617
+CHEMBL_BMS,33,alpha_halo_amine,618
+CHEMBL_BMS,34,alpha_halo_carbonyl,619
+CHEMBL_BMS,35,alpha_halo_heteroatom,620
+CHEMBL_BMS,36,alpha_halo_heteroatom_tert,621
+CHEMBL_BMS,37,anhydride,622
+CHEMBL_BMS,38,aryl_phosphonate,623
+CHEMBL_BMS,39,aryl_thiocarbonyl,624
+CHEMBL_BMS,40,azide,625
+CHEMBL_BMS,41,aziridine_diazirine,626
+CHEMBL_BMS,42,azo_amino,627
+CHEMBL_BMS,43,azo_aryl,628
+CHEMBL_BMS,44,azo_filter1,629
+CHEMBL_BMS,45,azo_filter2,630
+CHEMBL_BMS,46,azo_filter3,631
+CHEMBL_BMS,47,azo_filter4,632
+CHEMBL_BMS,48,bad_boron,633
+CHEMBL_BMS,49,bad_cations,634
+CHEMBL_BMS,50,benzidine_like,635
+CHEMBL_BMS,51,beta_lactone,636
+CHEMBL_BMS,52,betalactam,637
+CHEMBL_BMS,53,betalactam_EWG,638
+CHEMBL_BMS,54,bis_activated_aryl_ester,639
+CHEMBL_BMS,55,bis_keto_olefin,640
+CHEMBL_BMS,56,boron_warhead,641
+CHEMBL_BMS,57,branched_polycyclic_aromatic,642
+CHEMBL_BMS,58,carbodiimide_iso#thio#cyanate,643
+CHEMBL_BMS,59,carbonyl_halide,644
+CHEMBL_BMS,60,contains_metal,801
+CHEMBL_BMS,61,crown_ether,646
+CHEMBL_BMS,62,cyano_phosphonate,647
+CHEMBL_BMS,63,cyanohydrin,648
+CHEMBL_BMS,64,diamino_sulfide,649
+CHEMBL_BMS,65,diazo_carbonyl,650
+CHEMBL_BMS,66,diazonium,651
+CHEMBL_BMS,67,dicarbonyl_sulfonamide,652
+CHEMBL_BMS,68,disulfide_acyclic,653
+CHEMBL_BMS,69,disulfonyliminoquinone,654
+CHEMBL_BMS,70,double_trouble_warhead,655
+CHEMBL_BMS,71,flavanoid,656
+CHEMBL_BMS,72,four_nitriles,657
+CHEMBL_BMS,73,gte_10_carbon_sb_chain,658
+CHEMBL_BMS,74,gte_2_N_quats,659
+CHEMBL_BMS,75,gte_2_free_phos,660
+CHEMBL_BMS,76,gte_2_sulfonic_acid,661
+CHEMBL_BMS,77,gte_3_COOH,662
+CHEMBL_BMS,78,gte_3_iodine,663
+CHEMBL_BMS,79,gte_4_basic_N,802
+CHEMBL_BMS,80,gte_4_nitro,665
+CHEMBL_BMS,81,gte_5_phenolic_OH,666
+CHEMBL_BMS,82,gte_7_aliphatic_OH,667
+CHEMBL_BMS,83,gte_7_total_hal,668
+CHEMBL_BMS,84,gte_8_CF2_or_CH2,669
+CHEMBL_BMS,85,halo_5heterocycle_bis_EWG,670
+CHEMBL_BMS,86,halo_acrylate,803
+CHEMBL_BMS,87,halo_imino,672
+CHEMBL_BMS,88,halo_olefin_bis_EWG,673
+CHEMBL_BMS,89,halo_phenolic_carbonyl,674
+CHEMBL_BMS,90,halo_phenolic_sulfonyl,675
+CHEMBL_BMS,91,halogen_heteroatom,676
+CHEMBL_BMS,92,hetero_silyl,677
+CHEMBL_BMS,93,hydrazine,678
+CHEMBL_BMS,94,hydrazothiourea,679
+CHEMBL_BMS,95,hydroxamate_warhead,680
+CHEMBL_BMS,96,hyperval_sulfur,681
+CHEMBL_BMS,97,isonitrile,682
+CHEMBL_BMS,98,keto_def_heterocycle,683
+CHEMBL_BMS,99,linear_polycyclic_aromatic_I,684
+CHEMBL_BMS,100,linear_polycyclic_aromatic_II,685
+CHEMBL_BMS,101,maleimide_etc,686
+CHEMBL_BMS,102,meldrums_acid_deriv,687
+CHEMBL_BMS,103,monofluoroacetate,688
+CHEMBL_BMS,104,nitrone,689
+CHEMBL_BMS,105,nitrosamine,690
+CHEMBL_BMS,106,non_ring_CH2O_acetal,691
+CHEMBL_BMS,107,non_ring_acetal,692
+CHEMBL_BMS,108,non_ring_ketal,693
+CHEMBL_BMS,109,ortho_hydroiminoquinone,694
+CHEMBL_BMS,110,ortho_hydroquinone,695
+CHEMBL_BMS,111,ortho_nitrophenyl_carbonyl,696
+CHEMBL_BMS,112,ortho_quinone,697
+CHEMBL_BMS,113,oxaziridine,698
+CHEMBL_BMS,114,oxime,699
+CHEMBL_BMS,115,oxonium,700
+CHEMBL_BMS,116,para_hydroiminoquinone,701
+CHEMBL_BMS,117,para_hydroquinone,702
+CHEMBL_BMS,118,para_nitrophenyl_ester,703
+CHEMBL_BMS,119,para_quinone,704
+CHEMBL_BMS,120,paraquat_like,705
+CHEMBL_BMS,121,pentafluorophenylester,706
+CHEMBL_BMS,122,perchloro_cp,707
+CHEMBL_BMS,123,perhalo_dicarbonyl_phenyl,708
+CHEMBL_BMS,124,perhalo_phenyl,709
+CHEMBL_BMS,125,peroxide,710
+CHEMBL_BMS,126,phenolate_bis_EWG,639
+CHEMBL_BMS,127,phos_serine_warhead,711
+CHEMBL_BMS,128,phos_threonine_warhead,712
+CHEMBL_BMS,129,phos_tyrosine_warhead,713
+CHEMBL_BMS,130,phosphite,714
+CHEMBL_BMS,131,phosphonium,715
+CHEMBL_BMS,132,phosphorane,716
+CHEMBL_BMS,133,phosphorous_nitrogen_bond,717
+CHEMBL_BMS,134,phosphorus_phosphorus_bond,718
+CHEMBL_BMS,135,phosphorus_sulfur_bond,719
+CHEMBL_BMS,136,polyene,720
+CHEMBL_BMS,137,polyhalo_phenol_a,721
+CHEMBL_BMS,138,polyhalo_phenol_b,722
+CHEMBL_BMS,139,polyhalo_phenol_c,723
+CHEMBL_BMS,140,polyhalo_phenol_d,724
+CHEMBL_BMS,141,polyhalo_phenol_e,723
+CHEMBL_BMS,142,polysulfide,725
+CHEMBL_BMS,143,porphyrin,726
+CHEMBL_BMS,144,primary_halide_sulfate,727
+CHEMBL_BMS,145,quat_N_N,728
+CHEMBL_BMS,146,quat_N_acyl,729
+CHEMBL_BMS,147,quinone_methide,730
+CHEMBL_BMS,148,rhodanine,731
+CHEMBL_BMS,149,secondary_halide_sulfate,732
+CHEMBL_BMS,150,sulf_D2_nitrogen,733
+CHEMBL_BMS,151,sulf_D2_oxygen_D2,734
+CHEMBL_BMS,152,sulf_D3_nitrogen,735
+CHEMBL_BMS,153,sulfite_sulfate_ester,736
+CHEMBL_BMS,154,sulfonium,737
+CHEMBL_BMS,155,sulfonyl_anhydride,738
+CHEMBL_BMS,156,sulfonyl_halide,739
+CHEMBL_BMS,157,sulfonyl_heteroatom,740
+CHEMBL_BMS,158,sulphonyl_cyanide,571
+CHEMBL_BMS,159,tertiary_halide_sulfate,741
+CHEMBL_BMS,160,thio_hydroxamate,742
+CHEMBL_BMS,161,thio_xanthate,743
+CHEMBL_BMS,162,thiocarbonate,744
+CHEMBL_BMS,163,thioester,745
+CHEMBL_BMS,164,thiol_warhead,746
+CHEMBL_BMS,165,thiopyrylium,747
+CHEMBL_BMS,166,thiosulfoxide,748
+CHEMBL_BMS,167,triamide,749
+CHEMBL_BMS,168,triaryl_phosphine_oxide,750
+CHEMBL_BMS,169,trichloromethyl_ketone,751
+CHEMBL_BMS,170,triflate,582
+CHEMBL_BMS,171,trifluoroacetate_ester,752
+CHEMBL_BMS,172,trifluoroacetate_thioester,753
+CHEMBL_BMS,173,trifluoromethyl_ketone,754
+CHEMBL_BMS,174,trihalovinyl_heteroatom,755
+CHEMBL_BMS,175,trinitro_aromatic,756
+CHEMBL_BMS,176,trinitromethane_derivative,757
+CHEMBL_BMS,177,tris_activated_aryl_ester,758
+CHEMBL_BMS,178,trisub_bis_act_olefin,759
+CHEMBL_BMS,179,vinyl_carbonyl_EWG,760
+CHEMBL_Dundee,0,> 2 ester groups,480
+CHEMBL_Dundee,1,2-halo pyridine,481
+CHEMBL_Dundee,2,acid halide,482
+CHEMBL_Dundee,3,acyclic C=C-O,483
+CHEMBL_Dundee,4,acyl cyanide,484
+CHEMBL_Dundee,5,acyl hydrazine,485
+CHEMBL_Dundee,6,aldehyde,486
+CHEMBL_Dundee,7,Aliphatic long chain,487
+CHEMBL_Dundee,8,alkyl halide,488
+CHEMBL_Dundee,9,amidotetrazole,489
+CHEMBL_Dundee,10,aniline,490
+CHEMBL_Dundee,11,azepane,491
+CHEMBL_Dundee,12,Azido group,492
+CHEMBL_Dundee,13,Azo group,493
+CHEMBL_Dundee,14,azocane,494
+CHEMBL_Dundee,15,benzidine,495
+CHEMBL_Dundee,16,beta-keto/anhydride,496
+CHEMBL_Dundee,17,biotin analogue,497
+CHEMBL_Dundee,18,Carbocation/anion,498
+CHEMBL_Dundee,19,catechol,499
+CHEMBL_Dundee,20,charged oxygen or sulfur atoms,500
+CHEMBL_Dundee,21,chinone,501
+CHEMBL_Dundee,22,chinone,502
+CHEMBL_Dundee,23,conjugated nitrile group,503
+CHEMBL_Dundee,24,crown ether,504
+CHEMBL_Dundee,25,cumarine,505
+CHEMBL_Dundee,26,cyanamide,506
+CHEMBL_Dundee,27,cyanate/aminonitrile/thiocyanate,507
+CHEMBL_Dundee,28,cyanohydrins,508
+CHEMBL_Dundee,29,cycloheptane,509
+CHEMBL_Dundee,30,cycloheptane,510
+CHEMBL_Dundee,31,cyclooctane,511
+CHEMBL_Dundee,32,cyclooctane,512
+CHEMBL_Dundee,33,diaminobenzene,513
+CHEMBL_Dundee,34,diaminobenzene,514
+CHEMBL_Dundee,35,diaminobenzene,515
+CHEMBL_Dundee,36,diazo group,516
+CHEMBL_Dundee,37,diketo group,517
+CHEMBL_Dundee,38,disulphide,518
+CHEMBL_Dundee,39,enamine,519
+CHEMBL_Dundee,40,ester of HOBT,520
+CHEMBL_Dundee,41,four member lactones,521
+CHEMBL_Dundee,42,halogenated ring,522
+CHEMBL_Dundee,43,halogenated ring,523
+CHEMBL_Dundee,44,heavy metal,524
+CHEMBL_Dundee,45,het-C-het not in ring,525
+CHEMBL_Dundee,46,hydantoin,526
+CHEMBL_Dundee,47,hydrazine,527
+CHEMBL_Dundee,48,hydroquinone,528
+CHEMBL_Dundee,49,hydroxamic acid,529
+CHEMBL_Dundee,50,imine,530
+CHEMBL_Dundee,51,imine,531
+CHEMBL_Dundee,52,iodine,532
+CHEMBL_Dundee,53,isocyanate,533
+CHEMBL_Dundee,54,isolated alkene,534
+CHEMBL_Dundee,55,ketene,535
+CHEMBL_Dundee,56,"methylidene-1,3-dithiole",536
+CHEMBL_Dundee,57,Michael acceptor,537
+CHEMBL_Dundee,58,Michael acceptor,538
+CHEMBL_Dundee,59,Michael acceptor,539
+CHEMBL_Dundee,60,Michael acceptor,540
+CHEMBL_Dundee,61,Michael acceptor,541
+CHEMBL_Dundee,62,N oxide,542
+CHEMBL_Dundee,63,"N-acyl-2-amino-5-mercapto-1,3,4-thiadiazole",543
+CHEMBL_Dundee,64,N-C-halo,544
+CHEMBL_Dundee,65,N-halo,545
+CHEMBL_Dundee,66,N-hydroxyl pyridine,546
+CHEMBL_Dundee,67,nitro group,547
+CHEMBL_Dundee,68,N-nitroso,548
+CHEMBL_Dundee,69,oxime,549
+CHEMBL_Dundee,70,oxime,550
+CHEMBL_Dundee,71,Oxygen-nitrogen single bond,551
+CHEMBL_Dundee,72,perfluorinated chain,552
+CHEMBL_Dundee,73,peroxide,553
+CHEMBL_Dundee,74,phenol ester,554
+CHEMBL_Dundee,75,phenyl carbonate,555
+CHEMBL_Dundee,76,phosphor,556
+CHEMBL_Dundee,77,phthalimide,557
+CHEMBL_Dundee,78,Polycyclic aromatic hydrocarbon,558
+CHEMBL_Dundee,79,Polycyclic aromatic hydrocarbon,559
+CHEMBL_Dundee,80,Polycyclic aromatic hydrocarbon,560
+CHEMBL_Dundee,81,polyene,561
+CHEMBL_Dundee,82,quaternary nitrogen,562
+CHEMBL_Dundee,83,quaternary nitrogen,563
+CHEMBL_Dundee,84,quaternary nitrogen,564
+CHEMBL_Dundee,85,saponine derivative,565
+CHEMBL_Dundee,86,silicon halogen,566
+CHEMBL_Dundee,87,stilbene,567
+CHEMBL_Dundee,88,sulfinic acid,568
+CHEMBL_Dundee,89,Sulfonic acid,569
+CHEMBL_Dundee,90,Sulfonic acid,570
+CHEMBL_Dundee,91,sulfonyl cyanide,571
+CHEMBL_Dundee,92,sulfur oxygen single bond,572
+CHEMBL_Dundee,93,sulphate,573
+CHEMBL_Dundee,94,Sulphur-nitrogen single bond,574
+CHEMBL_Dundee,95,Thiobenzothiazole,575
+CHEMBL_Dundee,96,thiobenzothiazole,576
+CHEMBL_Dundee,97,Thiocarbonyl group,577
+CHEMBL_Dundee,98,thioester,578
+CHEMBL_Dundee,99,thiol,579
+CHEMBL_Dundee,100,thiol,580
+CHEMBL_Dundee,101,Three-membered heterocycle,581
+CHEMBL_Dundee,102,triflate,582
+CHEMBL_Dundee,103,triphenyl methylsilyl,583
+CHEMBL_Dundee,104,triple bond,584
+CHEMBL_Glaxo,0,R1 Reactive alkyl halides,766
+CHEMBL_Glaxo,1,R2 Acid halides,765
+CHEMBL_Glaxo,2,R3 Carbazides,772
+CHEMBL_Glaxo,3,R4 Sulphate esters,777
+CHEMBL_Glaxo,4,R5 Sulphonates,778
+CHEMBL_Glaxo,5,R6 Acid anhydrides,773
+CHEMBL_Glaxo,6,R7 Peroxides,553
+CHEMBL_Glaxo,7,R8 Pentafluorophenyl esters,706
+CHEMBL_Glaxo,8,R9 Paranitrophenyl esters,804
+CHEMBL_Glaxo,9,R10 esters of HOBT,520
+CHEMBL_Glaxo,10,R11 Isocyanates & Isothiocyanates,774
+CHEMBL_Glaxo,11,R12 Triflates,582
+CHEMBL_Glaxo,12,R13 lawesson's reagent and derivatives,780
+CHEMBL_Glaxo,13,R14 phosphoramides,781
+CHEMBL_Glaxo,14,R15 Aromatic azides,782
+CHEMBL_Glaxo,15,R16 beta carbonyl quaternary Nitrogen,784
+CHEMBL_Glaxo,16,R17 acylhydrazide,785
+CHEMBL_Glaxo,17,"R18 Quaternary C, Cl, I, P or S",783
+CHEMBL_Glaxo,18,R19 Phosphoranes,716
+CHEMBL_Glaxo,19,R20 Chloramidines,786
+CHEMBL_Glaxo,20,R21 Nitroso,805
+CHEMBL_Glaxo,21,R22 P/S Halides,776
+CHEMBL_Glaxo,22,R23 Carbodiimide,806
+CHEMBL_Glaxo,23,R24 Isonitrile,682
+CHEMBL_Glaxo,24,R25 Triacyloximes,787
+CHEMBL_Glaxo,25,R26 Cyanohydrins,508
+CHEMBL_Glaxo,26,R27 Acyl cyanides,484
+CHEMBL_Glaxo,27,R28 Sulfonyl cyanides,571
+CHEMBL_Glaxo,28,R29 Cyanophosphonates,788
+CHEMBL_Glaxo,29,R30 Azocyanamides,789
+CHEMBL_Glaxo,30,R31 Azoalkanals,790
+CHEMBL_Glaxo,31,I1 Aliphatic methylene chains 7 or more long,807
+CHEMBL_Glaxo,32,I2 Compounds with 4 or more acidic groups,808
+CHEMBL_Glaxo,33,I3 Crown ethers,809
+CHEMBL_Glaxo,34,I4 Disulphides,518
+CHEMBL_Glaxo,35,I5 Thiols,580
+CHEMBL_Glaxo,36,"I6 Epoxides, Thioepoxides, Aziridines",791
+CHEMBL_Glaxo,37,"I7 2,4,5 trihydroxyphenyl",810
+CHEMBL_Glaxo,38,"I8 2,3,4 trihydroxyphenyl",811
+CHEMBL_Glaxo,39,I9 Hydrazothiourea,812
+CHEMBL_Glaxo,40,I10 Thiocyanate,775
+CHEMBL_Glaxo,41,I11 Benzylic quaternary Nitrogen,792
+CHEMBL_Glaxo,42,I12 Thioesters,793
+CHEMBL_Glaxo,43,I13 Cyanamides,506
+CHEMBL_Glaxo,44,I14 Four membered lactones,521
+CHEMBL_Glaxo,45,I15 Di and Triphosphates,794
+CHEMBL_Glaxo,46,I16 Betalactams,813
+CHEMBL_Glaxo,47,N1 Quinones,814
+CHEMBL_Glaxo,48,N2 Polyenes,815
+CHEMBL_Glaxo,49,N3 Saponin derivatives,565
+CHEMBL_Glaxo,50,N4 Cytochalasin derivatives,816
+CHEMBL_Glaxo,51,N5 Cycloheximide derivatives,817
+CHEMBL_Glaxo,52,N6 Monensin derivatives,818
+CHEMBL_Glaxo,53,N7 Cyanidin derivatives,819
+CHEMBL_Glaxo,54,N8 Squalestatin derivatives,820
+CHEMBL_Inpharmatica,0,Filter1_2_halo_ether,821
+CHEMBL_Inpharmatica,1,Filter2_acyl_phosphyl_sulfonyl_halide,822
+CHEMBL_Inpharmatica,2,Filter3_allyl_halide,823
+CHEMBL_Inpharmatica,3,Filter4_alpha_halo_carbonyl,824
+CHEMBL_Inpharmatica,4,Filter5_azo,825
+CHEMBL_Inpharmatica,5,Filter6_benzyl_halide,826
+CHEMBL_Inpharmatica,6,Filter7_diazo,827
+CHEMBL_Inpharmatica,7,Filter8_thio_isocyanat_diimin,828
+CHEMBL_Inpharmatica,8,Filter9_metal,829
+CHEMBL_Inpharmatica,9,Filter10_Terminal_vinyl,830
+CHEMBL_Inpharmatica,10,Filter11_nitrosamin,831
+CHEMBL_Inpharmatica,11,Filter12_nitroso,832
+CHEMBL_Inpharmatica,12,Filter13_PS_double_bond,833
+CHEMBL_Inpharmatica,13,Filter14_thio_oxopyrylium_salt,834
+CHEMBL_Inpharmatica,14,Filter15_thiosulfate,835
+CHEMBL_Inpharmatica,15,Filter16_trialkyl_phosphin,836
+CHEMBL_Inpharmatica,16,Filter17_trialkyl_phosphin2,837
+CHEMBL_Inpharmatica,17,Filter18_oxime_ester,838
+CHEMBL_Inpharmatica,18,Filter19_hydroxyimide_ester,839
+CHEMBL_Inpharmatica,19,Filter20_hydrazine,840
+CHEMBL_Inpharmatica,20,Filter21_cyanhydrin,841
+CHEMBL_Inpharmatica,21,Filter22_sulfonium_salt,842
+CHEMBL_Inpharmatica,22,Filter23_ortho_quinone,843
+CHEMBL_Inpharmatica,23,Filter24_react_imide,844
+CHEMBL_Inpharmatica,24,Filter25_sulfonyl_halide,845
+CHEMBL_Inpharmatica,25,Filter26_alkyl_halide,846
+CHEMBL_Inpharmatica,26,Filter27_anhydride,847
+CHEMBL_Inpharmatica,27,Filter28_halo_pyrimidine,848
+CHEMBL_Inpharmatica,28,Filter29_thioester,849
+CHEMBL_Inpharmatica,29,Filter30_beta_halo_carbonyl,850
+CHEMBL_Inpharmatica,30,Filter31_so_bond,851
+CHEMBL_Inpharmatica,31,Filter32_oo_bond,852
+CHEMBL_Inpharmatica,32,Filter33_c10_alkyl,853
+CHEMBL_Inpharmatica,33,Filter34_isotope,854
+CHEMBL_Inpharmatica,34,Filter35_pp_bond,855
+CHEMBL_Inpharmatica,35,Filter36_ss_double_bond,856
+CHEMBL_Inpharmatica,36,Filter37_silicate,857
+CHEMBL_Inpharmatica,37,Filter38_aldehyde,858
+CHEMBL_Inpharmatica,38,Filter39_imine,859
+CHEMBL_Inpharmatica,39,Filter40_epoxide_aziridine,860
+CHEMBL_Inpharmatica,40,Filter41_12_dicarbonyl,861
+CHEMBL_Inpharmatica,41,Filter42_12_dicarbonyl_tautomer,862
+CHEMBL_Inpharmatica,42,Filter43_michael_acceptor_sp1,863
+CHEMBL_Inpharmatica,43,Filter44_michael_acceptor2,864
+CHEMBL_Inpharmatica,44,Filter45_allyl_halide2,865
+CHEMBL_Inpharmatica,45,Filter46_nhalide,866
+CHEMBL_Inpharmatica,46,Filter47_so2f,867
+CHEMBL_Inpharmatica,47,Filter48_foso,868
+CHEMBL_Inpharmatica,48,Filter49_halogen,869
+CHEMBL_Inpharmatica,49,Filter50_grignard,870
+CHEMBL_Inpharmatica,50,Filter51_pn3,871
+CHEMBL_Inpharmatica,51,Filter52_NC_haloamine,544
+CHEMBL_Inpharmatica,52,Filter53_para_quinones,872
+CHEMBL_Inpharmatica,53,Filter56_SS_bond,873
+CHEMBL_Inpharmatica,54,Filter57_polyphenol1,874
+CHEMBL_Inpharmatica,55,Filter58_polyphenol2,875
+CHEMBL_Inpharmatica,56,Filter59_phoshorous_ylide,716
+CHEMBL_Inpharmatica,57,Filter60_Acyclic_N-S,876
+CHEMBL_Inpharmatica,58,Filter61_phosphor_halide_and_P_S_bond,877
+CHEMBL_Inpharmatica,59,Filter62_oxo_thio_halide,878
+CHEMBL_Inpharmatica,60,Filter63_polyaromatic,879
+CHEMBL_Inpharmatica,61,Filter64_halo_ketone_sulfone,880
+CHEMBL_Inpharmatica,62,Filter65_alkyl_sulfonate,881
+CHEMBL_Inpharmatica,63,Filter66_c4_perfluoralkyl,882
+CHEMBL_Inpharmatica,64,Filter67_S_or_O_C_triplebond_N,883
+CHEMBL_Inpharmatica,65,Filter68_anthracene_acridine,884
+CHEMBL_Inpharmatica,66,Filter69_thio_carbonate,885
+CHEMBL_Inpharmatica,67,Filter70_AlkylCN2,886
+CHEMBL_Inpharmatica,68,Filter71_thio_anhydride,887
+CHEMBL_Inpharmatica,69,Filter72_hydrated_di_ketone,888
+CHEMBL_Inpharmatica,70,Filter73_thio_ketone,889
+CHEMBL_Inpharmatica,71,Filter74_thiol,890
+CHEMBL_Inpharmatica,72,Filter75_alkyl_Br_I,891
+CHEMBL_Inpharmatica,73,Filter76_S_ester,892
+CHEMBL_Inpharmatica,74,Filter77_alkyl_NO2,893
+CHEMBL_Inpharmatica,75,Filter78_bicyclic_Imide,894
+CHEMBL_Inpharmatica,76,Filter79_maleimide,895
+CHEMBL_Inpharmatica,77,Filter80_Thioepoxide_aziridone,896
+CHEMBL_Inpharmatica,78,Filter81_Thiocarbamate,897
+CHEMBL_Inpharmatica,79,Filter82_pyridinium,898
+CHEMBL_Inpharmatica,80,Filter83_per_halo_chain,899
+CHEMBL_Inpharmatica,81,Filter84_nitrogen_mustard,900
+CHEMBL_Inpharmatica,82,Filter85_keto_acrylonitrile,901
+CHEMBL_Inpharmatica,83,Filter86_cyanamide,902
+CHEMBL_Inpharmatica,84,Filter87_crowns,903
+CHEMBL_Inpharmatica,85,Filter88_ene_sulfone,904
+CHEMBL_Inpharmatica,86,Filter89_hydroxylamine,905
+CHEMBL_Inpharmatica,87,Filter90_N_double_bond_S,906
+CHEMBL_Inpharmatica,88,Filter92_trityl,907
+CHEMBL_Inpharmatica,89,Filter93_acetyl_urea,908
+CHEMBL_Inpharmatica,90,Filter94_2_halo_pyridine,909
+CHEMBL_LINT,0,aromatic NO2,910
+CHEMBL_LINT,1,deuterium,911
+CHEMBL_LINT,2,C13,912
+CHEMBL_LINT,3,2-chloropyridine,913
+CHEMBL_LINT,4,aniline,914
+CHEMBL_LINT,5,"Si,B,Se atoms",915
+CHEMBL_LINT,6,hetero imides,916
+CHEMBL_LINT,7,poly ethers,917
+CHEMBL_LINT,8,acyclic imines,918
+CHEMBL_LINT,9,alkyl esters of S or P,919
+CHEMBL_LINT,10,ugly P compounds,920
+CHEMBL_LINT,11,"acyclic N-,=N and not N bound to carbonyl or sulfone",921
+CHEMBL_LINT,12,acyclic N-C-N,922
+CHEMBL_LINT,13,acyclic N-S,923
+CHEMBL_LINT,14,mustards,924
+CHEMBL_LINT,15,aldehyde,925
+CHEMBL_LINT,16,"1,2-dicarbonyl not in ring",926
+CHEMBL_LINT,17,"carbamate, T-boc Protected",927
+CHEMBL_LINT,18,"carbamate, CBZ Protected",928
+CHEMBL_LINT,19,carbamate include di-substitued N,929
+CHEMBL_LINT,20,acyl halide,930
+CHEMBL_LINT,21,alkyl halide,931
+CHEMBL_LINT,22,alpha halo carbonyl,932
+CHEMBL_LINT,23,sufonyl halide,933
+CHEMBL_LINT,24,N:C-SCH2 groups,934
+CHEMBL_LINT,25,26,935
+CHEMBL_LINT,26,terminal vinyl,936
+CHEMBL_LINT,27,28,937
+CHEMBL_LINT,28,thio cyanates,938
+CHEMBL_LINT,29,thiols,939
+CHEMBL_LINT,30,thionyl,940
+CHEMBL_LINT,31,n-haloamines,941
+CHEMBL_LINT,32,N-C-Hal or cyano methyl,942
+CHEMBL_LINT,33,alpha beta-unsaturated ketones; center of Michael reactivity,943
+CHEMBL_LINT,34,aliphatic ketone not ring and not di-carbonyl,944
+CHEMBL_LINT,35,"aliphatic ester, not lactones",945
+CHEMBL_LINT,36,"long aliphatic chain, 6+",946
+CHEMBL_LINT,37,quinones,947
+CHEMBL_LINT,38,acyclic C=C-O,948
+CHEMBL_LINT,39,acyclic C=N-H,949
+CHEMBL_LINT,40,acyclic NO not nitro,950
+CHEMBL_LINT,41,42,873
+CHEMBL_LINT,42,43,951
+CHEMBL_LINT,43,thioester,952
+CHEMBL_LINT,44,aziridine-like N in 3-membered ring,953
+CHEMBL_LINT,45,epoxides,954
+CHEMBL_LINT,46,aryl iodide,955
+CHEMBL_LINT,47,aryl bromide,956
+CHEMBL_LINT,48,multiple aromatic rings,957
+CHEMBL_LINT,49,multiple aromatic rings,958
+CHEMBL_LINT,50,S/PO3 groups,959
+CHEMBL_LINT,51,adamantyl,960
+CHEMBL_LINT,52,too many cyano Groups (>1),961
+CHEMBL_LINT,53,too many COOH groups (>1),962
+CHEMBL_LINT,54,amino acid,963
+CHEMBL_LINT,55,chlorates,964
+CHEMBL_LINT,56,high halogen content (>3),965
+CHEMBL_MLSMR,0,anhydride,773
+CHEMBL_MLSMR,1,pentafluorophenyl ester,706
+CHEMBL_MLSMR,2,p-nitrophenyl ester,966
+CHEMBL_MLSMR,3,any carbazide,967
+CHEMBL_MLSMR,4,HOBT ester,520
+CHEMBL_MLSMR,5,aromatic azide,782
+CHEMBL_MLSMR,6,imine2,968
+CHEMBL_MLSMR,7,sulfonyl cyanide,571
+CHEMBL_MLSMR,8,azocyanamide,789
+CHEMBL_MLSMR,9,cyanohydrin,508
+CHEMBL_MLSMR,10,acyl cyanide,484
+CHEMBL_MLSMR,11,acid halide,765
+CHEMBL_MLSMR,12,chloramidine,786
+CHEMBL_MLSMR,13,P/S halide,969
+CHEMBL_MLSMR,14,quaternary,783
+CHEMBL_MLSMR,15,unacceptable atoms,970
+CHEMBL_MLSMR,16,triacyloxime,787
+CHEMBL_MLSMR,17,b-carbonyl quaternary nitrogen,971
+CHEMBL_MLSMR,18,benzylic quaternary nitrogen,792
+CHEMBL_MLSMR,19,phosphorane,716
+CHEMBL_MLSMR,20,Lawesson reagent derivatives,780
+CHEMBL_MLSMR,21,cyanophosphonate,788
+CHEMBL_MLSMR,22,sulfonate,778
+CHEMBL_MLSMR,23,Heteroaryl sulfonate,972
+CHEMBL_MLSMR,24,sulfate ester,777
+CHEMBL_MLSMR,25,triflate,582
+CHEMBL_MLSMR,26,polyacidic,808
+CHEMBL_MLSMR,27,Sulfonic acid,973
+CHEMBL_MLSMR,28,thiol,580
+CHEMBL_MLSMR,29,benzhydrol,974
+CHEMBL_MLSMR,30,dihydroxybenzene,975
+CHEMBL_MLSMR,31,"2,3,4trihydroxyphenyl",810
+CHEMBL_MLSMR,32,"2,4,5trihydroxyphenyl",811
+CHEMBL_MLSMR,33,allene,976
+CHEMBL_MLSMR,34,Azide,977
+CHEMBL_MLSMR,35,azoalkanal,790
+CHEMBL_MLSMR,36,hydrazothiourea,812
+CHEMBL_MLSMR,37,Azo,978
+CHEMBL_MLSMR,38,aldehyde,979
+CHEMBL_MLSMR,39,hemiacetal,980
+CHEMBL_MLSMR,40,acetal,981
+CHEMBL_MLSMR,41,Ketone,982
+CHEMBL_MLSMR,42,Ester,983
+CHEMBL_MLSMR,43,imine 1,984
+CHEMBL_MLSMR,44,Imine 3,985
+CHEMBL_MLSMR,45,thioketone,889
+CHEMBL_MLSMR,46,thioester,793
+CHEMBL_MLSMR,47,thionoester,986
+CHEMBL_MLSMR,48,thioamide,987
+CHEMBL_MLSMR,49,thiourea,988
+CHEMBL_MLSMR,50,nitroso,805
+CHEMBL_MLSMR,51,long chain hydrocarbon,989
+CHEMBL_MLSMR,52,Long aliphatic chain,990
+CHEMBL_MLSMR,53,Unbranched chain,991
+CHEMBL_MLSMR,54,polyene,815
+CHEMBL_MLSMR,55,Dye 25,992
+CHEMBL_MLSMR,56,isonitrile,682
+CHEMBL_MLSMR,57,thiocyanate,775
+CHEMBL_MLSMR,58,cyanamide,506
+CHEMBL_MLSMR,59,Dye 16 (1),993
+CHEMBL_MLSMR,60,nitro aromatic 2+,994
+CHEMBL_MLSMR,61,Dye 29,995
+CHEMBL_MLSMR,62,Dye 1 (1),996
+CHEMBL_MLSMR,63,Dye 7,997
+CHEMBL_MLSMR,64,Dye 11,998
+CHEMBL_MLSMR,65,Dye 9,999
+CHEMBL_MLSMR,66,Dye 32,1000
+CHEMBL_MLSMR,67,Dye 6,1001
+CHEMBL_MLSMR,68,Dye 22,1002
+CHEMBL_MLSMR,69,Dye 2,1003
+CHEMBL_MLSMR,70,Dye 26,1004
+CHEMBL_MLSMR,71,alkyl halide,1005
+CHEMBL_MLSMR,72,Perhalo_ketone,1006
+CHEMBL_MLSMR,73,Beta halo carbonyl,1007
+CHEMBL_MLSMR,74,4-halopyridine,1008
+CHEMBL_MLSMR,75,2-halopyridine,1009
+CHEMBL_MLSMR,76,Hetero_hetero,1010
+CHEMBL_MLSMR,77,peroxide,553
+CHEMBL_MLSMR,78,disulfide,518
+CHEMBL_MLSMR,79,hydrazine,1011
+CHEMBL_MLSMR,80,acyl hydrazine,785
+CHEMBL_MLSMR,81,vinyl michael acceptor1,1012
+CHEMBL_MLSMR,82,vinyl michael acceptor2,1013
+CHEMBL_MLSMR,83,michael acceptor 5,1014
+CHEMBL_MLSMR,84,Michael acceptor 6,1015
+CHEMBL_MLSMR,85,alkynyl michael acceptor1,1016
+CHEMBL_MLSMR,86,alkynyl michael acceptor2,1017
+CHEMBL_MLSMR,87,nitroalkane,1018
+CHEMBL_MLSMR,88,crown ether,809
+CHEMBL_MLSMR,89,nitrate,1019
+CHEMBL_MLSMR,90,Oxalyl,1020
+CHEMBL_MLSMR,91,Dipeptide,1021
+CHEMBL_MLSMR,92,quaternary nitroxy,1022
+CHEMBL_MLSMR,93,Triphenylphosphine,1023
+CHEMBL_MLSMR,94,Phosphoric acid,1024
+CHEMBL_MLSMR,95,Phosphoric ester,1025
+CHEMBL_MLSMR,96,di/triphosphate,794
+CHEMBL_MLSMR,97,tri phosphoric esters,1026
+CHEMBL_MLSMR,98,phosphoramide,781
+CHEMBL_MLSMR,99,Phenalene,1027
+CHEMBL_MLSMR,100,(poly(azo(anthracene)),1028
+CHEMBL_MLSMR,101,(poly(azo(phenanthrene)),1029
+CHEMBL_MLSMR,102,Dye 31,1030
+CHEMBL_MLSMR,103,Dye 4,1031
+CHEMBL_MLSMR,104,Dye 8,1032
+CHEMBL_MLSMR,105,"epoxide, aziridine, thioepoxide",791
+CHEMBL_MLSMR,106,propiolactone,521
+CHEMBL_MLSMR,107,b-lactam,813
+CHEMBL_MLSMR,108,cycloheximide,817
+CHEMBL_MLSMR,109,aromatic Sulfonic ester,1033
+CHEMBL_MLSMR,110,quinone,1034
+CHEMBL_MLSMR,111,saponin,565
+CHEMBL_MLSMR,112,monensin,818
+CHEMBL_MLSMR,113,squalestatin,820
+CHEMBL_MLSMR,114,cyanidin,819
+CHEMBL_MLSMR,115,cytochalasin,816
+CHEMBL_SureChEMBL,0,"2,2-dimethyl-4,5-dicarboxy-dithiole",1035
+CHEMBL_SureChEMBL,1,"2,3,4_trihydroxyphenyl",810
+CHEMBL_SureChEMBL,2,"2,3,5_trihydroxyphenyl",811
+CHEMBL_SureChEMBL,3,acid_anhydrides,773
+CHEMBL_SureChEMBL,4,acid_halides,765
+CHEMBL_SureChEMBL,5,Acridine,1036
+CHEMBL_SureChEMBL,6,Active_Phosphate,1037
+CHEMBL_SureChEMBL,7,acyl_cyanide,612
+CHEMBL_SureChEMBL,8,Adjacent_Ring_Double_Bonds,1038
+CHEMBL_SureChEMBL,9,Aldehyde,1039
+CHEMBL_SureChEMBL,10,Aliphatic_Triflate,1040
+CHEMBL_SureChEMBL,11,alkyl_halides,766
+CHEMBL_SureChEMBL,12,AlkylEnamine,1041
+CHEMBL_SureChEMBL,13,Allene,976
+CHEMBL_SureChEMBL,14,Alpha_Halo_Carbonyl,1042
+CHEMBL_SureChEMBL,15,amidotetrazole,489
+CHEMBL_SureChEMBL,16,Amino_Naphtalimide,1043
+CHEMBL_SureChEMBL,17,Aminonitrile,1044
+CHEMBL_SureChEMBL,18,Anhydride,1045
+CHEMBL_SureChEMBL,19,Any_Carbazide,967
+CHEMBL_SureChEMBL,20,aromatic_azides,1046
+CHEMBL_SureChEMBL,21,Azanitrone,1047
+CHEMBL_SureChEMBL,22,azoalkanals,790
+CHEMBL_SureChEMBL,23,Azobenzene,1048
+CHEMBL_SureChEMBL,24,Azocyanamide,789
+CHEMBL_SureChEMBL,25,b-Carbonyl_Quaternary_Nitrogen,971
+CHEMBL_SureChEMBL,26,benzylic_quaternary_nitrogen,1049
+CHEMBL_SureChEMBL,27,beta-carbonyl_quaternary_nitrogen,1050
+CHEMBL_SureChEMBL,28,Beta-Fluoro-ethyl-ON,1051
+CHEMBL_SureChEMBL,29,biotin_analogue,497
+CHEMBL_SureChEMBL,30,carbazides,1052
+CHEMBL_SureChEMBL,31,carbodiimides,806
+CHEMBL_SureChEMBL,32,CCl3-CHO_releasing,1053
+CHEMBL_SureChEMBL,33,Chloramidine,786
+CHEMBL_SureChEMBL,34,Conjugated_Dithioether,1054
+CHEMBL_SureChEMBL,35,Crown_Ether_12CRO4,1055
+CHEMBL_SureChEMBL,36,Crown_Ether_15CRO5,1056
+CHEMBL_SureChEMBL,37,Crown_Ether_16CRO6,1057
+CHEMBL_SureChEMBL,38,crown_ethers,809
+CHEMBL_SureChEMBL,39,cyanamide,506
+CHEMBL_SureChEMBL,40,Cyanophosphonate,788
+CHEMBL_SureChEMBL,41,Cyanohydrin,508
+CHEMBL_SureChEMBL,42,di_and_triphosphates,794
+CHEMBL_SureChEMBL,43,Diacetylene,1058
+CHEMBL_SureChEMBL,44,Diazoalkane,1059
+CHEMBL_SureChEMBL,45,Diazonium_Salt,1060
+CHEMBL_SureChEMBL,46,Diene,1061
+CHEMBL_SureChEMBL,47,Dinitrobenzene_1,1062
+CHEMBL_SureChEMBL,48,Dinitrobenzene_2,1063
+CHEMBL_SureChEMBL,49,Dinitrobenzene_3,1064
+CHEMBL_SureChEMBL,50,disulfides,1065
+CHEMBL_SureChEMBL,51,Dithiocarbamate,1066
+CHEMBL_SureChEMBL,52,Dithiole-2-thione,1067
+CHEMBL_SureChEMBL,53,Dithiole-3-thione,1068
+CHEMBL_SureChEMBL,54,Dithiomethylene_acetal,1069
+CHEMBL_SureChEMBL,55,Enyne,1070
+CHEMBL_SureChEMBL,56,"epoxides,_thioepoxides,_aziridines",791
+CHEMBL_SureChEMBL,57,ester_of_HOBT,520
+CHEMBL_SureChEMBL,58,Flavin,1071
+CHEMBL_SureChEMBL,59,Fluorescein,1072
+CHEMBL_SureChEMBL,60,Fluorinated_Carbon_1,1073
+CHEMBL_SureChEMBL,61,Fluorinated_Carbon_2,1074
+CHEMBL_SureChEMBL,62,four_member_lactones,521
+CHEMBL_SureChEMBL,63,geminal_amines,1075
+CHEMBL_SureChEMBL,64,geminal_dinitriles,1076
+CHEMBL_SureChEMBL,65,"halo-pyridine,_-diazoles_and_-triazoles",1077
+CHEMBL_SureChEMBL,66,hydrazothiourea,1078
+CHEMBL_SureChEMBL,67,Imidazolium,1079
+CHEMBL_SureChEMBL,68,Imine2,968
+CHEMBL_SureChEMBL,69,imines_(not_ring),1080
+CHEMBL_SureChEMBL,70,isocyanates_and_isothiocyanates,774
+CHEMBL_SureChEMBL,71,isonitrile,682
+CHEMBL_SureChEMBL,72,ketene,535
+CHEMBL_SureChEMBL,73,Lawesson_Reagent_Derivatives,780
+CHEMBL_SureChEMBL,74,"methylidene-1,3-dithiole",536
+CHEMBL_SureChEMBL,75,Michael_Phenyl_Ketone,1081
+CHEMBL_SureChEMBL,76,N-halo,545
+CHEMBL_SureChEMBL,77,Nitrobenz-azadiazole_1,1082
+CHEMBL_SureChEMBL,78,Nitrobenz-azadiazole_2,1083
+CHEMBL_SureChEMBL,79,nitrosamine,690
+CHEMBL_SureChEMBL,80,nitroso,805
+CHEMBL_SureChEMBL,81,noname,1084
+CHEMBL_SureChEMBL,82,N-Oxide_aliphatic,1085
+CHEMBL_SureChEMBL,83,N-S_(not_sulfonamides),1086
+CHEMBL_SureChEMBL,84,Orthoester,1087
+CHEMBL_SureChEMBL,85,o-tertbutylphenol,1088
+CHEMBL_SureChEMBL,86,Oxobenzothiepine,1089
+CHEMBL_SureChEMBL,87,P_or_S_Halides,776
+CHEMBL_SureChEMBL,88,p-Aminoaryl_diazo,1090
+CHEMBL_SureChEMBL,89,PCP,1091
+CHEMBL_SureChEMBL,90,paranitrophenyl_esters,1092
+CHEMBL_SureChEMBL,91,pentahalophenyl,1093
+CHEMBL_SureChEMBL,92,pentafluorophenyl_esters,706
+CHEMBL_SureChEMBL,93,peroxide,710
+CHEMBL_SureChEMBL,94,Phenanthrene,1094
+CHEMBL_SureChEMBL,95,Phenylester,1095
+CHEMBL_SureChEMBL,96,phosphonate_esters,1096
+CHEMBL_SureChEMBL,97,phosphoramides,781
+CHEMBL_SureChEMBL,98,phosphorane,716
+CHEMBL_SureChEMBL,99,Phosphorus_Halide,1097
+CHEMBL_SureChEMBL,100,Polyene,1098
+CHEMBL_SureChEMBL,101,polyenes,815
+CHEMBL_SureChEMBL,102,polyene_chain_between_aromatics,1099
+CHEMBL_SureChEMBL,103,polyines,1100
+CHEMBL_SureChEMBL,104,Polynuclear_Aromatic_1,1101
+CHEMBL_SureChEMBL,105,Polynuclear_Aromatic_2,1102
+CHEMBL_SureChEMBL,106,Polysulfide,1103
+CHEMBL_SureChEMBL,107,Sulphur_Halide,1104
+CHEMBL_SureChEMBL,108,pyrene_fragments,1105
+CHEMBL_SureChEMBL,109,Pyrylium,1106
+CHEMBL_SureChEMBL,110,reactive_carbonyls,1107
+CHEMBL_SureChEMBL,111,reactive_carbonyls,1108
+CHEMBL_SureChEMBL,112,Ring_Triple_Bond,1109
+CHEMBL_SureChEMBL,113,S=N_(not_ring),1110
+CHEMBL_SureChEMBL,114,Sulfonate_Ester,1111
+CHEMBL_SureChEMBL,115,sulfonyl_cyanide,571
+CHEMBL_SureChEMBL,116,Sulphate_Ester,777
+CHEMBL_SureChEMBL,117,sulphonates,778
+CHEMBL_SureChEMBL,118,Sulphur_Nitrogen_single_bond,1112
+CHEMBL_SureChEMBL,119,Tetraazinane,1113
+CHEMBL_SureChEMBL,120,Thiocyanate,775
+CHEMBL_SureChEMBL,121,thioesters,793
+CHEMBL_SureChEMBL,122,thioles_(not_aromatic),1114
+CHEMBL_SureChEMBL,123,Thiophosphothionate,1115
+CHEMBL_SureChEMBL,124,thiourea,1116
+CHEMBL_SureChEMBL,125,Three_Membered_Heterocycle,1117
+CHEMBL_SureChEMBL,126,Tri_Pentavalent_S,1118
+CHEMBL_SureChEMBL,127,Triacyloxime,787
+CHEMBL_SureChEMBL,128,Triazole,1119
+CHEMBL_SureChEMBL,129,triflate,582
+CHEMBL_SureChEMBL,130,Triphenyl_Boranyl,1120
+CHEMBL_SureChEMBL,131,triphenylphosphines,1121
+CHEMBL_SureChEMBL,132,Triphenyl_Silyl,1122
+CHEMBL_SureChEMBL,133,Vinyl_Halide,1123
+CHEMBL_SureChEMBL,134,Vinyl_Sulphone,1124
+CHEMBL_SureChEMBL,135,sulphates,1125
+CHEMBL_SureChEMBL,136,tropone,1126
+CHEMBL_SureChEMBL,137,Oxime,1127
+CHEMBL_SureChEMBL,138,hydrazone,1128
+CHEMBL_SureChEMBL,139,Nitrosone_not_nitro,1129
+CHEMBL_SureChEMBL,140,Thiocarbonyl_group,1130
+CHEMBL_SureChEMBL,141,enamine_like,985
+CHEMBL_SureChEMBL,142,analine,1131
+CHEMBL_SureChEMBL,143,acid_anhydrides_2,1132
+CHEMBL_SureChEMBL,144,trifluroacetate_amide,1133
+CHEMBL_SureChEMBL,145,triple_bond,1134
+CHEMBL_SureChEMBL,146,Allene,1135
+CHEMBL_SureChEMBL,147,thiatetrazolidine,1136
+CHEMBL_SureChEMBL,148,glycol,1137
+CHEMBL_SureChEMBL,149,oxy-amide,1138
+CHEMBL_SureChEMBL,150,formate_formide,1139
+CHEMBL_SureChEMBL,151,pyranone,1140
+CHEMBL_SureChEMBL,152,Coumarin,1141
+CHEMBL_SureChEMBL,153,aminothiazole,1142
+CHEMBL_SureChEMBL,154,Thiazolidinone,1143
+CHEMBL_SureChEMBL,155,Thiomorpholinedione,1144
+CHEMBL_SureChEMBL,156,oxepine,1145
+CHEMBL_SureChEMBL,157,phenylethene,1146
+CHEMBL_SureChEMBL,158,Ethene,1147
+CHEMBL_SureChEMBL,159,cyclobutene,1148
+CHEMBL_SureChEMBL,160,poly_sub_atomatic,1149
+CHEMBL_SureChEMBL,161,Isotopes,1150
+CHEMBL_SureChEMBL,162,Undesirable_Elements_Salts,1151
+CHEMBL_SureChEMBL,163,Metal_Carbon_bond,1152
+CHEMBL_SureChEMBL,164,Aromatic_N-Oxide_more_than_one,1153
+CHEMBL_SureChEMBL,165,Nitro_more_than_one,1154

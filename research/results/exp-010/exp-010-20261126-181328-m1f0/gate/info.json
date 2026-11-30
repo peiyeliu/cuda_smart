@@ -1,0 +1,271 @@
+{
+ "pol1": {
+  "rule_sets": [
+   "Inpharmatica"
+  ],
+  "patterns": 91,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 91,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.10945595199882519,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol2": {
+  "rule_sets": [
+   "PAINS"
+  ],
+  "patterns": 481,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 481,
+    "rdkit_patterns": 25,
+    "sub_catalogs": 1,
+    "compile_s": 1.3801309109985596,
+    "rdkit_pattern_ids": [
+     195,
+     267,
+     305,
+     313,
+     320,
+     323,
+     328,
+     331,
+     333,
+     338,
+     344,
+     356,
+     386,
+     401,
+     409,
+     413,
+     415,
+     416,
+     419,
+     448,
+     450,
+     462,
+     473,
+     477,
+     478
+    ]
+   }
+  }
+ },
+ "pol3": {
+  "rule_sets": [
+   "BMS",
+   "Dundee",
+   "Glaxo"
+  ],
+  "patterns": 340,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 340,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.4838985419992241,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol4": {
+  "rule_sets": [
+   "BMS"
+  ],
+  "patterns": 180,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 180,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.2246411019950756,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol5": {
+  "rule_sets": [
+   "Dundee"
+  ],
+  "patterns": 105,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 105,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.08145383300143294,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol6": {
+  "rule_sets": [
+   "Glaxo"
+  ],
+  "patterns": 55,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 55,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.04387052299716743,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol7": {
+  "rule_sets": [
+   "SureChEMBL"
+  ],
+  "patterns": 166,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 166,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.13087867100693984,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol8": {
+  "rule_sets": [
+   "MLSMR"
+  ],
+  "patterns": 116,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 116,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.11167803399439435,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "pol9": {
+  "rule_sets": [
+   "Inpharmatica",
+   "LINT",
+   "PAINS"
+  ],
+  "patterns": 629,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 629,
+    "rdkit_patterns": 25,
+    "sub_catalogs": 1,
+    "compile_s": 1.4438525199948344,
+    "rdkit_pattern_ids": [
+     195,
+     267,
+     305,
+     313,
+     320,
+     323,
+     328,
+     331,
+     333,
+     338,
+     344,
+     356,
+     386,
+     401,
+     409,
+     413,
+     415,
+     416,
+     419,
+     448,
+     450,
+     462,
+     473,
+     477,
+     478
+    ]
+   }
+  }
+ },
+ "pol10": {
+  "rule_sets": [
+   "BMS",
+   "Dundee",
+   "Glaxo",
+   "Inpharmatica",
+   "LINT",
+   "MLSMR",
+   "PAINS",
+   "SureChEMBL"
+  ],
+  "patterns": 1251,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 1251,
+    "rdkit_patterns": 25,
+    "sub_catalogs": 1,
+    "compile_s": 2.151661084004445,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818
+    ]
+   }
+  }
+ }
+}

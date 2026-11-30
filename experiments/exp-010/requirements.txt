@@ -1,0 +1,24 @@
+# exp-010 environment `cs_exp010` (separate from `cuda_smart`, which is not modified: <coordinator> decision).
+# conda create -n cs_exp010 -c conda-forge --override-channels python=3.13 pip ; then:
+#   pip install -r experiments/exp-010/requirements.txt
+#   pip install --no-deps "scikit-fingerprints @ git+https://github.com/scikit-fingerprints/scikit-fingerprints@db5504ac80bc820b288ddc7483139875b3279a3f"
+# (skfp declares rdkit<=2026.3.5 and python<3.14; rdkit is kept at the version of all earlier experiments, so `pip check` reports that one bound.)
+rdkit==2026.3.6
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+medchem==2.1.1          # == git tag 2.1.1 / commit ea1fada (installed package diffed against the tag: identical sources)
+datamol==0.13.0
+rd_filters @ git+https://github.com/PatWalters/rd_filters@11a3b31f5b3669834bb916d8ed4422e69e455211
+# skfp dependencies
+# (skfp is installed with --no-deps, so everything it imports is listed here; mordredcommunity and huggingface_hub were missing until the
+# release install check of 2026-11-28; versions = requirements.freeze.txt)
+mordredcommunity==2.0.7
+huggingface_hub==1.33.0
+scikit-learn==1.9.1
+descriptastorus==2.8.0
+e3fp==1.2.7
+joblib==1.6.0
+pytest==9.2.0
+pybind11==3.0.4
+psutil

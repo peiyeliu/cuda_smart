@@ -1,0 +1,56 @@
+{
+  "id": "exp-004-20261121-211904-uf7j",
+  "exp": "exp-004",
+  "owner": "<worker-1>",
+  "status": "queued",
+  "cmd": [
+    "nice",
+    "-n",
+    "10",
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-004/cpu_pipeline.py",
+    "--packed",
+    "data/chembl36/packed256",
+    "--label",
+    "full_F1",
+    "--reps",
+    "1+0",
+    "--arms",
+    "cpu-d2:16,cpu-c2:16,cpu-b2:16,cpu-d2-nofilter:16,cpu-a:16",
+    "--out",
+    "research/results/exp-004/cpu_F1",
+    "--tag",
+    "F1"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "gpus": 0,
+  "cpus": 16,
+  "gpu_share": false,
+  "mem_gb": 14.0,
+  "created": "2026-11-22T05:19:04+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-211904-uf7j.log",
+  "provenance": {
+    "commit": "cff2ba0da6800f261c758c6e92999e2a80f87298",
+    "base_commit": "ed487bfaa61b79ab88728fb3ff5e4319c1a23dd2",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-211904-uf7j",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "15 files changed, 712 insertions(+)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/exp-004-20261121-211006-wj9j/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211114-a9tk/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211557-axmm/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211728-l51l/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261121-211006-wj9j.log",
+      "research/results/exp-004/logs/exp-004-20261121-211557-axmm.log"
+    ]
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-211904-uf7j   # or: jobrunner job checkout exp-004-20261121-211904-uf7j <dir>"
+}

@@ -1,0 +1,13 @@
+final=complete
+seconds_total=2604
+bundle_commit=2eed3687250bc8c664074d4a47f9ad1f481c652d
+arch=90
+affinity=224
+cgroup_quota_cpus=23
+cgroup_quota_file=/sys/fs/cgroup/cpu.max
+vcpus_argument=28
+cpus_source=cgroup_quota
+cpus=23
+threads_and_procs_used=23
+match_fallback_procs=16
+calibration=passed

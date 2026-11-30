@@ -1,0 +1,12 @@
+[jobrunner] job exp-004-20261121-230249-yk4o start 2026-11-22T07:02:49+00:00 gpus=[] cpus=20
+[jobrunner] code: 1002d925367a8533e74164976d653b75239ca1e5 (uncommitted changes snapshotted, base 5ec132b1dc3c) run dir <job-runs>/exp-004-20261121-230249-yk4o
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-004/fuzz_run.py --batches 0:100 --gt-procs 20 --threads 20 --arms cpu-d2,cpu-c2
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-230249-yk4o
+{"batch": 0, "n_supported": 1000, "gt_pairs": 5711483, "t_gt": 24.371023893356323, "cpu-d2": [0, 0, 33], "cpu-c2": [0, 0, 1]}
+{"batch": 1, "n_supported": 999, "gt_pairs": 5738470, "t_gt": 31.18053913116455, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 2, "n_supported": 998, "gt_pairs": 5855164, "t_gt": 29.020570516586304, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 3, "n_supported": 1000, "gt_pairs": 4492094, "t_gt": 147.2118170261383, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 4, "n_supported": 1000, "gt_pairs": 4993655, "t_gt": 26.54548215866089, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 5, "n_supported": 999, "gt_pairs": 4288377, "t_gt": 32.058985233306885, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+[jobrunner] job exp-004-20261121-230249-yk4o exit code -15 at 2026-11-22T07:23:27+00:00
+[jobrunner] 6 file(s) written inside the run dir were moved to <repo>/research/results/exp-004/exp-004-20261121-230249-yk4o/worktree-outputs

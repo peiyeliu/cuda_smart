@@ -1,0 +1,10 @@
+[jobrunner] job exp-003-20261121-193451-amj3 start 2026-11-22T03:34:52+00:00 gpus=[0] cpus=4
+[jobrunner] code: 8e291d2b11705635acbb9e16fdd9aa765e9baead (uncommitted changes snapshotted, base 14ebae4f07c0) run dir <job-runs>/exp-003-20261121-193451-amj3
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-003/x4_gpu.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-193451-amj3
+a0 {"hits_orig": 69882, "escapes_total": 0, "fallback_mol_instances": 20, "orig_vs_rdkit": {"FP": 0, "FN": 0}, "v1": {"only_orig": 0, "only_variant": 0}, "v2": {"only_orig": 0, "only_variant": 0}, "v3": {"only_orig": 0, "only_variant": 0}}
+d {"hits_orig": 69882, "escapes_total": 0, "fallback_mol_instances": 20, "orig_vs_rdkit": {"FP": 0, "FN": 0}, "v1": {"only_orig": 0, "only_variant": 0}, "v2": {"only_orig": 0, "only_variant": 0}, "v3": {"only_orig": 0, "only_variant": 0}}
+[jobrunner gpu 19:35:52] 0, 16 %, 1066 MiB, 24463 MiB, 39.00
+c2 {"hits_orig": 69882, "escapes_total": 0, "fallback_mol_instances": 20, "orig_vs_rdkit": {"FP": 0, "FN": 0}, "v1": {"only_orig": 0, "only_variant": 0}, "v2": {"only_orig": 0, "only_variant": 0}, "v3": {"only_orig": 0, "only_variant": 0}}
+d2 {"hits_orig": 69882, "escapes_total": 0, "fallback_mol_instances": 20, "orig_vs_rdkit": {"FP": 0, "FN": 0}, "v1": {"only_orig": 0, "only_variant": 0}, "v2": {"only_orig": 0, "only_variant": 0}, "v3": {"only_orig": 0, "only_variant": 0}}
+[jobrunner] job exp-003-20261121-193451-amj3 exit code 0 at 2026-11-22T03:36:06+00:00

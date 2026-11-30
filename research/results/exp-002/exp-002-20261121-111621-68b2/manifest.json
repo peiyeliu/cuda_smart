@@ -1,0 +1,65 @@
+{
+  "id": "exp-002-20261121-111621-68b2",
+  "exp": "exp-002",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-002/x3_arm_a.py",
+    "--packed",
+    "data/chembl36/packed_100k",
+    "--label",
+    "sub100k",
+    "--reps",
+    "1+5",
+    "--sub100k",
+    "--procs",
+    "16"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-002-20261121-111621-68b2",
+  "gpus": 1,
+  "cpus": 20,
+  "gpu_share": false,
+  "mem_gb": 16.0,
+  "gpu_ids": [
+    0
+  ],
+  "created": "2026-11-21T19:16:21+00:00",
+  "started": "2026-11-21T20:38:27+00:00",
+  "ended": "2026-11-21T20:39:11+00:00",
+  "log": "<repo>/research/results/exp-002/logs/exp-002-20261121-111621-68b2.log",
+  "provenance": {
+    "commit": "75bd8edfd69a1a5d416e0f38fd66e88a4f4b8643",
+    "base_commit": "2527d8c84caa7ea3ad3db28143cabcfcaf3597f9",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-002-20261121-111621-68b2",
+    "excluded_large_files": [],
+    "changes": "21 files changed, 796 insertions(+), 66 deletions(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "paper/main.tex",
+      "research/results/exp-001/exp-001-20261121-102633-6daa/manifest.json",
+      "research/results/exp-001/exp-001-20261121-102739-chts/manifest.json",
+      "research/results/exp-001/exp-001-20261121-111434-2s6e/manifest.json",
+      "research/results/exp-001/logs/cpufreq_r1r2_clean.csv",
+      "research/results/exp-001/logs/exp-001-20261121-010535-k2rn.log",
+      "research/results/exp-001/logs/exp-001-20261121-102633-6daa.log",
+      "research/results/exp-001/logs/exp-001-20261121-111434-2s6e.log",
+      "research/results/exp-002/exp-002-20261121-111452-o8gu/manifest.json",
+      "tests/exp002/perf_tile.py"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-002-20261121-111621-68b2   # or: jobrunner job checkout exp-002-20261121-111621-68b2 <dir>"
+}

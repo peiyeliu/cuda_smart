@@ -1,0 +1,18 @@
+[jobrunner] job exp-004-20261122-045014-c9qp start 2026-11-22T12:50:15+00:00 gpus=[0] cpus=6
+[jobrunner] code: b7f9f4ed54c06c47e91e5faaa660d429617789c7 (uncommitted changes snapshotted, base 7a8a7ebb798e) run dir <job-runs>/exp-004-20261122-045014-c9qp
+[jobrunner] cmd: taskset -c 0-15 <conda>/envs/cuda_smart/bin/python experiments/exp-004/fuzz_gpu.py --batches 0:2
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-045014-c9qp
+[jobrunner gpu 04:51:15] 0, 100 %, 1333 MiB, 24463 MiB, 45.20
+CUDA <job-runs>/exp-004-20261122-045014-c9qp/src/cuda/arm_a.cu:911 invalid argument
+Traceback (most recent call last):
+  File "<job-runs>/exp-004-20261122-045014-c9qp/experiments/exp-004/fuzz_gpu.py", line 69, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "<job-runs>/exp-004-20261122-045014-c9qp/experiments/exp-004/fuzz_gpu.py", line 46, in main
+    cm, cpat, e, tm, k = gpu.match_coo(G, ch, budget=A.budget); got[cpat, p["mol_gid"][cm]] = True; esc += k
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<job-runs>/exp-004-20261122-045014-c9qp/src/cspk/gpu.py", line 180, in match_coo
+    r = lib().cs_match_coo(cat.h, chunk.h, budget, blocks, _p(cm), _p(cp), cap, _p(esc), esc_cap, _p(t), _p(out)); assert r == 0, "cs_match_coo failed"
+                                                                                                                          ^^^^^^
+AssertionError: cs_match_coo failed
+[jobrunner] job exp-004-20261122-045014-c9qp exit code 1 at 2026-11-22T12:51:20+00:00

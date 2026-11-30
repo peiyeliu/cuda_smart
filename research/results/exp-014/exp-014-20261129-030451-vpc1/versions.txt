@@ -1,0 +1,2 @@
+nvmolkit 0.8.0 <conda>/envs/cs_nvmain/lib/python3.14/site-packages/nvmolkit/__init__.py
+rdkit 2026.03.6 torch 2.14.1 True

@@ -1,0 +1,4 @@
+2026-11-27 09:26:38 |  09:26:38 up 21:16,  1 user,  load average: 10.65, 3.86, 1.41
+cuda_smart   job exp-010-20261127-092635-5cip [running] exit=- code=f3e04855bf+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-092635-5cip.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+

@@ -1,0 +1,4521 @@
+{
+ "80": {
+  "ok": true,
+  "wall_s": 25.7,
+  "n_kernels": 136,
+  "kernels": [
+   {
+    "name": "compact_hits(unsigned int const*, int, int, int, unsigned int*, unsigned short*, int*, int)",
+    "stack": 0,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 20,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3168,
+    "spill_st": 40,
+    "spill_ld": 56,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3168,
+    "spill_st": 40,
+    "spill_ld": 56,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3168,
+    "spill_st": 40,
+    "spill_ld": 56,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3168,
+    "spill_st": 24,
+    "spill_ld": 40,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 1120,
+    "spill_st": 34,
+    "spill_ld": 44,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1152,
+    "spill_st": 62,
+    "spill_ld": 96,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 1120,
+    "spill_st": 34,
+    "spill_ld": 44,
+    "registers": 72,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 79,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 1152,
+    "spill_st": 56,
+    "spill_ld": 88,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1104,
+    "spill_st": 24,
+    "spill_ld": 32,
+    "registers": 72,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1104,
+    "spill_st": 12,
+    "spill_ld": 24,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1616,
+    "spill_st": 24,
+    "spill_ld": 40,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 60,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 52,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 52,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 52,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 49,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 2192,
+    "spill_st": 8,
+    "spill_ld": 8,
+    "registers": 48,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 2192,
+    "spill_st": 8,
+    "spill_ld": 8,
+    "registers": 48,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 45,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 45,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 45,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 50,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 304,
+    "spill_st": 16,
+    "spill_ld": 12,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 320,
+    "spill_st": 28,
+    "spill_ld": 36,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 320,
+    "spill_st": 28,
+    "spill_ld": 36,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 40,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 40,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 40,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1376,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1376,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1376,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1392,
+    "spill_st": 24,
+    "spill_ld": 36,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1392,
+    "spill_st": 20,
+    "spill_ld": 32,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1392,
+    "spill_st": 24,
+    "spill_ld": 36,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 4288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 178,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 4368,
+    "spill_st": 112,
+    "spill_ld": 120,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 4288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 166,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 106,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 103,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 2192,
+    "spill_st": 20,
+    "spill_ld": 32,
+    "registers": 96,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 57,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 50,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   }
+  ],
+  "nvcc": "<scratch>/envgpu/bin/nvcc -O3 -gencode=arch=compute_80,code=sm_80 --default-stream"
+ },
+ "90": {
+  "ok": true,
+  "wall_s": 32.2,
+  "n_kernels": 136,
+  "kernels": [
+   {
+    "name": "compact_hits(unsigned int const*, int, int, int, unsigned int*, unsigned short*, int*, int)",
+    "stack": 0,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 23,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 1120,
+    "spill_st": 36,
+    "spill_ld": 56,
+    "registers": 56,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 57,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 57,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 57,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 57,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 55,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1104,
+    "spill_st": 16,
+    "spill_ld": 28,
+    "registers": 56,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1104,
+    "spill_st": 12,
+    "spill_ld": 24,
+    "registers": 56,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 57,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1104,
+    "spill_st": 8,
+    "spill_ld": 4,
+    "registers": 56,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1104,
+    "spill_st": 16,
+    "spill_ld": 28,
+    "registers": 56,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1616,
+    "spill_st": 28,
+    "spill_ld": 40,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 576,
+    "spill_st": 20,
+    "spill_ld": 32,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 59,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 576,
+    "spill_st": 20,
+    "spill_ld": 32,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 576,
+    "spill_st": 16,
+    "spill_ld": 32,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 52,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 576,
+    "spill_st": 20,
+    "spill_ld": 40,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2192,
+    "spill_st": 12,
+    "spill_ld": 12,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2192,
+    "spill_st": 12,
+    "spill_ld": 12,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 55,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 55,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 576,
+    "spill_st": 24,
+    "spill_ld": 36,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 51,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 49,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 51,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 49,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 53,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 46,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 32,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 50,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 32,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 304,
+    "spill_st": 8,
+    "spill_ld": 28,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 304,
+    "spill_st": 4,
+    "spill_ld": 4,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 304,
+    "spill_st": 8,
+    "spill_ld": 28,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1392,
+    "spill_st": 12,
+    "spill_ld": 24,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1376,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1392,
+    "spill_st": 12,
+    "spill_ld": 24,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 36,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 36,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1392,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 32,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1392,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 32,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1392,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 32,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 304,
+    "spill_st": 36,
+    "spill_ld": 40,
+    "registers": 32,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 37,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 38,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 4336,
+    "spill_st": 88,
+    "spill_ld": 104,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 4352,
+    "spill_st": 88,
+    "spill_ld": 96,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 4288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 2208,
+    "spill_st": 56,
+    "spill_ld": 72,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 2208,
+    "spill_st": 56,
+    "spill_ld": 72,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 2192,
+    "spill_st": 28,
+    "spill_ld": 36,
+    "registers": 72,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 1136,
+    "spill_st": 28,
+    "spill_ld": 36,
+    "registers": 56,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 52,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   }
+  ],
+  "nvcc": "<scratch>/envgpu/bin/nvcc -O3 -gencode=arch=compute_90,code=sm_90 --default-stream"
+ },
+ "120": {
+  "ok": true,
+  "wall_s": 33.9,
+  "n_kernels": 136,
+  "kernels": [
+   {
+    "name": "compact_hits(unsigned int const*, int, int, int, unsigned int*, unsigned short*, int*, int)",
+    "stack": 0,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 22,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3168,
+    "spill_st": 32,
+    "spill_ld": 56,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<4, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 3136,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 80,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 1120,
+    "spill_st": 56,
+    "spill_ld": 72,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1120,
+    "spill_st": 56,
+    "spill_ld": 72,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 1120,
+    "spill_st": 36,
+    "spill_ld": 40,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1120,
+    "spill_st": 56,
+    "spill_ld": 72,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 1120,
+    "spill_st": 56,
+    "spill_ld": 72,
+    "registers": 64,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 72,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1120,
+    "spill_st": 48,
+    "spill_ld": 60,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1120,
+    "spill_st": 48,
+    "spill_ld": 60,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3776,
+    "spill_st": 32,
+    "spill_ld": 32,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2416,
+    "spill_st": 52,
+    "spill_ld": 52,
+    "registers": 64,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2416,
+    "spill_st": 52,
+    "spill_ld": 52,
+    "registers": 64,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2368,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 72,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1120,
+    "spill_st": 52,
+    "spill_ld": 60,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1120,
+    "spill_st": 52,
+    "spill_ld": 60,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<4, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<4, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 3744,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 62,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<4, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 3776,
+    "spill_st": 36,
+    "spill_ld": 40,
+    "registers": 64,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<4, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<4, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<4, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 54,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<4, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<4, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 1088,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1600,
+    "spill_st": 28,
+    "spill_ld": 36,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1600,
+    "spill_st": 28,
+    "spill_ld": 36,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<2, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 1584,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 71,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 608,
+    "spill_st": 56,
+    "spill_ld": 116,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 592,
+    "spill_st": 72,
+    "spill_ld": 92,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 592,
+    "spill_st": 36,
+    "spill_ld": 56,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 608,
+    "spill_st": 44,
+    "spill_ld": 80,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 50,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 592,
+    "spill_st": 28,
+    "spill_ld": 48,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 608,
+    "spill_st": 56,
+    "spill_ld": 84,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 576,
+    "spill_st": 20,
+    "spill_ld": 48,
+    "registers": 48,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2208,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2208,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 60,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1312,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 60,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1328,
+    "spill_st": 16,
+    "spill_ld": 16,
+    "registers": 48,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 60,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 576,
+    "spill_st": 12,
+    "spill_ld": 12,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<2, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 56,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<2, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 61,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<2, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 2192,
+    "spill_st": 16,
+    "spill_ld": 16,
+    "registers": 48,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<2, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 576,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<2, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 52,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<2, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 576,
+    "spill_st": 16,
+    "spill_ld": 20,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 63,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<2, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 576,
+    "spill_st": 20,
+    "spill_ld": 24,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<2, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 560,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 47,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 816,
+    "spill_st": 16,
+    "spill_ld": 16,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 45,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 2>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 816,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel<1, 1>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2*, ",
+    "stack": 800,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 68,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 24,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int2",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 304,
+    "spill_st": 20,
+    "spill_ld": 24,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, in",
+    "stack": 320,
+    "spill_st": 28,
+    "spill_ld": 68,
+    "registers": 40,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_a0p<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, int",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 0
+   },
+   {
+    "name": "void match_kernel_b<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 45,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 304,
+    "spill_st": 16,
+    "spill_ld": 32,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_d<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1408,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 1376,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 55,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1408,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lo",
+    "stack": 800,
+    "spill_st": 20,
+    "spill_ld": 20,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 768,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 496
+   },
+   {
+    "name": "void match_kernel_d2<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 784,
+    "spill_st": 12,
+    "spill_ld": 12,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 800,
+    "spill_st": 28,
+    "spill_ld": 28,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d2<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 784,
+    "spill_st": 12,
+    "spill_ld": 12,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, true, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 2064
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, false, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_d<1, 8, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1392,
+    "spill_st": 16,
+    "spill_ld": 20,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<1, 16, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 1408,
+    "spill_st": 28,
+    "spill_ld": 32,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_d<1, 4, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 1392,
+    "spill_st": 20,
+    "spill_ld": 24,
+    "registers": 40,
+    "static_smem": 2544
+   },
+   {
+    "name": "void match_kernel_b<1, 8, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<1, 16, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long lon",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b<1, 4, false>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int,",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2sl<1, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, ",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 8, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 16, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, l",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2<1, 4, false, true>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, lo",
+    "stack": 288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 39,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 4288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long,",
+    "stack": 4288,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<16, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 4304,
+    "spill_st": 8,
+    "spill_ld": 8,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 80,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 128,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<8, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 2176,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 94,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<4, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 1120,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 64,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<2, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 592,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 55,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 8>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 40,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 16>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, ",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 51,
+    "static_smem": 16
+   },
+   {
+    "name": "void match_kernel_b2big<1, 4>(DevCatalog, int, int const*, unsigned char const*, unsigned long long const*, unsigned int*, int, long long, i",
+    "stack": 320,
+    "spill_st": 0,
+    "spill_ld": 0,
+    "registers": 48,
+    "static_smem": 16
+   }
+  ],
+  "nvcc": "<scratch>/envgpu/bin/nvcc -O3 -gencode=arch=compute_120,code=sm_120 --default-stream"
+ },
+ "dynamic_smem_rows": [
+  {
+   "mode": "a1",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a1",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 6144,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 8192,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 12288,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 18432,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 22528,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 30720,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 61440,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 69632,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 86016,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 6144,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 8192,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 12288,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 18432,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 22528,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 30720,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 61440,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 69632,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 86016,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 7168,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 10240,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 16384,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 20480,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 26624,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 38912,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 65536,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 77824,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 102400,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 7168,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 10240,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 16384,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 20480,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 26624,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 38912,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 65536,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 77824,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "a0p",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 102400,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 11776,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 11776,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 11776,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 29696,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 29696,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 29696,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 83968,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 83968,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 83968,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 121344,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 121344,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 121344,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 248832,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 248832,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 248832,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 522240,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 522240,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b/c (v1 P[atom][nbw])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 522240,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 11440,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 11440,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 11440,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 29024,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 29024,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 29024,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 82624,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 82624,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 82624,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 121096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 121096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 121096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 248336,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 248336,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 248336,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 521248,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 521248,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2/c2/d2 (PT[bit][W])",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 521248,
+   "fits": {
+    "80": false,
+    "90": false,
+    "120": false
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "catalog_v2 (K+R=918)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 4,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 8,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 1,
+   "warps": 16,
+   "bytes": 4096,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 4,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 8,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 2,
+   "warps": 16,
+   "bytes": 14336,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 4,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 8,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  },
+  {
+   "mode": "b2-global (scratch in global)",
+   "catalog": "no-dedup (K+R=14,625)",
+   "W": 4,
+   "warps": 16,
+   "bytes": 53248,
+   "fits": {
+    "80": true,
+    "90": true,
+    "120": true
+   }
+  }
+ ],
+ "limits_bytes": {
+  "80": 166912,
+  "90": 232448,
+  "120": 101376
+ }
+}

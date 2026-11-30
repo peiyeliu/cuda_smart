@@ -1,0 +1,107 @@
+{
+ "tag": "E3sweep_raw_dfs_b8192",
+ "n_mols": 100000,
+ "n_patterns": 1127,
+ "walls": [
+  16.01786708400323,
+  16.63458526699833,
+  17.658717172998877,
+  14.725160692003556,
+  18.70132996400207
+ ],
+ "median": 16.63458526699833,
+ "cv": 0.09096142271166752,
+ "build_s": null,
+ "stats": [
+  {
+   "n": 80,
+   "clk_med": 1590.0,
+   "clk_min": 180.0,
+   "temp_max": 52.3,
+   "power_med": 31.415,
+   "mem_max_mib": 24033.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 16.354872566997074,
+   "warmup": true
+  },
+  {
+   "n": 78,
+   "clk_med": 333.5,
+   "clk_min": 180.0,
+   "temp_max": 52.5,
+   "power_med": 36.785,
+   "mem_max_mib": 24033.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 16.01786708400323,
+   "warmup": false
+  },
+  {
+   "n": 82,
+   "clk_med": 761.0,
+   "clk_min": 180.0,
+   "temp_max": 53.1,
+   "power_med": 35.725,
+   "mem_max_mib": 24033.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 2,
+   "wall_s": 16.63458526699833,
+   "warmup": false
+  },
+  {
+   "n": 87,
+   "clk_med": 877.0,
+   "clk_min": 180.0,
+   "temp_max": 53.2,
+   "power_med": 46.53,
+   "mem_max_mib": 24033.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 3,
+   "wall_s": 17.658717172998877,
+   "warmup": false
+  },
+  {
+   "n": 72,
+   "clk_med": 258.5,
+   "clk_min": 180.0,
+   "temp_max": 53.6,
+   "power_med": 28.255000000000003,
+   "mem_max_mib": 24033.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 4,
+   "wall_s": 14.725160692003556,
+   "warmup": false
+  },
+  {
+   "n": 92,
+   "clk_med": 1410.0,
+   "clk_min": 180.0,
+   "temp_max": 53.3,
+   "power_med": 49.27,
+   "mem_max_mib": 24033.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 5,
+   "wall_s": 18.70132996400207,
+   "warmup": false
+  }
+ ]
+}

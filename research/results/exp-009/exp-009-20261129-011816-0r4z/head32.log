@@ -1,0 +1,61 @@
+------------- Input Data -------------
+Reed data graph and query graph
+# Query Nodes 167
+# Query Graphs 32
+# Data Nodes 2745872
+# Data Graphs 114901
+------------- Configs -------------
+Filter domain: query
+Filter Work Group Size: 512
+Join Work Group Size: 128
+Find all: No
+------------- Setup Data -------------
+Allocated 42 MB for graph data
+Allocated 2 KB for query data
+Allocated 55 MB for candidates
+Allocated 63 MB for data signatures
+Allocated 4 KB for query signatures
+Allocated 63 MB for temporary buffer
+Total allocated memory: 221.984681 MB out of 24 GB available on NVIDIA GeForce RTX 5090 Laptop GPU
+------------- Runtime Filter Phase -------------
+[*] Initialization Step:
+- Data signatures generated in 0 ms
+- Query signatures generated in 0 ms
+- Candidates filtered in 5 ms
+[*] Refinement step 1:
+- Data signatures refined in 0 ms
+- Query signatures refined in 0 ms
+- Candidates refined in 4 ms
+[*] Refinement step 2:
+- Data signatures refined in 0 ms
+- Query signatures refined in 0 ms
+- Candidates refined in 3 ms
+[*] Refinement step 3:
+- Data signatures refined in 0 ms
+- Query signatures refined in 0 ms
+- Candidates refined in 3 ms
+[*] Refinement step 4:
+- Data signatures refined in 0 ms
+- Query signatures refined in 0 ms
+- Candidates refined in 3 ms
+[*] Refinement step 5:
+- Data signatures refined in 1 ms
+- Query signatures refined in 0 ms
+- Candidates refined in 2 ms
+[*] Generating DQCR
+[*] Starting Join
+[!] End
+------------- Overall GPU Stats -------------
+Data signature time: 4 ms
+Query signature time: 0 ms
+Filter time: 22 ms
+Join time: 101 ms
+Total time: 127 ms
+------------- Overall Host Stats -------------
+Setup Data time: 3 ms (not included in total)
+Filter time: 28 ms
+Mapping time: 2 ms
+Join time: 98 ms
+Total time: 130 ms
+------------- Results -------------
+# Matches: 1.088.090

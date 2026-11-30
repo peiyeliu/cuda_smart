@@ -1,0 +1,6 @@
+[jobrunner] job exp-003-20261121-174300-2q3a start 2026-11-22T01:43:00+00:00 gpus=[] cpus=1
+[jobrunner] code: d4709e2dc80e8028324fdf8711fc2dd9ae965819 (uncommitted changes snapshotted, base 55eb0350bd6d) run dir <job-runs>/exp-003-20261121-174300-2q3a
+[jobrunner] cmd: echo hi
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-174300-2q3a
+hi
+[jobrunner] job exp-003-20261121-174300-2q3a exit code 0 at 2026-11-22T01:43:00+00:00

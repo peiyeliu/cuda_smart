@@ -1,0 +1,37 @@
+{
+ "1155": {
+  "supported": 1155,
+  "rejected": 0,
+  "K_bits": 552,
+  "R_env": 366,
+  "reasons": {}
+ },
+ "2000": {
+  "supported": 2000,
+  "rejected": 0,
+  "K_bits": 670,
+  "R_env": 431,
+  "reasons": {}
+ },
+ "3000": {
+  "supported": 2999,
+  "rejected": 1,
+  "K_bits": 776,
+  "R_env": 485,
+  "reasons": {}
+ },
+ "5000": {
+  "supported": 4996,
+  "rejected": 4,
+  "K_bits": 892,
+  "R_env": 564,
+  "reasons": {}
+ },
+ "7605": {
+  "supported": 7597,
+  "rejected": 8,
+  "K_bits": 1056,
+  "R_env": 684,
+  "reasons": {}
+ }
+}

@@ -1,0 +1,23 @@
+# Full environment (CPU + CUDA 12.9 build). nvcc 12.9 needs gcc<=14, hence the pinned gxx. Research GPU: RTX 5090 Laptop (sm_120), driver >= 580 (CUDA 13 driver runs 12.9 binaries).
+name: cuda-smarts
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.10
+  - rdkit=2026.03.6
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=3.1.1
+  - matplotlib-base=3.11.2
+  - pytest=9.2.0
+  - pip
+  # build toolchain for the CPU engine (OpenMP) and the wheel build
+  - cmake>=3.24
+  - make
+  - cxx-compiler
+  - scikit-build-core>=0.10
+  - cuda-version=12.9
+  - cuda-nvcc=12.9.86
+  - cuda-cudart-dev=12.9.79
+  - cuda-cupti=12.9.79
+  - gxx_linux-64=14.4.0

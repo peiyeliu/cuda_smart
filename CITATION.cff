@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "cuda-smarts: Sharing Work Across a SMARTS Catalog: An RDKit-Exact CPU and GPU Screening Engine and a Study of What Pays (code and research record)"
+message: "If you use cuda-smarts in published work, please cite this repository."
+type: software
+authors:
+  - family-names: Liu
+    given-names: Peiye
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0009-2350-0036"
+license: Apache-2.0
+repository-code: "https://github.com/peiyeliu/cuda_smart"
+version: 0.1.0
+date-released: 2026-11-30

@@ -1,0 +1,1058 @@
+Using pip 26.2.2 from <conda>/envs/cs_nvmain/lib/python3.14/site-packages/pip (python 3.14)
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Running command Preparing metadata (pyproject.toml)
+  running dist_info
+  creating /tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info
+  writing /tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/dependency_links.txt
+  writing requirements to /tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/requires.txt
+  writing top-level names to /tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/SOURCES.txt'
+  writing manifest file '/tmp/pip-modern-metadata-h5krqdku/nvMolKit.egg-info/SOURCES.txt'
+  creating '/tmp/pip-modern-metadata-h5krqdku/nvmolkit-0.8.0.dist-info'
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: nvMolKit
+  Building wheel for nvMolKit (pyproject.toml): started
+  Running command Building wheel for nvMolKit (pyproject.toml)
+
+
+  --------------------------------------------------------------------------------
+  -- Trying 'Ninja' generator
+  --------------------------------
+  ---------------------------
+  ----------------------
+  -----------------
+  ------------
+  -------
+  --
+  The --no-warn-unused-cli option is deprecated.  Use -Wno-unused-cli instead.
+  -- The CXX compiler identification is GNU 14.4.0
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: <conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-c++ - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- The CUDA compiler identification is NVIDIA 12.9.86 with host compiler GNU 14.4.0
+  -- Detecting CUDA compiler ABI info
+  -- Detecting CUDA compiler ABI info - done
+  -- Check for working CUDA compiler: <conda>/envs/cs_nvmain/bin/nvcc - skipped
+  -- Detecting CUDA compile features
+  -- Detecting CUDA compile features - done
+  -- Configuring done (2.2s)
+  -- Generating done (0.0s)
+  -- Build files have been written to: <home>/exp014/nvMolKit/_cmake_test_compile/build
+  --
+  -------
+  ------------
+  -----------------
+  ----------------------
+  ---------------------------
+  --------------------------------
+  -- Trying 'Ninja' generator - success
+  --------------------------------------------------------------------------------
+
+  Configuring Project
+    Working directory:
+      <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-build
+    Command:
+      <conda>/envs/cs_nvmain/bin/cmake <home>/exp014/nvMolKit -G Ninja --no-warn-unused-cli -DCMAKE_INSTALL_PREFIX:PATH=<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit -DPYTHON_VERSION_STRING:STRING=3.14.10 -DSKBUILD:INTERNAL=TRUE -DCMAKE_MODULE_PATH:PATH=<conda>/envs/cs_nvmain/lib/python3.14/site-packages/skbuild/resources/cmake -DPYTHON_EXECUTABLE:PATH=<conda>/envs/cs_nvmain/bin/python -DPYTHON_INCLUDE_DIR:PATH=<conda>/envs/cs_nvmain/include/python3.14 -DPYTHON_LIBRARY:PATH=<conda>/envs/cs_nvmain/lib/libpython3.14.so -DPython_EXECUTABLE:PATH=<conda>/envs/cs_nvmain/bin/python -DPython_ROOT_DIR:PATH=<conda>/envs/cs_nvmain -DPython_FIND_REGISTRY:STRING=NEVER -DPython_INCLUDE_DIR:PATH=<conda>/envs/cs_nvmain/include/python3.14 -DPython_NumPy_INCLUDE_DIRS:PATH=<conda>/envs/cs_nvmain/lib/python3.14/site-packages/numpy/_core/include -DPython3_EXECUTABLE:PATH=<conda>/envs/cs_nvmain/bin/python -DPython3_ROOT_DIR:PATH=<conda>/envs/cs_nvmain -DPython3_FIND_REGISTRY:STRING=NEVER -DPython3_INCLUDE_DIR:PATH=<conda>/envs/cs_nvmain/include/python3.14 -DPython3_NumPy_INCLUDE_DIRS:PATH=<conda>/envs/cs_nvmain/lib/python3.14/site-packages/numpy/_core/include -DCMAKE_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ar -DCMAKE_CXX_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_C_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ranlib -DCMAKE_CXX_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_C_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_LINKER=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ld -DCMAKE_STRIP=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-strip -DCMAKE_BUILD_TYPE=Release -DNVMOLKIT_EXTRA_DEV_FLAGS=OFF -DNVMOLKIT_BUILD_PYTHON_BINDINGS=ON -DNVMOLKIT_BUILD_TESTS=OFF -DNVMOLKIT_BUILD_BENCHMARKS=OFF -DNVMOLKIT_CUDA_TARGET_MODE=native -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<conda>/envs/cs_nvmain -DCMAKE_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ar -DCMAKE_CXX_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_C_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ranlib -DCMAKE_CXX_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_C_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_LINKER=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ld -DCMAKE_STRIP=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-strip -DCMAKE_BUILD_TYPE=Release
+
+  The --no-warn-unused-cli option is deprecated.  Use -Wno-unused-cli instead.
+  -- The CXX compiler identification is GNU 14.4.0
+  -- The CUDA compiler identification is NVIDIA 12.9.86 with host compiler GNU 14.4.0
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: <conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-c++ - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- Detecting CUDA compiler ABI info
+  -- Detecting CUDA compiler ABI info - done
+  -- Check for working CUDA compiler: <conda>/envs/cs_nvmain/bin/nvcc - skipped
+  -- Detecting CUDA compile features
+  -- Detecting CUDA compile features - done
+  -- Found CUDAToolkit: <conda>/envs/cs_nvmain/targets/x86_64-linux/include (found version "12.9.86")
+  -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+  -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+  -- Found Threads: TRUE
+  -- CCCL not found, using bundled CUDA headers
+  -- NVMOLKIT_CUDA_TARGET_MODE=native: Using native CUDA architecture for fast local builds
+  nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+  -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+  -- Found OpenMP: TRUE (found version "4.5") found components: CXX
+  -- Found Python: <conda>/envs/cs_nvmain/include/python3.14 (found version "3.14.10") found components: Development.Module
+  -- Finding boost libs: serialization;iostreams;python314;numpy314
+  -- NVMOLKIT_BUILD_PYTHON_BINDINGS set on, Building python bindings
+  -- NVMOLKIT_BUILD_TESTS set off, Not building tests
+  -- NVMOLKIT_BUILD_BENCHMARKS set off, Not building benchmarks
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:23 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:36 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:42 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:49 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:59 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:68 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:89 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:97 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:114 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:123 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:132 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:141 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:149 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:156 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:164 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  -- Configuring done (57.4s)
+  -- Generating done (0.1s)
+  -- Build files have been written to: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-build
+  [1/302] Scanning <home>/exp014/nvMolKit/src/substruct/packed_bonds.cpp for CXX dependencies
+  [2/302] Generating CXX dyndep file src/substruct/CMakeFiles/packed_bonds.dir/CXX.dd
+  [3/302] Scanning <home>/exp014/nvMolKit/src/forcefields/batched_forcefield.cpp for CXX dependencies
+  [4/302] Generating CXX dyndep file src/forcefields/CMakeFiles/batched_forcefield.dir/CXX.dd
+  [5/302] Scanning <home>/exp014/nvMolKit/src/utils/exceptions.cpp for CXX dependencies
+  [6/302] Scanning <home>/exp014/nvMolKit/src/utils/openmp_helpers.cpp for CXX dependencies
+  [7/302] Generating CXX dyndep file src/utils/CMakeFiles/exceptions.dir/CXX.dd
+  [8/302] Generating CXX dyndep file src/utils/CMakeFiles/openmp_helpers.dir/CXX.dd
+  [9/302] Scanning <home>/exp014/nvMolKit/src/utils/device.cpp for CXX dependencies
+  [10/302] Generating CXX dyndep file src/utils/CMakeFiles/device.dir/CXX.dd
+  [11/302] Scanning <home>/exp014/nvMolKit/src/utils/p2p.cpp for CXX dependencies
+  [12/302] Building CUDA object src/CMakeFiles/symmetricEigenSolver.dir/symmetric_eigensolver.cu.o
+  FAILED: [code=1] src/CMakeFiles/symmetricEigenSolver.dir/symmetric_eigensolver.cu.o
+  <conda>/envs/cs_nvmain/bin/nvcc -forward-unknown-to-host-compiler -DNVMOLKIT_CUDA_CC_100=0 -DNVMOLKIT_CUDA_CC_103=0 -DNVMOLKIT_CUDA_CC_107=0 -DNVMOLKIT_CUDA_CC_120=1 -DNVMOLKIT_CUDA_CC_80=0 -DNVMOLKIT_CUDA_CC_86=0 -DNVMOLKIT_CUDA_CC_89=0 -DNVMOLKIT_CUDA_CC_90=0 -DsymmetricEigenSolver_EXPORTS -I<home>/exp014/nvMolKit -isystem <conda>/envs/cs_nvmain/targets/x86_64-linux/include -O3 -DNDEBUG -std=c++20 -arch=native -Xcompiler=-fPIC -Wno-deprecated-gpu-targets --default-stream=per-thread --use_fast_math -MD -MT src/CMakeFiles/symmetricEigenSolver.dir/symmetric_eigensolver.cu.o -MF src/CMakeFiles/symmetricEigenSolver.dir/symmetric_eigensolver.cu.o.d -x cu -c <home>/exp014/nvMolKit/src/symmetric_eigensolver.cu -o src/CMakeFiles/symmetricEigenSolver.dir/symmetric_eigensolver.cu.o
+  <home>/exp014/nvMolKit/src/symmetric_eigensolver.cu:17:10: fatal error: curand_kernel.h: No such file or directory
+     17 | #include <curand_kernel.h>
+        |          ^~~~~~~~~~~~~~~~~
+  compilation terminated.
+  [13/302] Scanning <home>/exp014/nvMolKit/src/forcefields/forcefield_constraints.cpp for CXX dependencies
+  [14/302] Building CXX object src/utils/CMakeFiles/exceptions.dir/exceptions.cpp.o
+  [15/302] Building CXX object src/forcefields/CMakeFiles/batched_forcefield.dir/batched_forcefield.cpp.o
+  [16/302] Scanning <home>/exp014/nvMolKit/rdkit_extensions/dist_geom_flattened_builder.cpp for CXX dependencies
+  [17/302] Scanning <home>/exp014/nvMolKit/rdkit_extensions/bounds_matrix.cpp for CXX dependencies
+  [18/302] Scanning <home>/exp014/nvMolKit/src/embedder_utils.cpp for CXX dependencies
+  [19/302] Building CXX object src/utils/CMakeFiles/device.dir/device.cpp.o
+  [20/302] Scanning <home>/exp014/nvMolKit/rdkit_extensions/mmff_flattened_builder.cpp for CXX dependencies
+  [21/302] Scanning <home>/exp014/nvMolKit/src/substruct/molecules.cpp for CXX dependencies
+  [22/302] Building CUDA object src/forcefields/CMakeFiles/ff_kernel_utils.dir/kernel_utils.cu.o
+  [23/302] Building CUDA object src/CMakeFiles/triangle_smooth.dir/triangle_smooth.cu.o
+  ninja: build stopped: subcommand failed.
+  Traceback (most recent call last):
+    File "<conda>/envs/cs_nvmain/lib/python3.14/site-packages/skbuild/setuptools_wrap.py", line 669, in setup
+      cmkr.make(make_args, install_target=cmake_install_target, env=env)
+      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "<conda>/envs/cs_nvmain/lib/python3.14/site-packages/skbuild/cmaker.py", line 695, in make
+      self.make_impl(clargs=clargs, config=config, source_dir=source_dir, install_target=None, env=env)
+      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "<conda>/envs/cs_nvmain/lib/python3.14/site-packages/skbuild/cmaker.py", line 742, in make_impl
+      raise SKBuildError(msg)
+
+  An error occurred while building with CMake.
+    Command:
+      <conda>/envs/cs_nvmain/bin/cmake --build . --config Release --
+    Install target:
+      internal build step [valid]
+    Source directory:
+      <home>/exp014/nvMolKit
+    Working directory:
+      <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-build
+  Please check the install target is valid and see CMake's output for more information.
+
+  error: subprocess-exited-with-error
+  
+  × Building wheel for nvMolKit (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> No available output.
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  full command: <conda>/envs/cs_nvmain/bin/python <conda>/envs/cs_nvmain/lib/python3.14/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py build_wheel /tmp/tmpbv21vbjn
+  cwd: <home>/exp014/nvMolKit
+  Building wheel for nvMolKit (pyproject.toml): finished with status 'error'
+  ERROR: Failed building wheel for nvMolKit
+Failed to build nvMolKit
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> nvMolKit

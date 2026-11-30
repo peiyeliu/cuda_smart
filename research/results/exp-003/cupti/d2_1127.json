@@ -1,0 +1,52 @@
+{
+ "arm": "d2",
+ "budget": 1000,
+ "warps": 8,
+ "catalog": "experiments/exp-003/catalog/catalog_v2_1127.npz",
+ "patterns": 1155,
+ "n_mols": 99871,
+ "median_kernel_busy_s": 0.5251610889999999,
+ "reps": [
+  {
+   "rep": 0,
+   "n_events": 180,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.46510653599999996,
+   "kernel_sum_s": 0.46510653599999996,
+   "cuda_event_kernel_ms": 468.810560464859
+  },
+  {
+   "rep": 1,
+   "n_events": 180,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.5466445719999997,
+   "kernel_sum_s": 0.5466445719999998,
+   "cuda_event_kernel_ms": 550.7484841346741
+  },
+  {
+   "rep": 2,
+   "n_events": 180,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.47441738,
+   "kernel_sum_s": 0.47441738,
+   "cuda_event_kernel_ms": 478.5521922111511
+  },
+  {
+   "rep": 3,
+   "n_events": 180,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.557466714,
+   "kernel_sum_s": 0.557466714,
+   "cuda_event_kernel_ms": 562.0542726516724
+  },
+  {
+   "rep": 4,
+   "n_events": 180,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.5251610889999999,
+   "kernel_sum_s": 0.5251610889999999,
+   "cuda_event_kernel_ms": 529.3588218688965
+  }
+ ],
+ "commit": "53e768eb416130e80b1807dbf6556a1e0dc84af4"
+}

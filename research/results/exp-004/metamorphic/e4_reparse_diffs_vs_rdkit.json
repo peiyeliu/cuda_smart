@@ -1,0 +1,342 @@
+[
+ {
+  "variant": 1,
+  "kind": "only_v0",
+  "mol": 161565,
+  "pat": 864,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "C=C(C)[C@H]1CC2=C(C(=O)OC)C=C(O2)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1",
+  "smiv": "C=C(C)[C@H]1Cc2oc(cc2C(=O)OC)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1"
+ },
+ {
+  "variant": 1,
+  "kind": "only_v0",
+  "mol": 340011,
+  "pat": 1142,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "Cc1nc2sc1-c1cc3c(c(c1)S(=O)(=O)NCCCCCNC(=O)c1cccc(n1)N2)C(=O)N([C@@H](C)C1CC1)C3",
+  "smiv": "CC1=C2SC(=N1)Nc1cccc(n1)C(=O)NCCCCCNS(=O)(=O)c1cc2cc2c1C(=O)N([C@@H](C)C1CC1)C2"
+ },
+ {
+  "variant": 1,
+  "kind": "only_v0",
+  "mol": 575503,
+  "pat": 864,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "CC1NC(=O)CCSCc2cccc(c2)CSC[C@@H](C(N)=O)NC(=O)[C@]2(C)CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)C2=CN=C1S2",
+  "smiv": "CC1NC(=O)CCSCc2cccc(c2)CSC[C@@H](C(N)=O)NC(=O)[C@]2(C)CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)c2cnc1s2"
+ },
+ {
+  "variant": 1,
+  "kind": "only_v0",
+  "mol": 707576,
+  "pat": 504,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "C[C@@H]1NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](Cc2ccccc2)N2C[C@H](Cc3cnc[nH]3)NC(=O)[C@H](CSCC2=O)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc2ccc(O)cc2)CSSC[C@@H](C(=O)N[C@@H](Cc2ccc(O)cc2)C(N)=O)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+  "smiv": "C[C@@H]1NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](Cc2ccccc2)N2C[C@H](Cc3cnc[nH]3)NC(=O)[C@H](CSCC2=O)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc2ccc(O)cc2)CSSC[C@@H](C(=O)N[C@@H](Cc2ccc(O)cc2)C(N)=O)NC(=O)[C@H](Cc2ccccc2)NC1=O"
+ },
+ {
+  "variant": 1,
+  "kind": "only_v0",
+  "mol": 789638,
+  "pat": 504,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "O=C([O-])C(F)(F)F.O=C([O-])C(F)(F)F.c1ccc2c(c1)c1cc[n+]2CCSCC[n+]2ccc(c3ccccc32)NCCOCCN1",
+  "smiv": "O=C([O-])C(F)(F)F.O=C([O-])C(F)(F)F.c1ccc2c(c1)c1cc[n+]2CCSCC[n+]2ccc(c3ccccc32)NCCOCCN1"
+ },
+ {
+  "variant": 1,
+  "kind": "only_v0",
+  "mol": 980725,
+  "pat": 504,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "CC[C@H](C)[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CSSC[C@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]([C@@H](C)CC)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+  "smiv": "CC[C@H](C)[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CSSC[C@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]([C@@H](C)CC)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 17024,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)[C@@H]1OC(C)=O)OC3O",
+  "smiv": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2c2cc(C)c(o2)[C@@H]1OC(C)=O)OC3O"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 22067,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C=O)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)C1OC(C)=O)OC3=O",
+  "smiv": "C=C(C=O)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2c2cc(C)c(o2)C1OC(C)=O)OC3=O"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 22672,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C(=O)OC)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)C1OC(C)=O)OC3=O",
+  "smiv": "C=C(C(=O)OC)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2c2cc(C)c(o2)C1OC(C)=O)OC3=O"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 92228,
+  "pat": 815,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "O=C(O)COc1c(OCC(=O)O)c2cc3nc(c(-c4ccccc4)c4ccc([nH]4)c(-c4ccccc4)c4nc(cc1s2)C=C4)C=C3",
+  "smiv": "O=C(O)COC1=C2C=C3C=CC(=N3)C(c3ccccc3)=c3ccc([nH]3)=C(c3ccccc3)C3=NC(=CC(=C1OCC(=O)O)S2)C=C3"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 92228,
+  "pat": 948,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "O=C(O)COc1c(OCC(=O)O)c2cc3nc(c(-c4ccccc4)c4ccc([nH]4)c(-c4ccccc4)c4nc(cc1s2)C=C4)C=C3",
+  "smiv": "O=C(O)COC1=C2C=C3C=CC(=N3)C(c3ccccc3)=c3ccc([nH]3)=C(c3ccccc3)C3=NC(=CC(=C1OCC(=O)O)S2)C=C3"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 105213,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)[C@@H]1OC(C)=O)OC3=O",
+  "smiv": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2c2cc(C)c(o2)[C@@H]1OC(C)=O)OC3=O"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 161565,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C)[C@H]1CC2=C(C(=O)OC)C=C(O2)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1",
+  "smiv": "C=C(C)[C@H]1Cc2oc(cc2C(=O)OC)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 327540,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C)[C@H]1C[C@H](OC(C)=O)C2=C[C@@H](C[C@]3(C)O[C@H]3C3=CC(C)=C(O3)[C@@H]1OC(C)=O)OC2=O",
+  "smiv": "C=C(C)[C@H]1C[C@H](OC(C)=O)C2=C[C@@H](C[C@]3(C)O[C@H]3c3cc(C)c(o3)[C@@H]1OC(C)=O)OC2=O"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 358683,
+  "pat": 504,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "CC[C@@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+  "smiv": "CC[C@@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 359151,
+  "pat": 504,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+  "smiv": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2"
+ },
+ {
+  "variant": 1,
+  "kind": "only_variant",
+  "mol": 977330,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C)[C@@H]1C/C=C2\\C(=O)O[C@@H](C[C@@]3(C)O[C@@H]3C3=CC(C=O)=C(C1)O3)[C@@H]2OC(C)=O",
+  "smiv": "C=C(C)[C@@H]1C/C=C2\\C(=O)O[C@@H](C[C@@]3(C)O[C@@H]3c3cc(C=O)c(o3)C1)[C@@H]2OC(C)=O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_v0",
+  "mol": 161565,
+  "pat": 864,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "C=C(C)[C@H]1CC2=C(C(=O)OC)C=C(O2)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1",
+  "smiv": "C=C(C)[C@H]1Cc2oc(cc2C(=O)OC)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1"
+ },
+ {
+  "variant": 2,
+  "kind": "only_v0",
+  "mol": 340011,
+  "pat": 1142,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "Cc1nc2sc1-c1cc3c(c(c1)S(=O)(=O)NCCCCCNC(=O)c1cccc(n1)N2)C(=O)N([C@@H](C)C1CC1)C3",
+  "smiv": "CC1=C2SC(=N1)Nc1cccc(n1)C(=O)NCCCCCNS(=O)(=O)c1cc2cc2c1C(=O)N([C@@H](C)C1CC1)C2"
+ },
+ {
+  "variant": 2,
+  "kind": "only_v0",
+  "mol": 575503,
+  "pat": 864,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "CC1NC(=O)CCSCc2cccc(c2)CSC[C@@H](C(N)=O)NC(=O)[C@]2(C)CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)C2=CN=C1S2",
+  "smiv": "CC1NC(=O)CCSCc2cccc(c2)CSC[C@@H](C(N)=O)NC(=O)[C@]2(C)CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)[C@H](Cc2c[nH]c3ccc(F)cc23)NC(=O)c2cnc1s2"
+ },
+ {
+  "variant": 2,
+  "kind": "only_v0",
+  "mol": 707576,
+  "pat": 504,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "C[C@@H]1NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](Cc2ccccc2)N2C[C@H](Cc3cnc[nH]3)NC(=O)[C@H](CSCC2=O)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc2ccc(O)cc2)CSSC[C@@H](C(=O)N[C@@H](Cc2ccc(O)cc2)C(N)=O)NC(=O)[C@H](Cc2ccccc2)NC1=O",
+  "smiv": "C[C@@H]1NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](Cc2ccccc2)N2C[C@H](Cc3cnc[nH]3)NC(=O)[C@H](CSCC2=O)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc2ccc(O)cc2)CSSC[C@@H](C(=O)N[C@@H](Cc2ccc(O)cc2)C(N)=O)NC(=O)[C@H](Cc2ccccc2)NC1=O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_v0",
+  "mol": 789638,
+  "pat": 504,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "O=C([O-])C(F)(F)F.O=C([O-])C(F)(F)F.c1ccc2c(c1)c1cc[n+]2CCSCC[n+]2ccc(c3ccccc32)NCCOCCN1",
+  "smiv": "O=C([O-])C(F)(F)F.O=C([O-])C(F)(F)F.c1ccc2c(c1)c1cc[n+]2CCSCC[n+]2ccc(c3ccccc32)NCCOCCN1"
+ },
+ {
+  "variant": 2,
+  "kind": "only_v0",
+  "mol": 980725,
+  "pat": 504,
+  "rdkit_v0": true,
+  "rdkit_variant": false,
+  "smi0": "CC[C@H](C)[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CSSC[C@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]([C@@H](C)CC)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+  "smiv": "CC[C@H](C)[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CSSC[C@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]([C@@H](C)CC)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 17024,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)[C@@H]1OC(C)=O)OC3O",
+  "smiv": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2c2cc(C)c(o2)[C@@H]1OC(C)=O)OC3O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 22067,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C=O)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)C1OC(C)=O)OC3=O",
+  "smiv": "C=C(C=O)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2c2cc(C)c(o2)C1OC(C)=O)OC3=O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 22672,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C(=O)OC)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)C1OC(C)=O)OC3=O",
+  "smiv": "C=C(C(=O)OC)[C@H]1CC(OC(C)=O)[C@@]23O[C@@H]2C(C[C@]2(C)O[C@H]2c2cc(C)c(o2)C1OC(C)=O)OC3=O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 92228,
+  "pat": 815,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "O=C(O)COc1c(OCC(=O)O)c2cc3nc(c(-c4ccccc4)c4ccc([nH]4)c(-c4ccccc4)c4nc(cc1s2)C=C4)C=C3",
+  "smiv": "O=C(O)COC1=C2C=C3C=CC(=N3)C(c3ccccc3)=c3ccc([nH]3)=C(c3ccccc3)C3=NC(=CC(=C1OCC(=O)O)S2)C=C3"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 92228,
+  "pat": 948,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "O=C(O)COc1c(OCC(=O)O)c2cc3nc(c(-c4ccccc4)c4ccc([nH]4)c(-c4ccccc4)c4nc(cc1s2)C=C4)C=C3",
+  "smiv": "O=C(O)COC1=C2C=C3C=CC(=N3)C(c3ccccc3)=c3ccc([nH]3)=C(c3ccccc3)C3=NC(=CC(=C1OCC(=O)O)S2)C=C3"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 105213,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2C2=CC(C)=C(O2)[C@@H]1OC(C)=O)OC3=O",
+  "smiv": "C=C(CO)[C@H]1C[C@H](O)[C@@]23O[C@@H]2[C@@H](C[C@]2(C)O[C@H]2c2cc(C)c(o2)[C@@H]1OC(C)=O)OC3=O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 161565,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C)[C@H]1CC2=C(C(=O)OC)C=C(O2)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1",
+  "smiv": "C=C(C)[C@H]1Cc2oc(cc2C(=O)OC)[C@H]2O[C@]2(C)C[C@@H]2OC(=O)[C@]3(O[C@@H]23)[C@H](OC(C)=O)C1"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 327540,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C)[C@H]1C[C@H](OC(C)=O)C2=C[C@@H](C[C@]3(C)O[C@H]3C3=CC(C)=C(O3)[C@@H]1OC(C)=O)OC2=O",
+  "smiv": "C=C(C)[C@H]1C[C@H](OC(C)=O)C2=C[C@@H](C[C@]3(C)O[C@H]3c3cc(C)c(o3)[C@@H]1OC(C)=O)OC2=O"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 358683,
+  "pat": 504,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "CC[C@@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+  "smiv": "CC[C@@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 359151,
+  "pat": 504,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2",
+  "smiv": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CSSC[C@@H]3NC(=O)[C@H](C(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCCN)NC(=O)[C@@H]4CSSC[C@H](NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H](CSSC[C@H](NC(=O)CNC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CO)NC1=O)C(=O)N[C@@H](CO)C(=O)N4)NC(=O)[C@@H]1CCCN1C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc1ccc(O)cc1)NC3=O)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H]([C@@H](C)CC)C(=O)N1CCC[C@H]1C(=O)N2"
+ },
+ {
+  "variant": 2,
+  "kind": "only_variant",
+  "mol": 977330,
+  "pat": 603,
+  "rdkit_v0": false,
+  "rdkit_variant": true,
+  "smi0": "C=C(C)[C@@H]1C/C=C2\\C(=O)O[C@@H](C[C@@]3(C)O[C@@H]3C3=CC(C=O)=C(C1)O3)[C@@H]2OC(C)=O",
+  "smiv": "C=C(C)[C@@H]1C/C=C2\\C(=O)O[C@@H](C[C@@]3(C)O[C@@H]3c3cc(C=O)c(o3)C1)[C@@H]2OC(C)=O"
+ }
+]

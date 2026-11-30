@@ -1,0 +1,64 @@
+{
+ "env": {
+  "nvmolkit": "0.7.0",
+  "nvmolkit_path": "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/__init__.py",
+  "rdkit": "2026.03.6",
+  "python": "3.14.10"
+ },
+ "n_answered": 1127,
+ "n_patterns": 1155,
+ "rejected": {
+  "480": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 3 disconnected components: C(=O)O[C,H1].C(=O)O[C,H1].C(=O)O[C,H1]",
+  "645": "Too many recursive SMARTS patterns (maximum 32 supported)",
+  "657": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 4 disconnected components: C#N.C#N.C#N.C#N",
+  "659": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: [N,n;H0;+;!$(N~O);!$(n~O)].[N,n;H0;+;!$(N~O);!$(n~O)]",
+  "660": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: P([O&D1])=O.P([O&D1])=O",
+  "661": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: [C,c]S(=O)(=O)[O&D1].[C,c]S(=O)(=O)[O&D1]",
+  "662": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 3 disconnected components: C(=O)[O&D1].C(=O)[O&D1].C(=O)[O&D1]",
+  "663": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 3 disconnected components: [#53].[#53].[#53]",
+  "664": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 4 disconnected components: [N&!$(N=[N,O,S,C])&!$(NS(=O)=O)&!$(NC(F)(F)F)&!$(NC#N)&!$(NC=O)&!$(NC=S)&!$(NC=N)&!$(N#C)&!$(N-c",
+  "665": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 4 disconnected components: [$([N&+](=O)[O&-]),$(N(=O)=O)].[$([N&+](=O)[O&-]),$(N(=O)=O)].[$([N&+](=O)[O&-]),$(N(=O)=O)].[$(",
+  "666": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 5 disconnected components: a[O&D1].a[O&D1].a[O&D1].a[O&D1].a[O&D1]",
+  "667": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 7 disconnected components: C[O&D1].C[O&D1].C[O&D1].C[O&D1].C[O&D1].C[O&D1].C[O&D1]",
+  "668": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 7 disconnected components: [Cl,Br,I].[Cl,Br,I].[Cl,Br,I].[Cl,Br,I].[Cl,Br,I].[Cl,Br,I].[Cl,Br,I]",
+  "721": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: c1c([O&D1])c(-[Cl,Br,I])c(-[Cl,Br,I])cc1.c1c([O&D1])c(-[Cl,Br,I])c(-[Cl,Br,I])cc1",
+  "722": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: c1c([O&D1])c(-[Cl,Br,I])cc(-[Cl,Br,I])c1.c1c([O&D1])c(-[Cl,Br,I])cc(-[Cl,Br,I])c1",
+  "723": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: c1c([O&D1])ccc(-[Cl,Br,I])c1-[Cl,Br,I].c1c([O&D1])ccc(-[Cl,Br,I])c1-[Cl,Br,I]",
+  "724": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: c1(-[Cl,Br,I])c([O&D1])c(-[Cl,Br,I])ccc1.c1(-[Cl,Br,I])c([O&D1])c(-[Cl,Br,I])ccc1",
+  "758": "Too many recursive SMARTS patterns (maximum 32 supported)",
+  "801": "Too many recursive SMARTS patterns (maximum 32 supported)",
+  "802": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 4 disconnected components: [N&!$(N=[N,O,S,C])&!$(NS(=O)=O)&!$(NC(F)(F)F)&!$(NC#N)&!$(NC=O)&!$(NC=S)&!$(NC=N)&!$(N#C)&!$(Nc)",
+  "808": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 4 disconnected components: [C,S,P](=O)[O&H1].[C,S,P](=O)[O&H1].[C,S,P](=O)[O&H1].[C,S,P](=O)[O&H1]",
+  "961": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: C#N.C#N",
+  "962": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: [C&X3](=O)[O&H1].[C&X3](=O)[O&H1]",
+  "965": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 4 disconnected components: [F,Cl,Br,I].[F,Cl,Br,I].[F,Cl,Br,I].[F,Cl,Br,I]",
+  "994": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: a-[N&+](=O)[O&-].a-[N&+](=O)[O&-]",
+  "1026": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 3 disconnected components: [#6]OP(=O)(*)O[#6].[#6]OP(=O)(*)O[#6].[#6]OP(=O)(*)O[#6]",
+  "1153": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: [n&+][O&-&X1].[n&+][O&-&X1]",
+  "1154": "Fragment queries (disconnected SMARTS patterns) are not supported. Query has 2 disconnected components: [N&+](=O)[O&-].[N&+](=O)[O&-]"
+ },
+ "configs": {
+  "lib_dfs_b2048": {
+   "n_mols": 250000,
+   "nv_hits": 1740301,
+   "gt_hits": 1740310,
+   "FP": 0,
+   "FN": 9,
+   "per_pattern": {
+    "829:FN": 7,
+    "1042:FN": 2
+   }
+  },
+  "raw_dfs_b4096": {
+   "n_mols": 250000,
+   "nv_hits": 1740301,
+   "gt_hits": 1740310,
+   "FP": 0,
+   "FN": 9,
+   "per_pattern": {
+    "829:FN": 7,
+    "1042:FN": 2
+   }
+  }
+ }
+}

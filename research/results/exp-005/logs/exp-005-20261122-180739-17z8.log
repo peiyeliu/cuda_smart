@@ -1,0 +1,12 @@
+[jobrunner] job exp-005-20261122-180739-17z8 start 2026-11-23T02:07:42+00:00 gpus=[] cpus=4
+[jobrunner] code: 0c27fdf262c3b77569292f6e16c31bd845bab055 (uncommitted changes snapshotted, base 6d29191205a3) run dir <job-runs>/exp-005-20261122-180739-17z8
+[jobrunner] cmd: bash -c PACK_CHUNKS=data/er/chunks <conda>/envs/cuda_smart/bin/python experiments/exp-003/pack_all.py --procs 4 --out data/er/packed256 && <conda>/envs/cuda_smart/bin/python data/build_blobstore.py data/er/chunks data/er/blobs
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-180739-17z8
+Traceback (most recent call last):
+  File "<job-runs>/exp-005-20261122-180739-17z8/experiments/exp-003/pack_all.py", line 42, in <module>
+    n = chunk_bases(); bases = np.concatenate([[0], np.cumsum(n)[:-1]]); t0 = time.time()
+  File "<job-runs>/exp-005-20261122-180739-17z8/experiments/exp-003/pack_all.py", line 14, in chunk_bases
+    n = [len(pickle.load(open(c, "rb"))[0]) for c in CH]; json.dump(n, open(IDX, "w")); return n
+                                                                       ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/er/chunks/chunks_index.json'
+[jobrunner] job exp-005-20261122-180739-17z8 exit code 1 at 2026-11-23T02:07:42+00:00

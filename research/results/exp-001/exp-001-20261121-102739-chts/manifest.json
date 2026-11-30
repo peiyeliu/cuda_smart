@@ -1,0 +1,50 @@
+{
+  "id": "exp-001-20261121-102739-chts",
+  "exp": "exp-001",
+  "owner": "<worker-1>",
+  "status": "error",
+  "error": "runner process disappeared (machine restart or killed)",
+  "cmd": [
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-001/rdkit_baselines.py",
+    "--mode",
+    "R3",
+    "--data",
+    "sub100k",
+    "--repeats",
+    "6",
+    "--procs",
+    "22",
+    "--tag",
+    "supported_subset",
+    "--subset-file",
+    "data/chembl36/gt/supported_ids.npy",
+    "--save-hits",
+    "data/chembl36/gt/R3_supported.npz"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "gpus": 0,
+  "cpus": 22,
+  "gpu_share": false,
+  "mem_gb": 0,
+  "created": "2026-11-21T18:27:39+00:00",
+  "ended": "2026-11-21T19:12:26+00:00",
+  "log": "<repo>/research/results/exp-001/logs/exp-001-20261121-102739-chts.log",
+  "provenance": {
+    "commit": "a517b6f2a210185a10be808cd0b75427069c27e6",
+    "base_commit": "1c4fbbb9e35d824efb2075f26319334b2e81aa35",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-001-20261121-102739-chts",
+    "excluded_large_files": [],
+    "changes": "11 files changed, 487 insertions(+), 1 deletion(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "paper/main.tex",
+      "research/results/exp-001/logs/cpufreq_r1r2_clean.csv",
+      "research/results/exp-001/logs/exp-001-20261121-010535-k2rn.log"
+    ]
+  },
+  "reproduce": "jobrunner job rerun exp-001-20261121-102739-chts   # or: jobrunner job checkout exp-001-20261121-102739-chts <dir>"
+}

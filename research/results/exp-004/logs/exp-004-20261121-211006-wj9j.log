@@ -1,0 +1,29 @@
+[jobrunner] job exp-004-20261121-211006-wj9j start 2026-11-22T05:10:07+00:00 gpus=[] cpus=4
+[jobrunner] code: 9bbbee2e31dadc29e2c108dad6bf403593caad47 (uncommitted changes snapshotted, base d6816310029a) run dir <job-runs>/exp-004-20261121-211006-wj9j
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python data/zinc_sample.py run --procs 4
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-211006-wj9j
+{"files": 1721, "total_bytes": 87320547813, "avg_line_bytes": 57.05631315448028, "est_molecules": 1530427449.3968642, "p": 0.0069261695509822575}
+Traceback (most recent call last):
+  File "<job-runs>/exp-004-20261121-211006-wj9j/data/zinc_sample.py", line 52, in <module>
+    for f, n, k in ex.map(work, tasks):
+                   ~~~~~~^^^^^^^^^^^^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "<conda>/envs/cuda_smart/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "<conda>/envs/cuda_smart/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "<conda>/envs/cuda_smart/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<job-runs>/exp-004-20261121-211006-wj9j/data/zinc_sample.py", line 40, in work
+    else: raise RuntimeError(f"failed {t}/{f}")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: failed CD/CDAE.smi
+[jobrunner] job exp-004-20261121-211006-wj9j exit code 1 at 2026-11-22T05:28:42+00:00

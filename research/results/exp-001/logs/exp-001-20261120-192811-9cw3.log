@@ -1,0 +1,7 @@
+[jobrunner] job exp-001-20261120-192811-9cw3 start 2026-11-21T03:28:11+00:00 gpus=[] cpus=2
+[jobrunner] code: 21891ff1b20854a63c8d91e92e92cc703d2ec4fe (uncommitted changes snapshotted, base c52d128b44bd) run dir <job-runs>/exp-001-20261120-192811-9cw3
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-001/prep_chembl.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261120-192811-9cw3
+{'total': 2854815, 'parsed': 2854800, 'failed': 15, 'parse_rate': 0.9999947457190747, 'chunks': 12, 'heavy_mean': 31.12543855961889, 'heavy_pcts': {'1': 13.0, '25': 23.0, '50': 28.0, '75': 34.0, '99': 98.0, '99.9': 268.0}, 'heavy_max': 780, 'frac_gt64': 0.02391656158049601, 'frac_gt128': 0.005566764747092616, 'n_gt64': 68277, 'n_gt128': 15892}
+[jobrunner] job exp-001-20261120-192811-9cw3 exit code 0 at 2026-11-21T03:32:42+00:00
+[jobrunner] 1 file(s) written inside the run dir were moved to <repo>/research/results/exp-001/exp-001-20261120-192811-9cw3/worktree-outputs

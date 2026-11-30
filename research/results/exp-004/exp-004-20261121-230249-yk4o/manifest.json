@@ -1,0 +1,72 @@
+{
+  "id": "exp-004-20261121-230249-yk4o",
+  "exp": "exp-004",
+  "owner": "<worker-1>",
+  "status": "killed",
+  "exit_code": -15,
+  "cmd": [
+    "nice",
+    "-n",
+    "19",
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-004/fuzz_run.py",
+    "--batches",
+    "0:100",
+    "--gt-procs",
+    "20",
+    "--threads",
+    "20",
+    "--arms",
+    "cpu-d2,cpu-c2"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261121-230249-yk4o",
+  "gpus": 0,
+  "cpus": 20,
+  "gpu_share": false,
+  "mem_gb": 16.0,
+  "gpu_ids": [],
+  "created": "2026-11-22T07:02:49+00:00",
+  "started": "2026-11-22T07:02:49+00:00",
+  "ended": "2026-11-22T07:23:27+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-230249-yk4o.log",
+  "provenance": {
+    "commit": "1002d925367a8533e74164976d653b75239ca1e5",
+    "base_commit": "5ec132b1dc3cd7732f3c1413df47b339a2efa9af",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-230249-yk4o",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "11 files changed, 488 insertions(+), 1 deletion(-)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/exp-004-20261121-225755-yfdp/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261121-225755-yfdp.log"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "worktree_outputs": {
+    "dir": "<repo>/research/results/exp-004/exp-004-20261121-230249-yk4o/worktree-outputs",
+    "paths": [
+      "data/edge/gt/gt_b0000.npz",
+      "data/edge/gt/gt_b0001.npz",
+      "data/edge/gt/gt_b0002.npz",
+      "data/edge/gt/gt_b0003.npz",
+      "data/edge/gt/gt_b0004.npz",
+      "data/edge/gt/gt_b0005.npz"
+    ]
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-230249-yk4o   # or: jobrunner job checkout exp-004-20261121-230249-yk4o <dir>"
+}

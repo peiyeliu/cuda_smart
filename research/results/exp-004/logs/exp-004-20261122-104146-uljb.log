@@ -1,0 +1,75 @@
+[jobrunner] job exp-004-20261122-104146-uljb start 2026-11-22T18:41:49+00:00 gpus=[0] cpus=4
+[jobrunner] code: cb49a8e4decec505e7835a097eac880af24f2f81 (uncommitted changes snapshotted, base 58c1aea49bad) run dir <job-runs>/exp-004-20261122-104146-uljb
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-004/nv_fuzz_validate.py 24
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-104146-uljb
+disagreeing patterns total: 2935
+97 97390 [!H]=[hh2] | direct: disagree on 1 of 300 example reproduced: True
+54 54395 [r8;h1]~[H1,z6!D0] | direct: disagree on 1 of 300 example reproduced: True
+63 63179 [h&!$([!v0&18H](#[!a;!$([*&-2](:[R6]~[r8])=;@[F;h0&!H1])]=,#[X6;h1&H2] | direct: disagree on 1 of 300 example reproduced: True
+0 273 N(!@n)-,=[h] | direct: disagree on 1 of 300 example reproduced: True
+4 4032 a-;@[h1&!R6](@[#7])~O | direct: disagree on 1 of 300 example reproduced: True
+7 7137 [H3&*]-,=[h&$([r])]-C | direct: disagree on 25 of 300 example reproduced: True
+91 91183 [!h,x6]-[!H3;!+0&h] | direct: disagree on 1 of 300 example reproduced: True
+17 17398 [D&h3] | direct: disagree on 3 of 300 example reproduced: True
+64 64566 [H3&!h0!a] | direct: disagree on 1 of 300 example reproduced: True
+30 30842 [r6&h1] | direct: disagree on 21 of 300 example reproduced: True
+26 26817 [#5,a](-[h2]):c | direct: disagree on 1 of 300 example reproduced: True
+56 56290 [a,h2&!X] | direct: disagree on 1 of 300 example reproduced: True
+1 1307 [+1h0] | direct: disagree on 1 of 300 example reproduced: True
+27 27821 S:,-[h1] | direct: disagree on 3 of 300 example reproduced: True
+82 82511 *!@[h0] | direct: disagree on 2 of 300 example reproduced: True
+63 63430 [^3;h1,!h2] | direct: disagree on 1 of 300 example reproduced: True
+50 50915 [!h]([h1,A2H])!@[x0,H4;#35] | direct: disagree on 1 of 300 example reproduced: True
+67 67013 [a&h]~[#7] | direct: disagree on 2 of 300 example reproduced: True
+60 60419 [h1]:,-[v&!H3&!n] | direct: disagree on 7 of 300 example reproduced: True
+73 73041 COS(=O)O[*h;H1] | direct: disagree on 1 of 300 example reproduced: True
+85 85413 [H&h;a] | direct: disagree on 2 of 300 example reproduced: True
+50 50403 [!o!H3](-[h2]-;!@[!R6,!h3;h0])(!:*)=[D] | direct: disagree on 16 of 300 example reproduced: True
+93 93879 [h0]-[x6,h] | direct: disagree on 2 of 300 example reproduced: True
+81 81946 S!:[!H;h0] | direct: disagree on 1 of 300 example reproduced: True
+minimal: Cc1ccccc1.c1ccncc1 [#35;C] nv True rdkit False
+minimal: CCc1ccccc1.c1ccncc1 [#7;C] nv True rdkit False
+minimal: Oc1ccccc1.c1ccncc1 [*&P&O]:,-[*] nv True rdkit False
+minimal: COc1ccccc1.c1ccncc1 [N;C]-;!@[x0;H0] nv True rdkit False
+minimal: c1ccccc1.c1ccncc1 [#34&c] nv True rdkit False
+minimal: c1ccccc1.c1ccncc1 [s;c] nv True rdkit False
+minimal: c1ccccc1.c1ccncc1 [Sic] nv True rdkit False
+minimal: Cc1ccccc1.c1ccncc1 [!H0]!@[n;c] nv True rdkit False
+minimal: O=P [D513,R1]=[!D0,v] nv True rdkit False
+minimal: CC(C)O [h0] nv True rdkit False
+minimal: CC(C)O [!h] nv True rdkit False
+minimal: CC(C)O [!h] nv True rdkit False
+minimal: CC(C)O [H!h] nv True rdkit False
+minimal: CC(C)O [h0] nv True rdkit False
+minimal: CC(C)O [!h] nv True rdkit False
+minimal: CC(C)O [h0] nv True rdkit False
+minimal: CC(C)O [h0] nv True rdkit False
+minimal: CC(C)O [h0] nv True rdkit False
+minimal: CC(C)O [H1&h0;!$([h2])] nv True rdkit False
+minimal: CC(C)O [h0] nv True rdkit False
+minimal: [CH]n1ccc(=[NH2+])nc1.c1ccccc1.c1ccccc1 [!H]=[hh2] nv False rdkit True
+minimal: CC1CCCCCCC1 [r8;h1]~[H1,z6!D0] nv True rdkit False
+minimal: O=C([O-])c1nc2[nH]c(=O)[nH]c(=O)c2[nH]1 [h&!$([!v0&18H](#[!a;!$([*&-2](:[R6]~[r8])=;@[F;h0&!H1])]=,#[X6;h1&H2])-;!@[h1,h0])] nv False rdkit True
+minimal: [CH]N[n+]1ccon1 N(!@n)-,=[h] nv False rdkit True
+minimal: O[C@H]1c2nccnc2CN1c1ccccn1 a-;@[h1&!R6](@[#7])~O nv False rdkit True
+minimal: C[C@H]1CCCCO1 [H3&*]-,=[h&$([r])]-C nv False rdkit True
+minimal: C[NH2+][C@H](C)Cc1ccccc1.c1ccccc1 [!h,x6]-[!H3;!+0&h] nv True rdkit False
+minimal: [11CH3]Oc1ccccc1.c1ccccc1 [h3] nv False rdkit True
+minimal: [11CH3].c1ccccc1.c1ccccc1 [!h0!a] nv False rdkit True
+minimal: C[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@@H]1O [r6&h1] nv False rdkit True
+minimal: [14CH2]c1cccc(-c2ccccc2)c1.c1ccccc1 [#5,a](-[h2]):c nv False rdkit True
+minimal: [15OH2] [h2] nv False rdkit True
+minimal: C[NH+](C)C.c1ccncc1 [+1h0] nv True rdkit False
+minimal: CCS S:,-[h1] nv True rdkit False
+minimal: CC(C)O *!@[h0] nv True rdkit False
+minimal: [15OH2] [!h2] nv True rdkit False
+minimal: Cc1c(Br)[nH]c2ccccc12.c1ccccc1 [!h]([h1,A2H])!@[x0,H4;#35] nv False rdkit True
+minimal: c1ccc2[nH]nnc2c1 [a&h]~[#7] nv False rdkit True
+minimal: *CC [h1]:,-[v&!H3&!n] nv True rdkit False
+minimal: O=S1O[CH][CH]O1 COS(=O)O[*h;H1] nv False rdkit True
+minimal: Nc1nc(N)c(N)c(=O)[nH]1 [h;a] nv False rdkit True
+minimal: C[C@H](O)CC(=O)O [!o!H3](-[h2]-;!@[!R6,!h3;h0])(!:*)=[D] nv True rdkit False
+minimal: CC(C)O [h0]-[x6,h] nv True rdkit False
+minimal: [11CH3]S S!:[!H;h0] nv True rdkit False
+37 reproducer files verified in fresh processes
+[jobrunner] job exp-004-20261122-104146-uljb exit code 0 at 2026-11-22T18:42:18+00:00

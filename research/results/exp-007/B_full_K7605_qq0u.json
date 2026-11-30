@@ -1,0 +1,47 @@
+{
+ "Bfull_K7605|a0p+grouped": {
+  "wall_mean": 192.03134641200208,
+  "wall_med": 192.19807543700153,
+  "wall_sd": 0.41305436214660757,
+  "kernel_mean": 182.2938551397324,
+  "kernel_med": 182.41382294654846,
+  "n": 3,
+  "gate_ok": true
+ },
+ "Bfull_K7605|b2+grouped": {
+  "wall_mean": 71.52520208166486,
+  "wall_med": 71.42074532799597,
+  "wall_sd": 0.23960354622735328,
+  "kernel_mean": 64.82412609755994,
+  "kernel_med": 64.86268006157876,
+  "n": 3,
+  "gate_ok": true
+ },
+ "Bfull_K7605|b2+naive": {
+  "wall_mean": 80.94815246466896,
+  "wall_med": 80.98427213700779,
+  "wall_sd": 0.09323630297363406,
+  "kernel_mean": 68.08585266558329,
+  "kernel_med": 68.11678126430512,
+  "n": 3,
+  "gate_ok": true
+ },
+ "Bfull_K7605|d2+grouped": {
+  "wall_mean": 56.292444370672456,
+  "wall_med": 56.150354947007145,
+  "wall_sd": 0.2930695115337788,
+  "kernel_mean": 50.00431539853414,
+  "kernel_med": 50.01201059508324,
+  "n": 3,
+  "gate_ok": true
+ },
+ "Bfull_K7605|d2+naive": {
+  "wall_mean": 71.32186463233181,
+  "wall_med": 71.58932417999313,
+  "wall_sd": 0.470218900833315,
+  "kernel_mean": 64.84803274265926,
+  "kernel_med": 64.91673132371902,
+  "n": 3,
+  "gate_ok": true
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "entries_by_source": {
+  "C1k": 1155,
+  "KlekotaRoth": 4860,
+  "PubChem": 618,
+  "InteLigand": 307,
+  "MACCS": 163,
+  "E&R": 619
+ },
+ "unique_pool": 7605,
+ "c1k": 1155,
+ "new_beyond_c1k": 6450,
+ "drops": 117,
+ "drops_by_reason": {
+  "duplicate": 116,
+  "unparseable": 1
+ },
+ "unique_by_first_source": {
+  "C1k": 1155,
+  "MACCS": 142,
+  "KlekotaRoth": 4849,
+  "E&R": 538,
+  "InteLigand": 305,
+  "PubChem": 616
+ },
+ "K_series": [
+  1155,
+  2000,
+  3000,
+  5000,
+  7605
+ ]
+}

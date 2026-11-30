@@ -1,0 +1,60 @@
+{
+  "id": "exp-002-20261121-111452-o8gu",
+  "exp": "exp-002",
+  "owner": "<worker-1>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "nice",
+    "-n",
+    "19",
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-002/pack_all.py",
+    "--procs",
+    "4",
+    "--out",
+    "data/chembl36/packed"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-002-20261121-111452-o8gu",
+  "gpus": 0,
+  "cpus": 4,
+  "gpu_share": false,
+  "mem_gb": 12.0,
+  "gpu_ids": [],
+  "created": "2026-11-21T19:14:52+00:00",
+  "started": "2026-11-21T20:33:58+00:00",
+  "ended": "2026-11-21T20:38:21+00:00",
+  "log": "<repo>/research/results/exp-002/logs/exp-002-20261121-111452-o8gu.log",
+  "provenance": {
+    "commit": "222cac12a1107e57da1e12f1d028cb09792e4a13",
+    "base_commit": "3569a9defc4cfabba9d74c988fb098d1e8a97243",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-002-20261121-111452-o8gu",
+    "excluded_large_files": [],
+    "changes": "19 files changed, 650 insertions(+), 66 deletions(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "paper/main.tex",
+      "research/results/exp-001/exp-001-20261121-102633-6daa/manifest.json",
+      "research/results/exp-001/exp-001-20261121-102739-chts/manifest.json",
+      "research/results/exp-001/exp-001-20261121-111434-2s6e/manifest.json",
+      "research/results/exp-001/logs/cpufreq_r1r2_clean.csv",
+      "research/results/exp-001/logs/exp-001-20261121-010535-k2rn.log",
+      "research/results/exp-001/logs/exp-001-20261121-102633-6daa.log",
+      "research/results/exp-001/logs/exp-001-20261121-111434-2s6e.log",
+      "tests/exp002/perf_tile.py"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-002-20261121-111452-o8gu   # or: jobrunner job checkout exp-002-20261121-111452-o8gu <dir>"
+}

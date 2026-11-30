@@ -1,0 +1,43 @@
+[jobrunner] job exp-001-20261120-193503-ffkw start 2026-11-21T05:44:56+00:00 gpus=[] cpus=22
+[jobrunner] code: f5d35d8fd16925d468df37e822e1eb9a265d95d0 (uncommitted changes snapshotted, base 9f5928927848) run dir <job-runs>/exp-001-20261120-193503-ffkw
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-001/catalog_stats.py 22
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261120-193503-ffkw
+{'patterns': 1155, 'atom_T': 10750, 'atom_K': 447, 'atom_ratio': 0.04158139534883721, 'bond_T': 10685, 'bond_K': 20, 'bond_ratio': 0.0018717828731867104, 'rec_T': 1046, 'rec_K': 366, 'rec_ratio': 0.34990439770554493, 'patterns_with_recursive': 187, 'atoms_per_pattern_mean': 9.307359307359308}
+mols 100000
+counts done 13.446321249008179
+hits done 16.273473739624023
+{
+ "patterns": 1155,
+ "atom_T": 10750,
+ "atom_K": 447,
+ "atom_ratio": 0.04158139534883721,
+ "bond_T": 10685,
+ "bond_K": 20,
+ "bond_ratio": 0.0018717828731867104,
+ "rec_T": 1046,
+ "rec_K": 366,
+ "rec_ratio": 0.34990439770554493,
+ "patterns_with_recursive": 187,
+ "atoms_per_pattern_mean": 9.307359307359308,
+ "mols_freq": 100000,
+ "pairs_10k": 11550000,
+ "hit_rate_10k": 0.00605038961038961,
+ "count_filter_prune_all": 0.7561699567099567,
+ "count_filter_prune_of_negatives": 0.7607729293374859,
+ "count_filter_false_rejections": 0,
+ "plain_only_prune_all": 0.7027921212121212,
+ "plain_only_prune_of_negatives": 0.7070701712299473,
+ "plain_only_false_rejections": 0,
+ "pred_freq_atom_quantiles": {
+  "0.1": 0.00013691156270459711,
+  "0.5": 0.050736549546195615,
+  "0.9": 0.5180244425330885
+ },
+ "pred_mol_freq_quantiles": {
+  "0.1": 0.003954,
+  "0.5": 0.68854,
+  "0.9": 0.999596
+ },
+ "D5_low_sharing_flag": false
+}
+[jobrunner] job exp-001-20261120-193503-ffkw exit code 0 at 2026-11-21T05:45:15+00:00

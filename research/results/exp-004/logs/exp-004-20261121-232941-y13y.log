@@ -1,0 +1,6 @@
+[jobrunner] job exp-004-20261121-232941-y13y start 2026-11-22T08:01:21+00:00 gpus=[] cpus=8
+[jobrunner] code: 5de7a89b4a6bb6f098c016a5bed4c033da7fbdd8 (uncommitted changes snapshotted, base 4bc34e3b2293) run dir <job-runs>/exp-004-20261121-232941-y13y
+[jobrunner] cmd: nice -n 10 env PACK_CHUNKS=data/zinc/chunks <conda>/envs/cuda_smart/bin/python experiments/exp-002/validate_pack.py --dir data/zinc/packed256 --procs 8 --limit 10000 --json research/results/exp-004/zinc/x1_validation.json
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-232941-y13y
+{"mols_checked": 400000, "atoms_checked": 9225421, "mismatches": {"Z": 0, "degree": 0, "total_degree": 0, "total_H": 0, "implicit_H": 0, "h_atom": 0, "charge": 0, "total_valence": 0, "flags": 0, "ring_count": 0, "min_ring": 0, "ring_bonds": 0, "hybrid": 0, "hetero_nbrs": 0, "aliph_hetero_nbrs": 0, "isotope": 0, "adj": 0}, "ok": true}
+[jobrunner] job exp-004-20261121-232941-y13y exit code 0 at 2026-11-22T08:02:45+00:00

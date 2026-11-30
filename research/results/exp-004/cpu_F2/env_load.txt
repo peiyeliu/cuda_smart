@@ -1,0 +1,4 @@
+ 22:20:48 up 11:08,  1 user,  load average: 0.60, 2.52, 3.44
+CPU(s):                               24
+Model name:                           Intel(R) Core(TM) Ultra 9 275HX
+Thread(s) per core:                   1

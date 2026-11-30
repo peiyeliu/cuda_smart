@@ -1,0 +1,25 @@
+{
+ "zinc_lib_dfs_pains": {
+  "patterns": 480,
+  "gt_hits": 96258,
+  "nvmolkit_hits": 96258,
+  "FP": 0,
+  "FN": 0,
+  "per_pattern_FP_FN": {},
+  "pairs": 4800000000
+ },
+ "zinc_lib_dfs_1127": {
+  "patterns": 1127,
+  "gt_hits": 51573502,
+  "nvmolkit_hits": 51569040,
+  "FP": 0,
+  "FN": 4462,
+  "per_pattern_FP_FN": {
+   "1042": [
+    0,
+    4462
+   ]
+  },
+  "pairs": 11270000000
+ }
+}

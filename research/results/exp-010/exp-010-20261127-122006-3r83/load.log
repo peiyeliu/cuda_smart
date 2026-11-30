@@ -1,0 +1,238 @@
+2026-11-27 12:20:09 |  12:20:09 up 1 day, 10 min,  1 user,  load average: 0.28, 0.09, 0.02
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-27 12:25:09 |  12:25:09 up 1 day, 15 min,  1 user,  load average: 17.18, 11.48, 5.07
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 12:30:09 |  12:30:09 up 1 day, 20 min,  1 user,  load average: 16.39, 15.73, 8.73
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 12:35:09 |  12:35:09 up 1 day, 25 min,  1 user,  load average: 21.36, 18.18, 11.64
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 12:40:10 |  12:40:10 up 1 day, 30 min,  1 user,  load average: 18.89, 18.81, 13.71
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+
+2026-11-27 12:45:10 |  12:45:10 up 1 day, 35 min,  1 user,  load average: 20.00, 19.78, 15.59
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 12:50:10 |  12:50:10 up 1 day, 40 min,  1 user,  load average: 17.86, 18.69, 16.32
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 12:55:11 |  12:55:11 up 1 day, 45 min,  1 user,  load average: 16.03, 18.26, 16.83
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 13:00:11 |  13:00:11 up 1 day, 50 min,  1 user,  load average: 22.29, 19.87, 17.83
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 13:05:11 |  13:05:11 up 1 day, 55 min,  1 user,  load average: 21.82, 20.99, 18.89
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:10:12 |  13:10:12 up 1 day,  1:00,  1 user,  load average: 22.70, 21.69, 19.75
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:15:12 |  13:15:12 up 1 day,  1:05,  1 user,  load average: 22.42, 21.97, 20.39
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:20:12 |  13:20:12 up 1 day,  1:10,  1 user,  load average: 20.07, 21.46, 20.65
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 13:25:12 |  13:25:12 up 1 day,  1:15,  1 user,  load average: 21.26, 21.51, 20.93
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 13:30:13 |  13:30:13 up 1 day,  1:20,  1 user,  load average: 21.85, 21.56, 21.13
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:35:13 |  13:35:13 up 1 day,  1:25,  1 user,  load average: 22.21, 21.83, 21.37
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:40:13 |  13:40:13 up 1 day,  1:30,  1 user,  load average: 22.58, 21.94, 21.51
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:45:14 |  13:45:14 up 1 day,  1:35,  1 user,  load average: 22.30, 21.95, 21.62
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 25 GB RAM available
+
+2026-11-27 13:50:14 |  13:50:14 up 1 day,  1:40,  1 user,  load average: 15.96, 19.68, 20.81
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+
+2026-11-27 13:55:14 |  13:55:14 up 1 day,  1:45,  1 user,  load average: 19.84, 19.89, 20.64
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 14:00:15 |  14:00:15 up 1 day,  1:50,  1 user,  load average: 19.42, 20.46, 20.75
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 14:05:15 |  14:05:15 up 1 day,  1:55,  1 user,  load average: 18.84, 19.04, 20.07
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 14:10:15 |  14:10:15 up 1 day,  2:00,  1 user,  load average: 16.82, 18.19, 19.48
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 14:15:15 |  14:15:15 up 1 day,  2:05,  1 user,  load average: 19.68, 19.13, 19.55
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 14 GB RAM available
+
+2026-11-27 14:20:16 |  14:20:16 up 1 day,  2:10,  1 user,  load average: 20.10, 19.72, 19.71
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+
+2026-11-27 14:25:16 |  14:25:16 up 1 day,  2:15,  1 user,  load average: 18.37, 19.82, 19.84
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 17 GB RAM available
+
+2026-11-27 14:30:16 |  14:30:16 up 1 day,  2:20,  1 user,  load average: 18.41, 18.53, 19.29
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 16 GB RAM available
+
+2026-11-27 14:35:16 |  14:35:16 up 1 day,  2:25,  1 user,  load average: 19.78, 18.71, 19.15
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 14:40:17 |  14:40:17 up 1 day,  2:30,  1 user,  load average: 21.02, 19.41, 19.27
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 15 GB RAM available
+
+2026-11-27 14:45:17 |  14:45:17 up 1 day,  2:35,  1 user,  load average: 21.22, 19.72, 19.38
+cuda_smart   job exp-010-20261127-122006-3r83 [running] exit=- code=6bd6bd02fd+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122006-3r83.log
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [queued] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 26 GB RAM available
+

@@ -1,0 +1,80 @@
+{
+  "id": "exp-004-20261121-224814-1u9u",
+  "exp": "exp-004",
+  "owner": "<worker-1>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-001/rdkit_baselines.py",
+    "--mode",
+    "R3",
+    "--data",
+    "sub100k",
+    "--repeats",
+    "6",
+    "--procs",
+    "22",
+    "--tag",
+    "exp004_f2_session"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261121-224814-1u9u",
+  "gpus": 0,
+  "cpus": 18,
+  "gpu_share": false,
+  "mem_gb": 0,
+  "gpu_ids": [],
+  "created": "2026-11-22T06:48:14+00:00",
+  "started": "2026-11-22T06:48:14+00:00",
+  "ended": "2026-11-22T06:52:07+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-224814-1u9u.log",
+  "provenance": {
+    "commit": "0e3fbe6d3ea740c407a7b9e14111dab20202cc19",
+    "base_commit": "75ae6b8751092fb560b6f0dfa8ef00a861a19d33",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-224814-1u9u",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "31 files changed, 1534 insertions(+)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "experiments/exp-004/analyze_f2.py",
+      "research/results/exp-004/cpu_F2/env_load.txt",
+      "research/results/exp-004/cpu_F2/runs.jsonl",
+      "research/results/exp-004/exp-004-20261121-211006-wj9j/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211114-a9tk/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211557-axmm/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211728-l51l/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211904-uf7j/manifest.json",
+      "research/results/exp-004/exp-004-20261121-212126-q1xf/manifest.json",
+      "research/results/exp-004/exp-004-20261121-212320-crqj/manifest.json",
+      "research/results/exp-004/exp-004-20261121-212936-m3xj/manifest.json",
+      "research/results/exp-004/exp-004-20261121-215716-a0py/manifest.json",
+      "research/results/exp-004/exp-004-20261121-222047-5ps0/manifest.json",
+      "research/results/exp-004/exp-004-20261121-222553-wp8k/manifest.json",
+      "research/results/exp-004/exp-004-20261121-224159-c5ic/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261121-211006-wj9j.log",
+      "research/results/exp-004/logs/exp-004-20261121-211557-axmm.log",
+      "research/results/exp-004/logs/exp-004-20261121-212126-q1xf.log",
+      "research/results/exp-004/logs/exp-004-20261121-212936-m3xj.log",
+      "research/results/exp-004/logs/exp-004-20261121-215716-a0py.log",
+      "research/results/exp-004/logs/exp-004-20261121-222047-5ps0.log",
+      "research/results/exp-004/logs/exp-004-20261121-222553-wp8k.log"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-224814-1u9u   # or: jobrunner job checkout exp-004-20261121-224814-1u9u <dir>"
+}

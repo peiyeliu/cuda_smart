@@ -1,0 +1,6 @@
+[jobrunner] job exp-005-20261122-173347-cj2g start 2026-11-23T01:33:48+00:00 gpus=[] cpus=8
+[jobrunner] code: cbfcc203875d304049e53d890dd3bc30568e95ad (uncommitted changes snapshotted, base 497c64c7d34a) run dir <job-runs>/exp-005-20261122-173347-cj2g
+[jobrunner] cmd: nice -n 10 <conda>/envs/cuda_smart/bin/python experiments/exp-004/cpu_pipeline.py --packed data/chembl36/packed256 --label full_S2_exact --reps 1+0 --arms cpu-b2:8 --catalog experiments/exp-005/catalog_v2_nodedup.npz --out research/results/exp-005/cpu_S2_exact --tag S2_exact
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-173347-cj2g
+{"arm": "cpu-b2", "threads": 8, "repeat": 0, "total_wall_s": 147.03698926299694, "engine_s": 128.56764601098257, "fallback_tail_s": 10.296304041999974, "n_escape_pairs": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner] job exp-005-20261122-173347-cj2g exit code 0 at 2026-11-23T01:39:01+00:00

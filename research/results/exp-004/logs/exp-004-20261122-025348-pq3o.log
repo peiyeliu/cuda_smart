@@ -1,0 +1,46 @@
+[jobrunner] job exp-004-20261122-025348-pq3o start 2026-11-22T10:53:50+00:00 gpus=[] cpus=22
+[jobrunner] code: 01925d5302742ed1094160fce5d96840b3252017 (uncommitted changes snapshotted, base ec61943fd040) run dir <job-runs>/exp-004-20261122-025348-pq3o
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-004/z1_baseline.py --mode R3 --catalog pains --procs 22 --tag R3_pains
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-025348-pq3o
+chunk_000.pkl 19
+chunk_001.pkl 38
+chunk_002.pkl 59
+chunk_003.pkl 79
+chunk_004.pkl 100
+chunk_005.pkl 122
+chunk_006.pkl 144
+chunk_007.pkl 165
+chunk_008.pkl 187
+chunk_009.pkl 209
+chunk_010.pkl 231
+chunk_011.pkl 255
+chunk_012.pkl 278
+chunk_013.pkl 302
+chunk_014.pkl 326
+chunk_015.pkl 350
+chunk_016.pkl 374
+chunk_017.pkl 400
+chunk_018.pkl 426
+chunk_019.pkl 453
+chunk_020.pkl 479
+chunk_021.pkl 505
+chunk_022.pkl 531
+chunk_023.pkl 558
+chunk_024.pkl 585
+chunk_025.pkl 612
+chunk_026.pkl 639
+chunk_027.pkl 667
+chunk_028.pkl 695
+chunk_029.pkl 723
+chunk_030.pkl 752
+chunk_031.pkl 781
+chunk_032.pkl 810
+chunk_033.pkl 839
+chunk_034.pkl 869
+chunk_035.pkl 900
+chunk_036.pkl 931
+chunk_037.pkl 961
+chunk_038.pkl 993
+chunk_039.pkl 1025
+{"exp": "exp-004", "step": "Z1", "mode": "R3", "catalog": "pains", "n_patterns": 480, "n_mols": 10000000, "procs": 22, "match_wall_s": 1025.3668375399793, "chunk_load_s": 2.3729653939808486, "hits": 96258, "tag": "R3_pains", "commit": "01925d5302742ed1094160fce5d96840b3252017", "ts": 1795345867.8956294, "loadavg": 22.845703125}
+[jobrunner] job exp-004-20261122-025348-pq3o exit code 0 at 2026-11-22T11:11:07+00:00

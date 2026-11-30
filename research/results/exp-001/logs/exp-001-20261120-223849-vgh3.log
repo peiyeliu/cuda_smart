@@ -1,0 +1,121 @@
+[jobrunner] job exp-001-20261120-223849-vgh3 start 2026-11-21T06:38:50+00:00 gpus=[0] cpus=8
+[jobrunner] code: 2a8b5b6a9b1fbfe0037817e623f1b743b5869684 (uncommitted changes snapshotted, base c137fd892ba0) run dir <job-runs>/exp-001-20261120-223849-vgh3
+[jobrunner] cmd: bash experiments/exp-001/e3_full.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261120-223849-vgh3
+rep 0 mols 250000 match_wall 14.09s build 9.5s clk_med 1012.0 min 172.0 mem 14894.0
+[jobrunner gpu 22:39:50] 0, 0 %, 1294 MiB, 24463 MiB, 45.50
+[jobrunner gpu 22:40:50] 0, 37 %, 15327 MiB, 24463 MiB, 50.50
+[jobrunner gpu 22:41:50] 0, 0 %, 1568 MiB, 24463 MiB, 42.00
+[jobrunner gpu 22:42:50] 0, 0 %, 1632 MiB, 24463 MiB, 42.50
+[jobrunner gpu 22:43:50] 0, 0 %, 1472 MiB, 24463 MiB, 43.80
+[jobrunner gpu 22:44:50] 0, 0 %, 1504 MiB, 24463 MiB, 44.50
+rep 1 mols 2854800 match_wall 159.71s build 103.4s clk_med 180.0 min 0.0 mem 16416.0
+[jobrunner gpu 22:45:50] 0, 0 %, 1184 MiB, 24463 MiB, 42.90
+[jobrunner gpu 22:46:50] 0, 0 %, 1632 MiB, 24463 MiB, 43.50
+[jobrunner gpu 22:47:51] 0, 14 %, 15264 MiB, 24463 MiB, 44.70
+[jobrunner gpu 22:48:51] 0, 0 %, 1424 MiB, 24463 MiB, 42.80
+[jobrunner gpu 22:49:51] 0, 0 %, 1424 MiB, 24463 MiB, 42.70
+[jobrunner gpu 22:50:51] 0, 0 %, 1360 MiB, 24463 MiB, 42.20
+[jobrunner gpu 22:51:51] 0, 0 %, 1488 MiB, 24463 MiB, 42.50
+rep 2 mols 2854800 match_wall 159.49s build 101.0s clk_med 180.0 min 172.0 mem 17360.0
+[jobrunner gpu 22:52:51] 0, 23 %, 1200 MiB, 24463 MiB, 43.20
+[jobrunner gpu 22:53:51] 0, 0 %, 1520 MiB, 24463 MiB, 42.00
+[jobrunner gpu 22:54:51] 0, 0 %, 1520 MiB, 24463 MiB, 43.70
+[jobrunner gpu 22:55:51] 0, 46 %, 16528 MiB, 24463 MiB, 48.50
+[jobrunner gpu 22:56:51] 0, 23 %, 16432 MiB, 24463 MiB, 45.40
+[jobrunner gpu 22:57:51] 0, 73 %, 15280 MiB, 24463 MiB, 46.90
+rep 3 mols 2854800 match_wall 159.36s build 97.0s clk_med 180.0 min 172.0 mem 16528.0
+median 159.493606497992 cv 0.0011048501354178094
+[jobrunner gpu 22:58:51] 0, 0 %, 421 MiB, 24463 MiB, 41.90
+rep 0 mols 250000 match_wall 22.82s build 8.6s clk_med 1642.0 min 180.0 mem 14160.0
+[jobrunner gpu 22:59:51] 0, 47 %, 13520 MiB, 24463 MiB, 50.20
+[jobrunner gpu 23:00:51] 0, 0 %, 1392 MiB, 24463 MiB, 44.00
+[jobrunner gpu 23:01:51] 0, 42 %, 19730 MiB, 24463 MiB, 48.80
+[jobrunner gpu 23:02:52] 0, 0 %, 1554 MiB, 24463 MiB, 42.50
+[jobrunner gpu 23:03:52] 0, 86 %, 19698 MiB, 24463 MiB, 49.70
+[jobrunner gpu 23:04:52] 0, 0 %, 1618 MiB, 24463 MiB, 42.80
+[jobrunner gpu 23:05:52] 0, 28 %, 13586 MiB, 24463 MiB, 46.40
+[jobrunner gpu 23:06:52] 0, 65 %, 12786 MiB, 24463 MiB, 47.30
+rep 1 mols 2854800 match_wall 244.30s build 101.6s clk_med 1237.0 min 172.0 mem 19794.0
+[jobrunner gpu 23:07:52] 0, 0 %, 1426 MiB, 24463 MiB, 41.80
+[jobrunner gpu 23:08:52] 0, 40 %, 15122 MiB, 24463 MiB, 46.80
+[jobrunner gpu 23:09:52] 0, 0 %, 1458 MiB, 24463 MiB, 45.40
+[jobrunner gpu 23:10:52] 0, 80 %, 13202 MiB, 24463 MiB, 48.30
+[jobrunner gpu 23:11:52] 0, 0 %, 1810 MiB, 24463 MiB, 44.80
+[jobrunner gpu 23:12:52] 0, 40 %, 13266 MiB, 24463 MiB, 47.30
+[jobrunner gpu 23:13:52] 0, 21 %, 13746 MiB, 24463 MiB, 47.10
+[jobrunner gpu 23:14:52] 0, 44 %, 14258 MiB, 24463 MiB, 49.00
+rep 2 mols 2854800 match_wall 246.29s build 101.2s clk_med 1185.0 min 172.0 mem 19890.0
+[jobrunner gpu 23:15:53] 0, 33 %, 13170 MiB, 24463 MiB, 46.50
+[jobrunner gpu 23:16:53] 0, 60 %, 14802 MiB, 24463 MiB, 46.60
+[jobrunner gpu 23:17:53] 0, 0 %, 1586 MiB, 24463 MiB, 42.70
+[jobrunner gpu 23:18:53] 0, 39 %, 14034 MiB, 24463 MiB, 47.30
+[jobrunner gpu 23:19:53] 0, 0 %, 1714 MiB, 24463 MiB, 42.10
+[jobrunner gpu 23:20:53] 0, 15 %, 13074 MiB, 24463 MiB, 48.80
+[jobrunner gpu 23:21:53] 0, 0 %, 1266 MiB, 24463 MiB, 41.40
+rep 3 mols 2854800 match_wall 245.89s build 102.4s clk_med 1290.0 min 172.0 mem 19762.0
+[jobrunner gpu 23:22:53] 0, 0 %, 1330 MiB, 24463 MiB, 41.90
+median 245.89465739100706 cv 0.004288245417732663
+rep 0 mols 250000 match_wall 29.46s build 0.0s clk_med 1466.0 min 172.0 mem 11012.0
+[jobrunner gpu 23:23:53] 0, 90 %, 11012 MiB, 24463 MiB, 45.70
+[jobrunner gpu 23:24:53] 0, 0 %, 708 MiB, 24463 MiB, 43.50
+[jobrunner gpu 23:25:53] 0, 86 %, 11012 MiB, 24463 MiB, 47.00
+[jobrunner gpu 23:26:54] 0, 81 %, 8676 MiB, 24463 MiB, 47.00
+[jobrunner gpu 23:27:54] 0, 0 %, 708 MiB, 24463 MiB, 41.30
+[jobrunner gpu 23:28:54] 0, 0 %, 708 MiB, 24463 MiB, 42.80
+[jobrunner gpu 23:29:54] 0, 0 %, 708 MiB, 24463 MiB, 43.50
+[jobrunner gpu 23:30:54] 0, 96 %, 11012 MiB, 24463 MiB, 45.40
+rep 1 mols 2854800 match_wall 350.35s build 0.0s clk_med 225.0 min 172.0 mem 11012.0
+[jobrunner gpu 23:31:54] 0, 0 %, 708 MiB, 24463 MiB, 41.90
+[jobrunner gpu 23:32:54] 0, 0 %, 708 MiB, 24463 MiB, 43.20
+[jobrunner gpu 23:33:54] 0, 0 %, 708 MiB, 24463 MiB, 42.00
+[jobrunner gpu 23:34:54] 0, 87 %, 11012 MiB, 24463 MiB, 42.40
+[jobrunner gpu 23:35:54] 0, 0 %, 708 MiB, 24463 MiB, 42.60
+[jobrunner gpu 23:36:55] 0, 0 %, 708 MiB, 24463 MiB, 43.30
+[jobrunner gpu 23:37:55] 0, 0 %, 708 MiB, 24463 MiB, 43.10
+rep 2 mols 2854800 match_wall 348.81s build 0.0s clk_med 225.0 min 172.0 mem 11012.0
+[jobrunner gpu 23:38:55] 0, 0 %, 708 MiB, 24463 MiB, 41.50
+[jobrunner gpu 23:39:55] 0, 83 %, 11012 MiB, 24463 MiB, 46.30
+[jobrunner gpu 23:40:55] 0, 0 %, 708 MiB, 24463 MiB, 40.60
+[jobrunner gpu 23:41:55] 0, 59 %, 11012 MiB, 24463 MiB, 52.50
+[jobrunner gpu 23:42:55] 0, 91 %, 11012 MiB, 24463 MiB, 46.90
+[jobrunner gpu 23:43:55] 0, 0 %, 708 MiB, 24463 MiB, 44.60
+[jobrunner gpu 23:44:55] 0, 87 %, 11012 MiB, 24463 MiB, 46.00
+[jobrunner gpu 23:45:55] 0, 0 %, 708 MiB, 24463 MiB, 43.60
+rep 3 mols 2854800 match_wall 360.31s build 0.0s clk_med 225.0 min 172.0 mem 11012.0
+median 350.3519702910053 cv 0.017666028176603576
+[jobrunner gpu 23:46:55] 0, 100 %, 16068 MiB, 24463 MiB, 47.70
+rep 0 mols 250000 match_wall 38.60s build 0.0s clk_med 1425.0 min 180.0 mem 16100.0
+[jobrunner gpu 23:47:56] 0, 0 %, 708 MiB, 24463 MiB, 44.80
+[jobrunner gpu 23:48:56] 0, 0 %, 708 MiB, 24463 MiB, 42.80
+[jobrunner gpu 23:49:56] 0, 0 %, 708 MiB, 24463 MiB, 41.10
+[jobrunner gpu 23:50:56] 0, 0 %, 708 MiB, 24463 MiB, 41.40
+[jobrunner gpu 23:51:56] 0, 84 %, 3780 MiB, 24463 MiB, 42.60
+[jobrunner gpu 23:52:56] 0, 0 %, 708 MiB, 24463 MiB, 44.90
+[jobrunner gpu 23:53:56] 0, 100 %, 16068 MiB, 24463 MiB, 48.40
+[jobrunner gpu 23:54:56] 0, 0 %, 708 MiB, 24463 MiB, 43.80
+[jobrunner gpu 23:55:56] 0, 0 %, 708 MiB, 24463 MiB, 42.50
+rep 1 mols 2854800 match_wall 443.51s build 0.0s clk_med 345.0 min 172.0 mem 16100.0
+[jobrunner gpu 23:56:56] 0, 100 %, 15460 MiB, 24463 MiB, 48.60
+[jobrunner gpu 23:57:56] 0, 88 %, 9028 MiB, 24463 MiB, 42.30
+[jobrunner gpu 23:58:56] 0, 0 %, 708 MiB, 24463 MiB, 42.40
+[jobrunner gpu 23:59:56] 0, 0 %, 708 MiB, 24463 MiB, 41.90
+[jobrunner gpu 00:00:57] 0, 100 %, 16100 MiB, 24463 MiB, 47.70
+[jobrunner gpu 00:01:57] 0, 100 %, 16068 MiB, 24463 MiB, 49.60
+[jobrunner gpu 00:02:57] 0, 1 %, 708 MiB, 24463 MiB, 48.20
+[jobrunner gpu 00:03:57] 0, 0 %, 708 MiB, 24463 MiB, 43.10
+[jobrunner gpu 00:04:57] 0, 0 %, 708 MiB, 24463 MiB, 43.30
+rep 2 mols 2854800 match_wall 459.39s build 0.0s clk_med 273.5 min 172.0 mem 16100.0
+[jobrunner gpu 00:05:57] 0, 100 %, 14852 MiB, 24463 MiB, 46.50
+[jobrunner gpu 00:06:57] 0, 100 %, 16100 MiB, 24463 MiB, 47.90
+[jobrunner gpu 00:07:57] 0, 99 %, 16100 MiB, 24463 MiB, 48.30
+[jobrunner gpu 00:08:57] 0, 0 %, 708 MiB, 24463 MiB, 42.40
+[jobrunner gpu 00:09:57] 0, 100 %, 16100 MiB, 24463 MiB, 48.00
+[jobrunner gpu 00:10:57] 0, 0 %, 708 MiB, 24463 MiB, 43.10
+[jobrunner gpu 00:11:58] 0, 100 %, 16068 MiB, 24463 MiB, 50.10
+[jobrunner gpu 00:12:58] 0, 100 %, 16068 MiB, 24463 MiB, 49.00
+[jobrunner gpu 00:13:58] 0, 0 %, 708 MiB, 24463 MiB, 41.20
+[jobrunner gpu 00:14:58] 0, 0 %, 708 MiB, 24463 MiB, 42.50
+rep 3 mols 2854800 match_wall 460.20s build 0.0s clk_med 240.0 min 172.0 mem 16100.0
+median 459.39149968600395 cv 0.02072027251892116
+[jobrunner] job exp-001-20261120-223849-vgh3 exit code 0 at 2026-11-21T08:15:22+00:00

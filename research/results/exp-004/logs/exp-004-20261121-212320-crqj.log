@@ -1,0 +1,16 @@
+[jobrunner] job exp-004-20261121-212320-crqj start 2026-11-22T06:52:08+00:00 gpus=[0] cpus=20
+[jobrunner] code: 7343758a6abd32b89ca400f37d8be43835f24474 (uncommitted changes snapshotted, base fa85b255b348) run dir <job-runs>/exp-004-20261121-212320-crqj
+[jobrunner] cmd: bash -c bash experiments/exp-004/e4_run.sh && <conda>/envs/cuda_smart/bin/python experiments/exp-004/e4_compare.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-212320-crqj
+2
+[jobrunner gpu 22:53:08] 0, 39 %, 2314 MiB, 24463 MiB, 45.00
+2
+2
+[jobrunner gpu 22:54:08] 0, 100 %, 2314 MiB, 24463 MiB, 48.30
+2
+[jobrunner gpu 22:55:08] 0, 0 %, 475 MiB, 24463 MiB, 38.90
+[jobrunner gpu 22:56:08] 0, 0 %, 475 MiB, 24463 MiB, 37.60
+[jobrunner gpu 22:57:09] 0, 0 %, 475 MiB, 24463 MiB, 37.00
+c2 {"v1_vs_v0": {"only_v0": 6, "only_variant": 11}, "v2_vs_v0": {"only_v0": 6, "only_variant": 11}, "v3_vs_v0": {"only_v0": 0, "only_variant": 0}, "v0_hits": 6411850, "v0_vs_RDKit_GT": {"FP": 0, "FN": 0, "gt_hits": 6411850}}
+d2 {"v1_vs_v0": {"only_v0": 6, "only_variant": 11}, "v2_vs_v0": {"only_v0": 6, "only_variant": 11}, "v3_vs_v0": {"only_v0": 0, "only_variant": 0}, "v0_hits": 6411850, "v0_vs_RDKit_GT": {"FP": 0, "FN": 0, "gt_hits": 6411850}}
+[jobrunner] job exp-004-20261121-212320-crqj exit code 0 at 2026-11-22T06:57:50+00:00

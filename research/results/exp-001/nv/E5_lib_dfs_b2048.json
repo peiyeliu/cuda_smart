@@ -1,0 +1,43 @@
+{
+ "tag": "E5_lib_dfs_b2048",
+ "n_mols": 100000,
+ "n_patterns": 1127,
+ "walls": [
+  7.894059204998484
+ ],
+ "median": 7.894059204998484,
+ "cv": null,
+ "build_s": 4.3396971225738525,
+ "stats": [
+  {
+   "n": 38,
+   "clk_med": 2246.0,
+   "clk_min": 1635.0,
+   "temp_max": 49.6,
+   "power_med": 52.42,
+   "mem_max_mib": 19502.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 7.66017070900125,
+   "warmup": true
+  },
+  {
+   "n": 39,
+   "clk_med": 1800.0,
+   "clk_min": 225.0,
+   "temp_max": 49.0,
+   "power_med": 46.4,
+   "mem_max_mib": 19510.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 7.894059204998484,
+   "warmup": false
+  }
+ ]
+}

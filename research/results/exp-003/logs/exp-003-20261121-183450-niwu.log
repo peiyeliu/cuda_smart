@@ -1,0 +1,102 @@
+[jobrunner] job exp-003-20261121-183450-niwu start 2026-11-22T02:34:52+00:00 gpus=[0] cpus=4
+[jobrunner] code: 53e768eb416130e80b1807dbf6556a1e0dc84af4 (uncommitted changes snapshotted, base bb084107a587) run dir <job-runs>/exp-003-20261121-183450-niwu
+[jobrunner] cmd: bash -c <conda>/envs/cuda_smart/bin/python experiments/exp-003/t5_cupti.py a0 1000 4 experiments/exp-003/catalog/catalog_v2.npz a0_1155 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t5_cupti.py a0 1000 4 experiments/exp-003/catalog/catalog_v2_1127.npz a0_1127 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t5_cupti.py c2 300 8 experiments/exp-003/catalog/catalog_v2.npz c2_1155 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t5_cupti.py c2 300 8 experiments/exp-003/catalog/catalog_v2_1127.npz c2_1127 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t5_cupti.py d2 1000 8 experiments/exp-003/catalog/catalog_v2.npz d2_1155 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t5_cupti.py d2 1000 8 experiments/exp-003/catalog/catalog_v2_1127.npz d2_1127
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-183450-niwu
+USDT:2026-11-21 18:35:24 319308:319308 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:25 319308:319308 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 0, 'n_events': 215, 'n_kernels': 36, 'kernel_union_busy_s': 1.324122463, 'kernel_sum_s': 1.324122463, 'cuda_event_kernel_ms': 1319.786039352417}
+USDT:2026-11-21 18:35:25 319308:319308 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:27 319308:319308 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 1, 'n_events': 215, 'n_kernels': 36, 'kernel_union_busy_s': 1.3378478900000004, 'kernel_sum_s': 1.3378478900000004, 'cuda_event_kernel_ms': 1336.90816116333}
+USDT:2026-11-21 18:35:27 319308:319308 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:28 319308:319308 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 2, 'n_events': 215, 'n_kernels': 36, 'kernel_union_busy_s': 1.366150943, 'kernel_sum_s': 1.3661509429999998, 'cuda_event_kernel_ms': 1367.6398439407349}
+USDT:2026-11-21 18:35:28 319308:319308 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:30 319308:319308 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 3, 'n_events': 215, 'n_kernels': 36, 'kernel_union_busy_s': 1.4052221749999998, 'kernel_sum_s': 1.4052221749999998, 'cuda_event_kernel_ms': 1408.7441539764404}
+USDT:2026-11-21 18:35:30 319308:319308 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:31 319308:319308 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 4, 'n_events': 215, 'n_kernels': 36, 'kernel_union_busy_s': 1.3804358109999997, 'kernel_sum_s': 1.380435811, 'cuda_event_kernel_ms': 1385.8673305511475}
+median kernel busy 1.366150943
+USDT:2026-11-21 18:35:37 319837:319837 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:38 319837:319837 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 0, 'n_events': 183, 'n_kernels': 36, 'kernel_union_busy_s': 0.9622229699999998, 'kernel_sum_s': 0.9622229699999998, 'cuda_event_kernel_ms': 969.6254367828369}
+USDT:2026-11-21 18:35:38 319837:319837 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:39 319837:319837 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 1, 'n_events': 183, 'n_kernels': 36, 'kernel_union_busy_s': 1.0091464170000002, 'kernel_sum_s': 1.0091464170000002, 'cuda_event_kernel_ms': 1017.375937461853}
+USDT:2026-11-21 18:35:39 319837:319837 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:40 319837:319837 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 2, 'n_events': 183, 'n_kernels': 36, 'kernel_union_busy_s': 0.9694014439999997, 'kernel_sum_s': 0.9694014439999997, 'cuda_event_kernel_ms': 977.5483245849609}
+USDT:2026-11-21 18:35:40 319837:319837 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:41 319837:319837 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 3, 'n_events': 183, 'n_kernels': 36, 'kernel_union_busy_s': 0.9946296879999998, 'kernel_sum_s': 0.9946296879999997, 'cuda_event_kernel_ms': 1003.1032934188843}
+USDT:2026-11-21 18:35:41 319837:319837 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:42 319837:319837 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 4, 'n_events': 183, 'n_kernels': 36, 'kernel_union_busy_s': 1.004838, 'kernel_sum_s': 1.004838, 'cuda_event_kernel_ms': 1013.7663116455078}
+median kernel busy 0.9946296879999998
+USDT:2026-11-21 18:35:46 319956:319956 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:47 319956:319956 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 0, 'n_events': 212, 'n_kernels': 36, 'kernel_union_busy_s': 0.34581114599999996, 'kernel_sum_s': 0.34581114599999996, 'cuda_event_kernel_ms': 350.01583909988403}
+USDT:2026-11-21 18:35:47 319956:319956 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:47 319956:319956 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 1, 'n_events': 212, 'n_kernels': 36, 'kernel_union_busy_s': 0.4017071109999999, 'kernel_sum_s': 0.4017071109999999, 'cuda_event_kernel_ms': 405.84739208221436}
+USDT:2026-11-21 18:35:47 319956:319956 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:48 319956:319956 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 2, 'n_events': 212, 'n_kernels': 36, 'kernel_union_busy_s': 0.3915653289999999, 'kernel_sum_s': 0.3915653289999999, 'cuda_event_kernel_ms': 393.94717037677765}
+USDT:2026-11-21 18:35:48 319956:319956 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:48 319956:319956 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 3, 'n_events': 212, 'n_kernels': 36, 'kernel_union_busy_s': 0.406051299, 'kernel_sum_s': 0.406051299, 'cuda_event_kernel_ms': 394.4669117927551}
+USDT:2026-11-21 18:35:48 319956:319956 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:48 319956:319956 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 4, 'n_events': 212, 'n_kernels': 36, 'kernel_union_busy_s': 0.427118505, 'kernel_sum_s': 0.427118505, 'cuda_event_kernel_ms': 415.0458550453186}
+median kernel busy 0.4017071109999999
+[jobrunner gpu 18:35:52] 0, 84 %, 1046 MiB, 24463 MiB, 46.10
+USDT:2026-11-21 18:35:53 320027:320027 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:53 320027:320027 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 0, 'n_events': 189, 'n_kernels': 36, 'kernel_union_busy_s': 0.3188632840000001, 'kernel_sum_s': 0.3188632840000001, 'cuda_event_kernel_ms': 316.0456006526947}
+USDT:2026-11-21 18:35:53 320027:320027 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:53 320027:320027 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 1, 'n_events': 189, 'n_kernels': 36, 'kernel_union_busy_s': 0.3806934479999999, 'kernel_sum_s': 0.3806934479999999, 'cuda_event_kernel_ms': 378.47510290145874}
+USDT:2026-11-21 18:35:54 320027:320027 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:54 320027:320027 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 2, 'n_events': 189, 'n_kernels': 36, 'kernel_union_busy_s': 0.3583237029999999, 'kernel_sum_s': 0.3583237029999999, 'cuda_event_kernel_ms': 356.266720533371}
+USDT:2026-11-21 18:35:54 320027:320027 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:54 320027:320027 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 3, 'n_events': 189, 'n_kernels': 36, 'kernel_union_busy_s': 0.38135519000000007, 'kernel_sum_s': 0.38135519000000007, 'cuda_event_kernel_ms': 378.6197761297226}
+USDT:2026-11-21 18:35:54 320027:320027 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:35:55 320027:320027 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 4, 'n_events': 189, 'n_kernels': 36, 'kernel_union_busy_s': 0.40056674600000014, 'kernel_sum_s': 0.40056674600000014, 'cuda_event_kernel_ms': 398.4580183029175}
+median kernel busy 0.3806934479999999
+USDT:2026-11-21 18:35:59 320092:320092 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:00 320092:320092 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 0, 'n_events': 211, 'n_kernels': 36, 'kernel_union_busy_s': 0.49069427799999993, 'kernel_sum_s': 0.49069427799999993, 'cuda_event_kernel_ms': 492.06895780563354}
+USDT:2026-11-21 18:36:00 320092:320092 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:01 320092:320092 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 1, 'n_events': 211, 'n_kernels': 36, 'kernel_union_busy_s': 0.6003701369999999, 'kernel_sum_s': 0.600370137, 'cuda_event_kernel_ms': 602.1833598613739}
+USDT:2026-11-21 18:36:01 320092:320092 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:01 320092:320092 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 2, 'n_events': 211, 'n_kernels': 36, 'kernel_union_busy_s': 0.5081484199999999, 'kernel_sum_s': 0.5081484199999999, 'cuda_event_kernel_ms': 510.2699830532074}
+USDT:2026-11-21 18:36:01 320092:320092 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:02 320092:320092 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 3, 'n_events': 211, 'n_kernels': 36, 'kernel_union_busy_s': 0.572891924, 'kernel_sum_s': 0.572891924, 'cuda_event_kernel_ms': 575.4230763912201}
+USDT:2026-11-21 18:36:02 320092:320092 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:03 320092:320092 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 4, 'n_events': 211, 'n_kernels': 36, 'kernel_union_busy_s': 0.6051735420000002, 'kernel_sum_s': 0.6051735420000002, 'cuda_event_kernel_ms': 607.7880268096924}
+median kernel busy 0.572891924
+USDT:2026-11-21 18:36:07 319306:319306 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:07 319306:319306 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 0, 'n_events': 180, 'n_kernels': 36, 'kernel_union_busy_s': 0.46510653599999996, 'kernel_sum_s': 0.46510653599999996, 'cuda_event_kernel_ms': 468.810560464859}
+USDT:2026-11-21 18:36:07 319306:319306 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:08 319306:319306 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 1, 'n_events': 180, 'n_kernels': 36, 'kernel_union_busy_s': 0.5466445719999997, 'kernel_sum_s': 0.5466445719999998, 'cuda_event_kernel_ms': 550.7484841346741}
+USDT:2026-11-21 18:36:08 319306:319306 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:08 319306:319306 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 2, 'n_events': 180, 'n_kernels': 36, 'kernel_union_busy_s': 0.47441738, 'kernel_sum_s': 0.47441738, 'cuda_event_kernel_ms': 478.5521922111511}
+USDT:2026-11-21 18:36:09 319306:319306 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:09 319306:319306 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 3, 'n_events': 180, 'n_kernels': 36, 'kernel_union_busy_s': 0.557466714, 'kernel_sum_s': 0.557466714, 'cuda_event_kernel_ms': 562.0542726516724}
+USDT:2026-11-21 18:36:09 319306:319306 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 18:36:10 319306:319306 SyncActivityProfilerHandler.cpp:46] profiler_stop
+{'rep': 4, 'n_events': 180, 'n_kernels': 36, 'kernel_union_busy_s': 0.5251610889999999, 'kernel_sum_s': 0.5251610889999999, 'cuda_event_kernel_ms': 529.3588218688965}
+median kernel busy 0.5251610889999999
+[jobrunner] job exp-003-20261121-183450-niwu exit code 0 at 2026-11-22T02:36:10+00:00

@@ -1,0 +1,33 @@
+disk->host load_s 0.10335148400190519
+split catalog 'grouped': 7 parts
+GPU-unsupported (RDKit path): 10 patterns
+{"kernel_ms": 3539.4031324386597, "n_escapes": 20579, "total_wall_s": 7.191147118996014, "fallback_tail_s": 0.002690515997528564, "exactness": {"tool_hits": 32531317, "gt_hits": 32531317, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 0}
+{"kernel_ms": 1288.2008967399597, "n_escapes": 33007, "total_wall_s": 2.410425800997473, "fallback_tail_s": 0.0028411559978849255, "exactness": {"tool_hits": 32531317, "gt_hits": 32531317, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 0}
+{"kernel_ms": 1192.4487991333008, "n_escapes": 7851, "total_wall_s": 2.38290292199963, "fallback_tail_s": 0.002963463994092308, "exactness": {"tool_hits": 32531317, "gt_hits": 32531317, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 0}
+{"kernel_ms": 1090.6197998523712, "n_escapes": 487, "total_wall_s": 2.2800489849978476, "fallback_tail_s": 0.002634090000356082, "exactness": {"tool_hits": 32531317, "gt_hits": 32531317, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 0}
+{"kernel_ms": 1294.6061811447144, "n_escapes": 487, "total_wall_s": 2.4824591029973817, "fallback_tail_s": 0.002862153996829875, "exactness": {"tool_hits": 32531317, "gt_hits": 32531317, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 0}
+{"kernel_ms": 1293.4753623008728, "n_escapes": 33007, "total_wall_s": 1.902606409996224, "fallback_tail_s": 0.300137027996243, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 1}
+{"kernel_ms": 1208.4564385414124, "n_escapes": 7851, "total_wall_s": 2.0914031169959344, "fallback_tail_s": 0.6503175949983415, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 1}
+{"kernel_ms": 1078.6836104393005, "n_escapes": 487, "total_wall_s": 2.120384882000508, "fallback_tail_s": 0.7516803539983812, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 1290.1978838443756, "n_escapes": 487, "total_wall_s": 1.9653351150045637, "fallback_tail_s": 0.3978247890045168, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 3614.648166656494, "n_escapes": 20579, "total_wall_s": 4.459484676997818, "fallback_tail_s": 0.6134412629980943, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 1}
+{"kernel_ms": 1207.3035907745361, "n_escapes": 7851, "total_wall_s": 2.0905517760038492, "fallback_tail_s": 0.5687840520040481, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 2}
+{"kernel_ms": 1073.926605463028, "n_escapes": 487, "total_wall_s": 1.880531600996619, "fallback_tail_s": 0.46231929100031266, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 1311.6993231773376, "n_escapes": 487, "total_wall_s": 1.9241581370006315, "fallback_tail_s": 0.3017844519999926, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 3629.6707134246826, "n_escapes": 20579, "total_wall_s": 4.565421561004769, "fallback_tail_s": 0.6908605190037633, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 2}
+{"kernel_ms": 1322.2421894073486, "n_escapes": 33007, "total_wall_s": 1.9398213630047394, "fallback_tail_s": 0.2768195739990915, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 2}
+{"kernel_ms": 1082.0651834011078, "n_escapes": 487, "total_wall_s": 1.885904266993748, "fallback_tail_s": 0.47459292599523906, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 3}
+{"kernel_ms": 1309.2335703372955, "n_escapes": 487, "total_wall_s": 1.947047392000968, "fallback_tail_s": 0.35738265300460625, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 3}
+{"kernel_ms": 3619.821403503418, "n_escapes": 20579, "total_wall_s": 4.5217756959973485, "fallback_tail_s": 0.675089106996893, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 3}
+{"kernel_ms": 1329.1296648979187, "n_escapes": 33007, "total_wall_s": 1.8847272920029354, "fallback_tail_s": 0.2633705979969818, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 3}
+{"kernel_ms": 1219.7753009796143, "n_escapes": 7851, "total_wall_s": 2.2736466540009133, "fallback_tail_s": 0.7205084660017747, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 3}
+{"kernel_ms": 1378.2099044322968, "n_escapes": 487, "total_wall_s": 2.1429315920031513, "fallback_tail_s": 0.41541074700216996, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 4}
+{"kernel_ms": 3629.079916000366, "n_escapes": 20579, "total_wall_s": 4.529341859000851, "fallback_tail_s": 0.6661028990056366, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 4}
+{"kernel_ms": 1323.4884033203125, "n_escapes": 33007, "total_wall_s": 1.8488599400006933, "fallback_tail_s": 0.15327479100233177, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 4}
+{"kernel_ms": 1222.7419047355652, "n_escapes": 7851, "total_wall_s": 2.248975400994823, "fallback_tail_s": 0.7208742929942673, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 4}
+{"kernel_ms": 1066.9132888317108, "n_escapes": 487, "total_wall_s": 2.167069000999618, "fallback_tail_s": 0.7598802639986388, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 4}
+{"kernel_ms": 3641.3349180221558, "n_escapes": 20579, "total_wall_s": 4.576695402996847, "fallback_tail_s": 0.7074365799999214, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 5}
+{"kernel_ms": 1324.0643544197083, "n_escapes": 33007, "total_wall_s": 1.8574990310007706, "fallback_tail_s": 0.21446337000088533, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 5}
+{"kernel_ms": 1218.3073143959045, "n_escapes": 7851, "total_wall_s": 2.137476844000048, "fallback_tail_s": 0.6273107230008463, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 5}
+{"kernel_ms": 1078.9011633396149, "n_escapes": 487, "total_wall_s": 1.901416551998409, "fallback_tail_s": 0.4937438659981126, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 5}
+{"kernel_ms": 1308.8866107463837, "n_escapes": 487, "total_wall_s": 1.9916838700009976, "fallback_tail_s": 0.4193257960068877, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 5}

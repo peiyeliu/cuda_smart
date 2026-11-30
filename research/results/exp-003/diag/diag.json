@@ -1,0 +1,109 @@
+{
+ "D1": {
+  "a0": {
+   "pattern_steps": 4185542580,
+   "env_steps": 3061806497,
+   "pairs_pruned": 0,
+   "pairs_considered": 0,
+   "kernel_ms": 6952.158737182617,
+   "escapes": 0,
+   "prune_frac": null
+  },
+  "a1": {
+   "pattern_steps": 7225402589,
+   "env_steps": 0,
+   "pairs_pruned": 0,
+   "pairs_considered": 0,
+   "kernel_ms": 9021.64278793335,
+   "escapes": 0,
+   "prune_frac": null
+  },
+  "b": {
+   "pattern_steps": 4185542580,
+   "env_steps": 1660490074,
+   "pairs_pruned": 0,
+   "pairs_considered": 115351005,
+   "kernel_ms": 3512.9957530498505,
+   "escapes": 0,
+   "prune_frac": 0.0
+  },
+  "c": {
+   "pattern_steps": 1510577237,
+   "env_steps": 1660490074,
+   "pairs_pruned": 85069176,
+   "pairs_considered": 115351005,
+   "kernel_ms": 2433.750480890274,
+   "escapes": 0,
+   "prune_frac": 0.7374810128442314
+  },
+  "d": {
+   "pattern_steps": 331045060,
+   "env_steps": 1660490074,
+   "pairs_pruned": 85069176,
+   "pairs_considered": 115351005,
+   "kernel_ms": 1558.1908783912659,
+   "escapes": 0,
+   "prune_frac": 0.7374810128442314
+  },
+  "d_nofilter": {
+   "pattern_steps": 620016281,
+   "env_steps": 1660490074,
+   "pairs_pruned": 0,
+   "pairs_considered": 115351005,
+   "kernel_ms": 1711.807373046875,
+   "escapes": 0,
+   "prune_frac": 0.0
+  }
+ },
+ "D2": {
+  "b": {
+   "phase1": 188.106174826622,
+   "phase2": 202.4116494655609,
+   "phase0": 1783.2426935434341
+  },
+  "c": {
+   "phase1": 188.1668803691864,
+   "phase2": 236.12102258205414,
+   "phase0": 1674.5997095108032
+  },
+  "d": {
+   "phase1": 193.64687943458557,
+   "phase2": 198.29702472686768,
+   "phase0": 1268.7942419052124
+  }
+ },
+ "D3": {
+  "1000": {
+   "sizes": {
+    "a0": 882,
+    "b": 859,
+    "c": 641,
+    "d": 56
+   },
+   "jaccard": {
+    "a0-b": 0.9739229024943311,
+    "a0-c": 0.7267573696145124,
+    "a0-d": 0.06349206349206349,
+    "b-c": 0.7462165308498254,
+    "b-d": 0.06519208381839348,
+    "c-d": 0.04185351270553064
+   }
+  },
+  "10000": {
+   "sizes": {
+    "a0": 195,
+    "b": 195,
+    "c": 163,
+    "d": 0
+   },
+   "jaccard": {
+    "a0-b": 1.0,
+    "a0-c": 0.8358974358974359,
+    "a0-d": 0.0,
+    "b-c": 0.8358974358974359,
+    "b-d": 0.0,
+    "c-d": 0.0
+   }
+  }
+ }
+}

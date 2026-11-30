@@ -1,0 +1,57 @@
+{
+  "id": "exp-002-20261121-125632-hn9n",
+  "exp": "exp-002",
+  "owner": "<worker-1>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "nice",
+    "-n",
+    "19",
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-002/test_compile_ref.py",
+    "1000",
+    "4"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-002-20261121-125632-hn9n",
+  "gpus": 0,
+  "cpus": 4,
+  "gpu_share": false,
+  "mem_gb": 8.0,
+  "gpu_ids": [],
+  "created": "2026-11-21T20:56:33+00:00",
+  "started": "2026-11-21T21:09:23+00:00",
+  "ended": "2026-11-21T21:10:27+00:00",
+  "log": "<repo>/research/results/exp-002/logs/exp-002-20261121-125632-hn9n.log",
+  "provenance": {
+    "commit": "e181d278141982bbf1742cebafd333eb0dacc4af",
+    "base_commit": "76bf0f010e99968dec13e1e1e3adc6048a21a16e",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-002-20261121-125632-hn9n",
+    "excluded_large_files": [
+      "research/results/exp-002/logs/exp-002-20261121-123941-bz4v.log"
+    ],
+    "changes": "16 files changed, 643 insertions(+), 1 deletion(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "paper/main.tex",
+      "research/results/exp-002/exp-002-20261121-123941-bz4v/manifest.json",
+      "research/results/exp-002/exp-002-20261121-123941-cqks/manifest.json",
+      "research/results/exp-002/logs/exp-002-20261121-123941-cqks.log",
+      "research/results/exp-002/runs.jsonl",
+      "tests/exp002/perf_tile.py"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-002-20261121-125632-hn9n   # or: jobrunner job checkout exp-002-20261121-125632-hn9n <dir>"
+}

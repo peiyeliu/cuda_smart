@@ -1,0 +1,102 @@
+{'nvmolkit': '0.7.0', 'nvmolkit_path': '<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/__init__.py', 'rdkit': '2026.03.6', 'python': '3.14.10'}
+a_chembl chunk 0 molecules 250000
+a_chembl lib_dfs_b2048 {'n_mols': 250000, 'nv_hits': 1740301, 'gt_hits': 1740310, 'FP': 0, 'FN': 9, 'per_pattern': {'829:FN': 7, '1042:FN': 2}}
+a_chembl raw_dfs_b4096 {'n_mols': 250000, 'nv_hits': 1740301, 'gt_hits': 1740310, 'FP': 0, 'FN': 9, 'per_pattern': {'829:FN': 7, '1042:FN': 2}}
+b_er chunk 0 molecules 114901
+b_er raw_dfs_b4096 {'n_mols': 114901, 'nv_hits': 6598871, 'gt_hits': 6594221, 'FP': 14900, 'FN': 10250, 'per_pattern': {'83:FP': 3263, '222:FP': 2590, '431:FP': 2560, '542:FP': 3263, '615:FP': 3224, '255:FN': 224, '273:FN': 6864, '312:FN': 2927, '543:FN': 235}}
+b_er lib_dfs_b4096 {'n_mols': 114901, 'nv_hits': 6596808, 'gt_hits': 6594221, 'FP': 14900, 'FN': 12313, 'per_pattern': {'83:FP': 3263, '222:FP': 2590, '431:FP': 2560, '542:FP': 3263, '615:FP': 3224, '255:FN': 224, '273:FN': 6864, '312:FN': 2927, '543:FN': 235, '573:FN': 2063}}
+$ research/results/exp-004/upstream/fuzz/repro_A_element_conjunction.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+C          [#35;C]   RDKit=False nvMolKit=True 
+CCO        [#7;C]    RDKit=False nvMolKit=True 
+c1ccccc1   [s;c]     RDKit=False nvMolKit=True 
+c1ccccc1   [#34&c]   RDKit=False nvMolKit=True 
+
+$ research/results/exp-004/upstream/fuzz/repro_B_h_primitive_bracket_hydrogens.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+[CH](F)(Cl)Br    [C;h1]    RDKit=True  nvMolKit=False <-- MISMATCH
+[15OH2]          [h2]      RDKit=True  nvMolKit=False <-- MISMATCH
+[15OH2]          [h0]      RDKit=False nvMolKit=True  <-- MISMATCH
+[15OH2]          [!h]      RDKit=False nvMolKit=True  <-- MISMATCH
+[11CH3]O         [h3]      RDKit=True  nvMolKit=False <-- MISMATCH
+[11CH3]O         [h0]      RDKit=False nvMolKit=True  <-- MISMATCH
+C(F)(Cl)Br       [C;h1]    RDKit=True  nvMolKit=True  
+[CH](F)(Cl)Br    [C;H1]    RDKit=True  nvMolKit=True  
+
+$ research/results/exp-004/upstream/fuzz/repro_C_numeric_wraparound.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+CCO       [D257]   RDKit=False nvMolKit=True 
+CCO       [D258]   RDKit=False nvMolKit=True 
+CCO       [D513]   RDKit=False nvMolKit=True 
+CCO       [D256]   RDKit=False nvMolKit=False
+c1ccccc1  [R257]   RDKit=False nvMolKit=True 
+CCO       [H257]   RDKit=False nvMolKit=True 
+[Na+]     [+257]   RDKit=False nvMolKit=True 
+CCO       [#262]   RDKit=False nvMolKit=True 
+
+$ research/results/exp-004/upstream/fuzz/repro_D_library_prescreen.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+C    [A&#6]   RDKit=True  raw API=True  SubstructLibrary=False
+C    [A;#6]   RDKit=True  raw API=True  SubstructLibrary=False
+CCO  [A&#6]   RDKit=True  raw API=True  SubstructLibrary=False
+C    [#6]     RDKit=True  raw API=True  SubstructLibrary=True 
+C    [C]      RDKit=True  raw API=True  SubstructLibrary=True 
+C    [A]      RDKit=True  raw API=True  SubstructLibrary=True 
+
+$ research/results/exp-004/upstream/repro_h_primitive.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+molecule           SMARTS         RDKit  nvMolKit  atom0: GetNumImplicitHs / GetTotalNumHs()
+[CH](F)(Cl)Br      [C;h1]         True   False    0 / 1   <-- MISMATCH
+[C@H](F)(Cl)Br     [C;h1]         True   False    0 / 1   <-- MISMATCH
+C(F)(Cl)Br         [C;h1]         True   True     1 / 1   
+[CH](F)(Cl)Br      [C;H1]         True   True     0 / 1   
+[SeH2]             [Se;h2]        True   False    0 / 2   <-- MISMATCH
+[SeH2]             [Se;H2]        True   True     0 / 2   
+O=C[C@H](Br)CBr    [C;h1][Br]     True   False    0 / 0   <-- MISMATCH
+
+$ research/results/exp-005/upstream/er_repro_083.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: False
+nvMolKit hasSubstructMatch (raw API): True
+
+$ research/results/exp-005/upstream/er_repro_222.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: False
+nvMolKit hasSubstructMatch (raw API): True
+
+$ research/results/exp-005/upstream/er_repro_255.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: True
+nvMolKit hasSubstructMatch (raw API): False
+
+$ research/results/exp-005/upstream/er_repro_273.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: True
+nvMolKit hasSubstructMatch (raw API): False
+
+$ research/results/exp-005/upstream/er_repro_312.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: True
+nvMolKit hasSubstructMatch (raw API): False
+
+$ research/results/exp-005/upstream/er_repro_431.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: False
+nvMolKit hasSubstructMatch (raw API): True
+
+$ research/results/exp-005/upstream/er_repro_542.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: False
+nvMolKit hasSubstructMatch (raw API): True
+
+$ research/results/exp-005/upstream/er_repro_543.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: True
+nvMolKit hasSubstructMatch (raw API): False
+
+$ research/results/exp-005/upstream/er_repro_615.py rc 0 
+rdkit 2026.03.6 nvmolkit 0.7.0
+RDKit HasSubstructMatch: False
+nvMolKit hasSubstructMatch (raw API): True
+
+minimal-case tally {('original', 'disagree'): 44, ('minimal', 'disagree'): 27, ('minimal', 'agree'): 17}

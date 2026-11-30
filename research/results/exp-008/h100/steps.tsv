@@ -1,0 +1,9 @@
+S0_check	0	7
+S1a_env	0	71
+S1b_build	0	104
+S2a_patterns	0	3
+S2b_tests	0	447
+S2c_guard	0	1
+S3_gate	0	137
+S4_matching	0	751
+S5_end_to_end	0	7554

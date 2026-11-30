@@ -1,0 +1,54 @@
+{
+  "id": "exp-003-20261121-191234-dxwt",
+  "exp": "exp-003",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "experiments/exp-003/run_t7.sh"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-003-20261121-191234-dxwt",
+  "gpus": 1,
+  "cpus": 20,
+  "gpu_share": false,
+  "mem_gb": 16.0,
+  "gpu_ids": [
+    0
+  ],
+  "created": "2026-11-22T03:12:34+00:00",
+  "started": "2026-11-22T03:30:50+00:00",
+  "ended": "2026-11-22T03:33:12+00:00",
+  "log": "<repo>/research/results/exp-003/logs/exp-003-20261121-191234-dxwt.log",
+  "provenance": {
+    "commit": "7adcdd9526eef3d40e7ce2b9e48c7e1843d8b7e0",
+    "base_commit": "d2a67435b6fe06df1e6d5d397f27954dfd3d7715",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-003-20261121-191234-dxwt",
+    "excluded_large_files": [],
+    "changes": "16 files changed, 848 insertions(+)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "paper/main.tex",
+      "research/results/exp-003/T1/runs.jsonl",
+      "research/results/exp-003/exp-003-20261121-183450-niwu/manifest.json",
+      "research/results/exp-003/exp-003-20261121-183630-0h6q/manifest.json",
+      "research/results/exp-003/exp-003-20261121-191211-kxzq/manifest.json",
+      "research/results/exp-003/logs/exp-003-20261121-183450-niwu.log",
+      "research/results/exp-003/logs/exp-003-20261121-183630-0h6q.log",
+      "research/results/exp-003/logs/exp-003-20261121-191211-kxzq.log"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-003-20261121-191234-dxwt   # or: jobrunner job checkout exp-003-20261121-191234-dxwt <dir>"
+}

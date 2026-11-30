@@ -1,0 +1,24 @@
+[jobrunner] job exp-003-20261121-162119-7ecb start 2026-11-22T00:23:19+00:00 gpus=[] cpus=6
+[jobrunner] code: b78f7a361fd8dfa691cb56d74c7adc9ba6d2c105 (uncommitted changes snapshotted, base 1d99705ff8c6) run dir <job-runs>/exp-003-20261121-162119-7ecb
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-002/validate_pack.py --dir data/chembl36/packed256 --procs 6 --json research/results/exp-003/x1_validation_packed256.json
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-162119-7ecb
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) instead
+[16:23:20] [16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) insteadDEPRECATION WARNING: 
+please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] [16:23:20] DEPRECATION WARNING: DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) insteadplease use GetValence(Chem.ValenceType.IMPLICIT) instead
+
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) instead
+[16:23:20] [16:23:20] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.EXPLICIT) instead
+[16:23:20] DEPRECATION WARNING: DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) insteadplease use GetValence(Chem.ValenceType.EXPLICIT) instead
+[<coordinator>] TRUNCATED: log was 15.6 GB (175M per-atom lines of validator output, a logging bug); kept first 20 and last 3 lines. Result is in x1_validation_packed256.json.
+[16:38:09] DEPRECATION WARNING: please use GetValence(Chem.ValenceType.IMPLICIT) instead
+{"mols_checked": 2851501, "atoms_checked": 87824590, "mismatches": {"Z": 0, "degree": 0, "total_degree": 0, "total_H": 0, "implicit_H": 0, "h_atom": 0, "charge": 0, "total_valence": 0, "flags": 0, "ring_count": 0, "min_ring": 0, "ring_bonds": 0, "hybrid": 0, "hetero_nbrs": 0, "aliph_hetero_nbrs": 0, "isotope": 0, "adj": 0}, "ok": true}
+[jobrunner] job exp-003-20261121-162119-7ecb exit code 0 at 2026-11-22T00:38:10+00:00

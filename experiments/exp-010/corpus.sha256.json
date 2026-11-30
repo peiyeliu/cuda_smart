@@ -1,0 +1,223 @@
+{
+ "chembl_000.smi": {
+  "n": 250000,
+  "sha256": "adda4450cd687e97c6a3dbe1af6e2abe29df0d96d14186e30b5fc4cde18f209a"
+ },
+ "chembl_001.smi": {
+  "n": 250000,
+  "sha256": "40a68ea06f0aa85da559413187da932a2d50f2d7b8937fd29801f3aab0627ba9"
+ },
+ "chembl_002.smi": {
+  "n": 250000,
+  "sha256": "94d0c3b6537aa3e7ce12041d3851b585cdcb691e5d511c613cc50f5f7dea909f"
+ },
+ "chembl_003.smi": {
+  "n": 250000,
+  "sha256": "0c0464d2c72aebec7c2948235f7c51a496d20a9da12c7373daa1b701480c6b82"
+ },
+ "chembl_004.smi": {
+  "n": 250000,
+  "sha256": "11ffaaa5f8f6c87d5fa9d7a64da59e804fc017a2eb2a73b78701daee1b3d34f4"
+ },
+ "chembl_005.smi": {
+  "n": 250000,
+  "sha256": "5858c040be4a07b2e7e61363e5fceec460e19a16db58baeacbb338f8341756b4"
+ },
+ "chembl_006.smi": {
+  "n": 250000,
+  "sha256": "ed9dfa1a916a29d56051c6873a8540cbb1c1c50d6c7b49b9626f931f4b5d729a"
+ },
+ "chembl_007.smi": {
+  "n": 250000,
+  "sha256": "334938599991043894abd1d68d1a7cf7d610627219c7b812bdc273264b9f5683"
+ },
+ "chembl_008.smi": {
+  "n": 250000,
+  "sha256": "d73c2bf5fa0adb935bae318bae0c46b54b304a44c4f0f7955c27e77cfe63aa02"
+ },
+ "chembl_009.smi": {
+  "n": 250000,
+  "sha256": "0a95652d16347e4db1110327d6ec25e883d43d5e71ad0aab15d660ee6ad4b197"
+ },
+ "chembl_010.smi": {
+  "n": 250000,
+  "sha256": "79f604f112739f52ba5554840b78ad4b26e8b4ea766b6e07970c1c0d476dd07a"
+ },
+ "chembl_011.smi": {
+  "n": 104800,
+  "sha256": "ed859b9a6187894199ad8c036be96039a35bed09e51c6c4837cfa5b44cca4c30"
+ },
+ "perm1_100k.smi": {
+  "n": 100000,
+  "sha256": "5ee7351430b5dec32d6c17a79a9b30f06e4e1ab94a7460fa156e8f5fb35e408c"
+ },
+ "perm0_1m.smi": {
+  "n": 1000000,
+  "sha256": "a44b497bd593557d08fd7945c1f236d807c49c8ee1ae91f359bb7573d83444d5"
+ },
+ "zinc_000.smi": {
+  "n": 250000,
+  "sha256": "192c341c5fefd8782c3582d56271f25f357ad9a2fe880c44122123e0db5cb332"
+ },
+ "zinc_001.smi": {
+  "n": 250000,
+  "sha256": "2beee5cf2a8c0b906be2cf985ac51e13b248a3274fc79c02572a733004a1f400"
+ },
+ "zinc_002.smi": {
+  "n": 250000,
+  "sha256": "2a51f3650a166adf6724d5eb7c4d808ffb1c88af992fd0fe8db32b54003d37ea"
+ },
+ "zinc_003.smi": {
+  "n": 250000,
+  "sha256": "6ae429ed5706d5ec76d0f4c089fc7cd09ea019a99dcbd4acffa45d6d41ae6760"
+ },
+ "zinc_004.smi": {
+  "n": 250000,
+  "sha256": "a0e24cf87e3067ecfb75efb8735bc423dec087a4fc247529d355f218fcecf746"
+ },
+ "zinc_005.smi": {
+  "n": 250000,
+  "sha256": "d60212577f9ea815b5bd952f5e3230c1b460c547cee01fbebfc18c10a59bf505"
+ },
+ "zinc_006.smi": {
+  "n": 250000,
+  "sha256": "a469f13d409d084c9f199a4084d58adea827f127a616f87d8c98db1743f029f1"
+ },
+ "zinc_007.smi": {
+  "n": 250000,
+  "sha256": "ec198230fcd1e3e19c070303da5a0f29d69ff66c8746e53d1b1be6a8302953e9"
+ },
+ "zinc_008.smi": {
+  "n": 250000,
+  "sha256": "8b1b61f6a1dc71fe2eabe9c5f7c3552eb1826b3e0e92d1ed945414591db16645"
+ },
+ "zinc_009.smi": {
+  "n": 250000,
+  "sha256": "735739aa2c5fda88f7948954d465a9dfdea4dad11d7c96229e92681c9f1590ed"
+ },
+ "zinc_010.smi": {
+  "n": 250000,
+  "sha256": "e1dce8fe104ea7a3a00f9d5ee9b196afd1c3553efbeb3a60e7d5906057c023b4"
+ },
+ "zinc_011.smi": {
+  "n": 250000,
+  "sha256": "4d83551c264db89fba9e508ecc4bfe81203f1992fb95f379c6bb58131e99a86e"
+ },
+ "zinc_012.smi": {
+  "n": 250000,
+  "sha256": "2ac47dbe39062d3aee64039927284b69ed27c102bce213e2469500bdd1ffc28b"
+ },
+ "zinc_013.smi": {
+  "n": 250000,
+  "sha256": "964eaaf7ba14d9a124a8359c483e0795ae93b163650632028717bbbaf248649d"
+ },
+ "zinc_014.smi": {
+  "n": 250000,
+  "sha256": "4131f0436521da5ab433cf1481f205600cdf1c68ef36ceabbd96ef4a36255ecf"
+ },
+ "zinc_015.smi": {
+  "n": 250000,
+  "sha256": "8418f8729630294de9e76fff575fa5ef58264420f595a3c28ceef5b9a43fe2ea"
+ },
+ "zinc_016.smi": {
+  "n": 250000,
+  "sha256": "a85e375e27676f53655a50462af50e788ca165691d7ecb3565ef36e7f2e22619"
+ },
+ "zinc_017.smi": {
+  "n": 250000,
+  "sha256": "14487aa63a82893d3e5928298446363adad3a3be62a6235175aa00fe2ad200bb"
+ },
+ "zinc_018.smi": {
+  "n": 250000,
+  "sha256": "20e1992793df931beb778e8cdbec1150cefca52dbc5a804aee38de8001ab434a"
+ },
+ "zinc_019.smi": {
+  "n": 250000,
+  "sha256": "2b2cfc41851ec3272edc3df186d67e6bc8ee1c1e57b9b66ac84cdc59eda7c41c"
+ },
+ "zinc_020.smi": {
+  "n": 250000,
+  "sha256": "53a17ccb244538ce0cd48addd848c286504cd068bf4218c654560977b2615acf"
+ },
+ "zinc_021.smi": {
+  "n": 250000,
+  "sha256": "69b695f94d5382e62241cac1b898c51cf60e1de2e02d93f62a8da3f5fae14667"
+ },
+ "zinc_022.smi": {
+  "n": 250000,
+  "sha256": "2e32c8d515840143b010dbf0db4146841050c2eff6a40fbe7a19b39c78375052"
+ },
+ "zinc_023.smi": {
+  "n": 250000,
+  "sha256": "d883f10be50c51ccd90ed68773b615c0b47ca30ed350019393a7d0e547b0f336"
+ },
+ "zinc_024.smi": {
+  "n": 250000,
+  "sha256": "871143f87cbcba3785e1073ecedced4a9fb85684b0ec926ad7acd9fba6c6a475"
+ },
+ "zinc_025.smi": {
+  "n": 250000,
+  "sha256": "d32ebd0f19960c5f61875842890b055e9f22fbd3572b8f98761e258455b417cc"
+ },
+ "zinc_026.smi": {
+  "n": 250000,
+  "sha256": "1a1be7e2ef226ad90071097a2e8c3f96e5c2288630723aa9d0e5532dd1217759"
+ },
+ "zinc_027.smi": {
+  "n": 250000,
+  "sha256": "a0e7f9e250a275c84d0e04bc8b60e6ca7488a5c9dfec3975685d85ca5884480e"
+ },
+ "zinc_028.smi": {
+  "n": 250000,
+  "sha256": "763a547f5e79c160a422b96d1e751e2b4ce3261e32f90a768ab787ee40ece78d"
+ },
+ "zinc_029.smi": {
+  "n": 250000,
+  "sha256": "ee1e99239cce50906d2fdffa82f83e0b526a8bb7d813729874f3b27a251f5afd"
+ },
+ "zinc_030.smi": {
+  "n": 250000,
+  "sha256": "ed60d7959e7eb7c777eec11ec694440f08bd4dcd65c80970724b33e84b7b35ee"
+ },
+ "zinc_031.smi": {
+  "n": 250000,
+  "sha256": "c04c72a93ca7c6ed749710ad9b82c58c6bf8dc51f9f7347ffc165266a0eb5c87"
+ },
+ "zinc_032.smi": {
+  "n": 250000,
+  "sha256": "7d802392347ce08f90acdc13a03f1ef2799854129cf207012a7e099d0337bb84"
+ },
+ "zinc_033.smi": {
+  "n": 250000,
+  "sha256": "c106501dcb16154c811db54de72bd9270f5369ebb88283553b4ac98f5999eb1e"
+ },
+ "zinc_034.smi": {
+  "n": 250000,
+  "sha256": "8f86d931ebf92c14428751388c17da51859dcbbb96fdd0145fa4dc15dcd066ed"
+ },
+ "zinc_035.smi": {
+  "n": 250000,
+  "sha256": "c4ab748edbfc5a5ba2d865bf618c5d62839c62e60b92bd343f32ff6256d30a56"
+ },
+ "zinc_036.smi": {
+  "n": 250000,
+  "sha256": "0ffe1a6a3ba09139bd8e12fe925824faaf82dc9a7f1cb25f2db932564b61668b"
+ },
+ "zinc_037.smi": {
+  "n": 250000,
+  "sha256": "7dffdf3c5c562c0ed1f70894806599a6f6f81d7c56ce0976ce08cf1bf91168f9"
+ },
+ "zinc_038.smi": {
+  "n": 250000,
+  "sha256": "c2a2d6dcb6faebe88813c527f266176861ff41a1c3b1a8be95e11d88b69ed2a2"
+ },
+ "zinc_039.smi": {
+  "n": 250000,
+  "sha256": "73301010d0fb54a5c762575f962242e393bf8e2c7df1c49ed220d2aae8c7f894"
+ },
+ "edge.smi": {
+  "n": 100000,
+  "sha256": "013be7ed30ec86bf186785b05e9148231a241fc3f208f219914893fa17daa957",
+  "n_unreparsable": 1
+ }
+}

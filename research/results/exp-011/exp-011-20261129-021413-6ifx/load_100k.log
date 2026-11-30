@@ -1,0 +1,4 @@
+2026-11-29 02:58:22 |  02:58:22 up 12:06,  1 user,  load average: 21.40, 21.52, 19.35
+cuda_smart   job exp-011-20261129-021413-6ifx [running] exit=- code=10c096f505+dirty owner=<worker-1> gpus=[0] log=<repo>/research/results/exp-011/logs/exp-011-20261129-021413-6ifx.log
+resources: 1 GPU(s), 22 CPU cores, 27 GB RAM available
+

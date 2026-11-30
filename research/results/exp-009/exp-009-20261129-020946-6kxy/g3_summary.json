@@ -1,0 +1,23 @@
+{
+ "SE": {
+  "queries": 183,
+  "ran": 183,
+  "superset_of_rdkit": 63,
+  "equal_to_rdkit": 22,
+  "with_gt_hits": 162,
+  "rdkit_pairs": 1457475,
+  "rdkit_pairs_found": 1454678,
+  "sigmo_pairs": 9744861
+ },
+ "PEB": {
+  "queries": 8,
+  "ran": 8,
+  "superset_of_rdkit": 5,
+  "equal_to_rdkit": 3,
+  "with_gt_hits": 5,
+  "rdkit_pairs": 1443,
+  "rdkit_pairs_found": 1440,
+  "sigmo_pairs": 27106
+ },
+ "G3_pass": false
+}

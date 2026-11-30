@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: <job-runs>/exp-011-20261129-011353-8bom
+configfile: pyproject.toml
+plugins: platformdirs-4.14.8, anyio-4.16.0
+collected 111 items
+
+tests/cpu/test_api.py ........                                           [  7%]
+tests/cpu/test_compiler.py ....                                          [ 10%]
+tests/cpu/test_exactness.py ...                                          [ 13%]
+tests/cpu/test_matching.py ......                                        [ 18%]
+tests/cpu/test_pack_compile.py ...                                       [ 21%]
+tests/cpu/test_pack_native.py ................                           [ 36%]
+tests/cpu/test_packer.py ...............                                 [ 49%]
+tests/gpu/test_api_gpu.py ....                                           [ 53%]
+tests/gpu/test_baselines.py .ss.                                         [ 56%]
+tests/gpu/test_catalog_1k.py ....                                        [ 60%]
+tests/gpu/test_er_slice.py ...                                           [ 63%]
+tests/gpu/test_exp010_limits.py ...........                              [ 72%]
+tests/gpu/test_gpu_exactness.py .........................                [ 95%]
+tests/gpu/test_split.py .....                                            [100%]
+
+=============================== warnings summary ===============================
+tests/cpu/test_api.py: 3 warnings
+tests/cpu/test_pack_native.py: 3 warnings
+tests/gpu/test_api_gpu.py: 6 warnings
+tests/gpu/test_baselines.py: 4 warnings
+tests/gpu/test_exp010_limits.py: 72 warnings
+  <conda>/envs/cs_v5/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=277915) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [2] tests/gpu/test_baselines.py:26: nvMolKit not installed
+=========== 109 passed, 2 skipped, 88 warnings in 128.33s (0:02:08) ============

@@ -1,0 +1,66 @@
+{
+  "id": "exp-004-20261122-042920-do2t",
+  "exp": "exp-004",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "experiments/exp-004/run_zg1127.sh"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261122-042920-do2t",
+  "gpus": 1,
+  "cpus": 16,
+  "gpu_share": false,
+  "mem_gb": 20.0,
+  "gpu_ids": [
+    0
+  ],
+  "created": "2026-11-22T12:29:20+00:00",
+  "started": "2026-11-22T12:29:21+00:00",
+  "ended": "2026-11-22T12:45:26+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261122-042920-do2t.log",
+  "provenance": {
+    "commit": "db6f2ecfee8ab0f5c6ba8909d6e9a7483b155d42",
+    "base_commit": "3dd100e5bada4f4c9b7ed5a76fabf583abff11bf",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261122-042920-do2t",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "29 files changed, 7712 insertions(+), 6 deletions(-)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/Zg/gpu_clocks.csv",
+      "research/results/exp-004/Zg/nv_1127/nv/supported_patterns.json",
+      "research/results/exp-004/Zg/nv_1127/nv/zinc_lib_dfs_1127.json",
+      "research/results/exp-004/Zg/nv_1127/nv/zinc_lib_dfs_1127_smi.csv",
+      "research/results/exp-004/Zg/nv_1127/runs.jsonl",
+      "research/results/exp-004/Zg/nv_pains/nv/supported_patterns.json",
+      "research/results/exp-004/Zg/nv_pains/nv/zinc_lib_dfs_pains.json",
+      "research/results/exp-004/Zg/nv_pains/nv/zinc_lib_dfs_pains_smi.csv",
+      "research/results/exp-004/Zg/nv_pains/runs.jsonl",
+      "research/results/exp-004/Zg/runs.jsonl",
+      "research/results/exp-004/exp-004-20261122-025348-pq3o/manifest.json",
+      "research/results/exp-004/exp-004-20261122-031136-nfz9/manifest.json",
+      "research/results/exp-004/exp-004-20261122-031145-tgad/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261122-025348-pq3o.log",
+      "research/results/exp-004/logs/exp-004-20261122-031136-nfz9.log",
+      "research/results/exp-004/logs/exp-004-20261122-031145-tgad.log"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261122-042920-do2t   # or: jobrunner job checkout exp-004-20261122-042920-do2t <dir>"
+}

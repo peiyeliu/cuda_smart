@@ -1,0 +1,5 @@
+1155 GPU scope 1155 RDKit-answered (unsupported or >32 steps) 0 flagged 0
+2000 GPU scope 1999 RDKit-answered (unsupported or >32 steps) 1 flagged 0
+3000 GPU scope 2997 RDKit-answered (unsupported or >32 steps) 3 flagged 0
+5000 GPU scope 4994 RDKit-answered (unsupported or >32 steps) 6 flagged 0
+7605 GPU scope 7595 RDKit-answered (unsupported or >32 steps) 10 flagged 0

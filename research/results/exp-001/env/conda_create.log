@@ -1,0 +1,479 @@
+Retrieving notices: ...working... done
+Channels:
+ - conda-forge
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: <conda>/envs/cuda_smart
+
+  added / updated specs:
+    - matplotlib
+    - numpy
+    - nvmolkit=0.7.0
+    - pandas
+    - scipy
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    _openmp_mutex-5.1          |           52_gnu           7 KB
+    _python_abi3_support-1.0   |       hd8ed1ab_3           8 KB  conda-forge
+    alsa-lib-1.2.16.1          |       h7cc23a3_1         581 KB  conda-forge
+    blas-2.312                 |         openblas          18 KB  conda-forge
+    blas-devel-3.11.0          |12_h1ea3ea9_openblas          18 KB  conda-forge
+    brotli-1.2.1               |       h505cf86_1          20 KB  conda-forge
+    brotli-bin-1.2.1           |       h9908984_1          21 KB  conda-forge
+    bzip2-1.0.8                |      hda65f42_10         252 KB  conda-forge
+    ca-certificates-2026.10.23 |       hbd8a1cb_0         127 KB  conda-forge
+    cairo-1.18.6               |       h3c89d7e_0         984 KB  conda-forge
+    charset-normalizer-3.5.2   |       h1114479_0         212 KB  conda-forge
+    contourpy-1.4.0            |  py314h5383ef5_2         324 KB  conda-forge
+    cpython-3.14.10            |py314hd8ed1ab_100          51 KB  conda-forge
+    cuda-arch-7.5              |cuda13_ha2a1b47_3          17 KB  conda-forge
+    cuda-bindings-13.5.0       |  py314hf3b331d_0         6.5 MB  conda-forge
+    cuda-crt-tools-13.5.37     |       ha770c72_0          34 KB  conda-forge
+    cuda-cudart-13.5.37        |       h393e864_0          27 KB  conda-forge
+    cuda-cudart_linux-64-13.5.37|       h528332f_0         212 KB  conda-forge
+    cuda-cuobjdump-13.5.37     |       h0cf1943_0         266 KB  conda-forge
+    cuda-cupti-13.5.25         |       h393e864_0         1.9 MB  conda-forge
+    cuda-nvcc-tools-13.5.37    |       hecca717_0        34.4 MB  conda-forge
+    cuda-nvdisasm-13.5.37      |       h0cf1943_0         4.9 MB  conda-forge
+    cuda-nvrtc-13.5.37         |       h393e864_0        41.9 MB  conda-forge
+    cuda-nvtx-13.5.25          |       h393e864_0          33 KB  conda-forge
+    cuda-nvvm-impl-13.5.37     |       hb03c661_0        23.6 MB  conda-forge
+    cuda-nvvm-tools-13.5.37    |       hb03c661_0        29.8 MB  conda-forge
+    cuda-pathfinder-1.9.1      |     pyh5ded981_0          52 KB  conda-forge
+    cuda-version-13.5          |       h3499c3b_3          21 KB  conda-forge
+    cudnn-9.28.1.4             |       hfd0372d_0          20 KB  conda-forge
+    cycler-0.12.1              |     pyhcf101f3_2          14 KB  conda-forge
+    cyrus-sasl-2.1.28          |       hac629b4_1         205 KB  conda-forge
+    dbus-1.16.2                |       he8c428d_2         439 KB  conda-forge
+    double-conversion-3.4.0    |       hecca717_0          70 KB  conda-forge
+    eigen-abi-5.0.1.80         |       hf414acd_3          13 KB  conda-forge
+    filelock-4.2.12            |     pyh5ded981_0         184 KB  conda-forge
+    fmt-12.2.1                 |       h93db7a8_0         207 KB  conda-forge
+    font-ttf-ubuntu-0.83       |       h77eed37_4         1.5 MB  conda-forge
+    fontconfig-2.18.4          |       h4db4eae_0         291 KB  conda-forge
+    fonts-conda-forge-1        |       hc364b38_1           4 KB  conda-forge
+    fonttools-4.68.0           |  py314h93e9acf_1         3.5 MB  conda-forge
+    freetype-2.14.3            |       ha770c72_2         171 KB  conda-forge
+    fribidi-1.0.18             |       h7cc23a3_0          63 KB  conda-forge
+    fsspec-2026.9.0            |     pyhd8ed1ab_0         160 KB  conda-forge
+    gmp-6.3.0                  |       hfd2156b_3         482 KB  conda-forge
+    gmpy2-2.3.2                |  py314h1867f89_1         320 KB  conda-forge
+    graphite2-1.3.15           |       h54a6638_1         100 KB  conda-forge
+    icu-78.3                   |  py310h44b86e0_2        13.8 MB  conda-forge
+    jinja2-3.1.6               |     pyhcf101f3_1         118 KB  conda-forge
+    keyutils-1.6.3             |       h7cc23a3_1         132 KB  conda-forge
+    kiwisolver-1.5.1           |  py314h5383ef5_4          74 KB  conda-forge
+    krb5-1.22.2                |       hbc21106_2         1.3 MB  conda-forge
+    lcms2-2.20                 |       h9073bf1_0         249 KB  conda-forge
+    ld_impl_linux-64-2.46.1    |default_hbd61a6d_103         725 KB  conda-forge
+    lerc-4.3.0                 |       he78707d_0         264 KB  conda-forge
+    libabseil-20260526.0       | cxx17_hbb87c76_4         1.4 MB  conda-forge
+    libblas-3.11.0             |12_h4a7cf45_openblas          18 KB  conda-forge
+    libboost-1.90.0            |       h1101c1b_3         3.3 MB  conda-forge
+    libboost-python-1.90.0     |  py314haf67600_3         129 KB  conda-forge
+    libbrotlicommon-1.2.1      |       h39a168f_1          79 KB  conda-forge
+    libbrotlidec-1.2.1         |       ha411449_1          34 KB  conda-forge
+    libbrotlienc-1.2.1         |       h018ffa1_1         291 KB  conda-forge
+    libcap-2.78                |       h084b8d7_1         121 KB  conda-forge
+    libcblas-3.11.0            |12_h0358290_openblas          18 KB  conda-forge
+    libclang-cpp23.1-23.1.6    |default_h0acdd01_0        24.2 MB  conda-forge
+    libclang13-23.1.6          |default_hfbdf21f_0        14.7 MB  conda-forge
+    libcublas-13.10.0.20       |       h393e864_0       397.4 MB  conda-forge
+    libcudnn-9.28.1.4          |       ha4ef42a_0       430.7 MB  conda-forge
+    libcudnn-dev-9.28.1.4      |       h345135a_0          94 KB  conda-forge
+    libcufft-12.5.0.14         |       h393e864_0       125.5 MB  conda-forge
+    libcufile-1.20.0.107       |       h63c01a6_0         1.1 MB  conda-forge
+    libcups-2.3.3              |       h7a8fb5f_6         4.3 MB  conda-forge
+    libcurand-10.4.5.25        |       h393e864_0        41.0 MB  conda-forge
+    libcusolver-12.4.1.2       |       h393e864_0       243.2 MB  conda-forge
+    libcusparse-12.9.4.2       |       h393e864_0       208.5 MB  conda-forge
+    libdeflate-1.26            |       h351257e_0          73 KB  conda-forge
+    libdrm-2.4.129             |       h7cc23a3_0         306 KB  conda-forge
+    libedit-3.1.20260512       | pl5321h373387f_0         133 KB  conda-forge
+    libegl-1.7.0               |       ha4b6fd6_5          46 KB  conda-forge
+    libegl-devel-1.7.0         |       ha4b6fd6_5          31 KB  conda-forge
+    libexpat-2.9.0             |       hd2095e1_0          77 KB  conda-forge
+    libffi-3.7.0               |       h81df57d_1          66 KB  conda-forge
+    libfreetype-2.14.3         |       ha770c72_2           8 KB  conda-forge
+    libfreetype6-2.14.3        |       h5e6c136_2         379 KB  conda-forge
+    libgcc-16.2.0              |       ha9f2e26_7         1.0 MB  conda-forge
+    libgcc-ng-16.2.0           |       h69a702a_7          28 KB  conda-forge
+    libgfortran-16.2.0         |       h69a702a_7          28 KB  conda-forge
+    libgfortran5-16.2.0        |       h6b99dfc_7         2.4 MB  conda-forge
+    libgl-1.7.0                |       ha4b6fd6_5         129 KB  conda-forge
+    libgl-devel-1.7.0          |       ha4b6fd6_5         113 KB  conda-forge
+    libglib-2.90.1             |       hb382ddc_3         4.6 MB  conda-forge
+    libglvnd-1.7.0             |       ha4b6fd6_5         131 KB  conda-forge
+    libglx-1.7.0               |       ha4b6fd6_5          78 KB  conda-forge
+    libglx-devel-1.7.0         |       ha4b6fd6_5          27 KB  conda-forge
+    libgomp-16.2.0             |       he0feb66_7         626 KB  conda-forge
+    libharfbuzz-15.0.0         |       h23af247_0         1.6 MB  conda-forge
+    libiconv-1.18              |       h0cb94f2_3         771 KB  conda-forge
+    libjpeg-turbo-3.2.1        |       h7cc23a3_0         639 KB  conda-forge
+    liblapack-3.11.0           |12_h47877c9_openblas          18 KB  conda-forge
+    liblapacke-3.11.0          |12_h6ae95b6_openblas          18 KB  conda-forge
+    libllvm23-23.1.6           |       h474f4eb_0        43.0 MB  conda-forge
+    liblzma-5.8.3              |       hb03c661_1         110 KB  conda-forge
+    libmpdec-4.0.0             |       hb03c661_2          91 KB  conda-forge
+    libnl-3.11.0               |       hb03c661_1         718 KB  conda-forge
+    libntlm-1.8                |       hebe6cf0_3          33 KB  conda-forge
+    libnvfatbin-13.5.37        |       h393e864_0         476 KB  conda-forge
+    libnvjitlink-13.5.37       |       h393e864_0        33.8 MB  conda-forge
+    libopenblas-0.3.34         |pthreads_hf13c14d_2         6.5 MB  conda-forge
+    libopengl-1.7.0            |       ha4b6fd6_5          49 KB  conda-forge
+    libpciaccess-0.19          |       hb03c661_1          29 KB  conda-forge
+    libpng-1.6.59              |       h922cc85_0         309 KB  conda-forge
+    libpq-18.7                 |       h3883810_1         2.6 MB  conda-forge
+    libprotobuf-7.35.1         |       h622638d_3         3.6 MB  conda-forge
+    libpython-3.14.10          |hd51c5da_100_cp314        10.1 MB  conda-forge
+    libraqm-0.11.0             |       h6406941_0          33 KB  conda-forge
+    librdkit-2026.03.6         |       h61648e3_0        10.1 MB  conda-forge
+    libsqlite-3.54.1           |       h13e7031_0         961 KB  conda-forge
+    libstdcxx-16.2.0           |       h934c35e_7         6.3 MB  conda-forge
+    libsystemd0-262.2          |       h26e0ef7_1         562 KB  conda-forge
+    libtiff-4.7.2              |       h6d37cbf_2         449 KB  conda-forge
+    libtorch-2.15.0            |gpu_cuda130_h4f6288b_200       611.4 MB
+    libudev1-262.2             |       h26e0ef7_1         181 KB  conda-forge
+    libuuid-2.42.4             |       hcfc3c73_1          35 KB  conda-forge
+    libuv-1.52.1               |       h280c20c_1         410 KB  conda-forge
+    libvulkan-loader-1.4.357.0 |       h0e34353_2         202 KB  conda-forge
+    libwebp-base-1.6.0         |       hd42ef1d_1         418 KB  conda-forge
+    libxcb-1.17.0              |       hb83e432_3         390 KB  conda-forge
+    libxcrypt-4.4.38           |       h280c20c_0         100 KB  conda-forge
+    libxkbcommon-1.13.2        |       h59c2f34_2         923 KB  conda-forge
+    libxml2-2.15.4             |       h7df9aa5_1          45 KB  conda-forge
+    libxml2-16-2.15.4          |       hf3af7cc_1         556 KB  conda-forge
+    libxslt-1.1.45             |       h8e12856_1         244 KB  conda-forge
+    libzlib-1.3.2              |       h25fd6f3_3          62 KB  conda-forge
+    magma-2.10.0               |       h1391c4b_2       294.3 MB
+    markupsafe-3.0.4           |  py314h93e9acf_5          29 KB  conda-forge
+    matplotlib-3.11.2          |  py314h815e797_1          15 KB  conda-forge
+    matplotlib-base-3.11.2     |  py314h9124352_1         8.9 MB  conda-forge
+    mpc-1.4.1                  |       ha2cb11d_0          99 KB  conda-forge
+    mpfr-4.2.2                 |       ha2cb11d_1         713 KB  conda-forge
+    mpmath-1.4.1               |     pyhd8ed1ab_0         454 KB  conda-forge
+    nccl-2.32.6.1              |       hf1e94c4_0       207.7 MB  conda-forge
+    ncurses-6.6                |       hdb14827_1         890 KB  conda-forge
+    networkx-3.7               |     pyhc364b38_0         1.6 MB  conda-forge
+    nomkl-1.0                  |       h5ca1d4c_0           4 KB  conda-forge
+    numpy-2.5.5                |  py314hd3a7d6b_1         9.0 MB  conda-forge
+    nvmolkit-0.7.0             |  py314ha859653_0        55.8 MB  conda-forge
+    openblas-0.3.34            |pthreads_h299a788_2         7.2 MB  conda-forge
+    openjpeg-2.5.4             |       heb1ab33_2         382 KB  conda-forge
+    openldap-2.7.2             |       hbc21106_0         757 KB  conda-forge
+    openssl-3.6.5              |       h781a0a9_0         3.0 MB  conda-forge
+    optree-0.20.0              |  py314hb3b7642_3         582 KB  conda-forge
+    packaging-26.3             |     pyhc364b38_0         114 KB  conda-forge
+    pandas-3.1.1               |np2py314h9e1d7c2_0        16.6 MB  conda-forge
+    pcre2-10.49                |       h8b3dc9c_0         1.2 MB  conda-forge
+    pillow-13.0.0              |  py314h50bfbbb_1         1.1 MB  conda-forge
+    pip-26.2.2                 |     pyh145f28c_2         1.0 MB  conda-forge
+    pixman-0.46.4              |       h54a6638_3         368 KB  conda-forge
+    pthread-stubs-0.4          |    h7cc23a3_1004           9 KB  conda-forge
+    pybind11-abi-11            |       hc364b38_1          14 KB  conda-forge
+    pycairo-1.29.2             |  py314hb1bbd57_1         118 KB  conda-forge
+    pyparsing-3.3.3            |     pyh5ded981_0         111 KB  conda-forge
+    pyside6-6.12.0             |  py314h574d94f_1        13.5 MB  conda-forge
+    python-3.14.10             |hcd007b5_100_cp314        25.5 MB  conda-forge
+    python-dateutil-4.0.0      |     pyh5ded981_0          88 KB  conda-forge
+    python-gil-3.14.10         |     h4df99d1_100          51 KB  conda-forge
+    python-tzdata-2026.6       |     pyh5ded981_0         138 KB  conda-forge
+    python_abi-3.14            |          9_cp314           7 KB  conda-forge
+    pytorch-2.15.0             |gpu_cuda130_py314h7a37487_200        34.6 MB
+    qhull-2020.2               |       haf43d43_6         546 KB  conda-forge
+    qt6-main-6.12.0            | pl5321hb5a8836_2        62.1 MB  conda-forge
+    rdkit-2026.03.6            |  py314hd4f27b0_0        19.7 MB  conda-forge
+    rdma-core-65.0             |       h7b4f2e6_1         1.3 MB  conda-forge
+    readline-8.3               |       hd6e31c0_1         341 KB  conda-forge
+    reportlab-5.1.0            |     pyh5ded981_0         1.7 MB  conda-forge
+    scipy-1.18.1               |  py314hd3a7d6b_4        17.3 MB  conda-forge
+    setuptools-84.2.1          |     pyhe730653_0         554 KB  conda-forge
+    sqlalchemy-2.1.9           |  py314hfe1a184_0         4.3 MB  conda-forge
+    sympy-1.14.0               |   pyh2585a3b_106         4.4 MB  conda-forge
+    tk-8.6.13                  | noxft_h1df4ec4_4         3.4 MB  conda-forge
+    tornado-6.6.1              |  py314hfe1a184_0         1.1 MB  conda-forge
+    triton-3.9.0               |cuda134py314hcfe9757_1        58.7 MB  conda-forge
+    typing-extensions-4.16.0   |       h69aa097_0          92 KB  conda-forge
+    typing_extensions-4.16.0   |     pyhcf101f3_0          51 KB  conda-forge
+    tzdata-2026e               |       h5d301ff_0         116 KB  conda-forge
+    wayland-1.26.0             |       hc1c935e_2         332 KB  conda-forge
+    xcb-util-0.4.1             |       hb83e432_3          22 KB  conda-forge
+    xcb-util-cursor-0.1.6      |       h7cc23a3_1          22 KB  conda-forge
+    xcb-util-image-0.4.0       |       hb83e432_3          25 KB  conda-forge
+    xcb-util-keysyms-0.4.1     |       hb711507_0          14 KB  conda-forge
+    xcb-util-renderutil-0.3.10 |       hb83e432_1          17 KB  conda-forge
+    xcb-util-wm-0.4.2          |       hb711507_0          50 KB  conda-forge
+    xkeyboard-config-2.48      |       hebe6cf0_1         431 KB  conda-forge
+    xorg-libice-1.1.2          |       h280c20c_0          61 KB  conda-forge
+    xorg-libsm-1.2.6           |       h0d788c3_1          30 KB  conda-forge
+    xorg-libx11-1.8.14         |       hb83e432_0         827 KB  conda-forge
+    xorg-libxau-1.0.12         |       h7cc23a3_2          18 KB  conda-forge
+    xorg-libxcomposite-0.4.7   |       hb03c661_0          14 KB  conda-forge
+    xorg-libxcursor-1.2.3      |       h7cc23a3_1          34 KB  conda-forge
+    xorg-libxdamage-1.1.6      |       hb9d3cd8_0          13 KB  conda-forge
+    xorg-libxdmcp-1.1.5        |       h7cc23a3_2          22 KB  conda-forge
+    xorg-libxext-1.3.7         |       h7cc23a3_1          52 KB  conda-forge
+    xorg-libxfixes-6.0.2       |       h7cc23a3_1          21 KB  conda-forge
+    xorg-libxi-1.8.4           |       h7cc23a3_0          48 KB  conda-forge
+    xorg-libxrandr-1.5.5       |       h7cc23a3_1          30 KB  conda-forge
+    xorg-libxrender-0.9.13     |       h7cc23a3_0          34 KB  conda-forge
+    xorg-libxtst-1.2.6         |       h7cc23a3_0          34 KB  conda-forge
+    xorg-libxxf86vm-1.1.7      |       h7cc23a3_1          20 KB  conda-forge
+    xorg-xorgproto-2025.1      |       hebe6cf0_3         582 KB  conda-forge
+    zlib-ng-2.3.3              |       hce19668_1         121 KB  conda-forge
+    zstd-1.5.7                 |       hb78ec9c_7         587 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        3.20 GB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      pkgs/main/linux-64::_openmp_mutex-5.1-52_gnu 
+  _python_abi3_supp~ conda-forge/noarch::_python_abi3_support-1.0-hd8ed1ab_3 
+  alsa-lib           conda-forge/linux-64::alsa-lib-1.2.16.1-h7cc23a3_1 
+  blas               conda-forge/linux-64::blas-2.312-openblas 
+  blas-devel         conda-forge/linux-64::blas-devel-3.11.0-12_h1ea3ea9_openblas 
+  brotli             conda-forge/linux-64::brotli-1.2.1-h505cf86_1 
+  brotli-bin         conda-forge/linux-64::brotli-bin-1.2.1-h9908984_1 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-hda65f42_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.10.23-hbd8a1cb_0 
+  cairo              conda-forge/linux-64::cairo-1.18.6-h3c89d7e_0 
+  charset-normalizer conda-forge/linux-64::charset-normalizer-3.5.2-h1114479_0 
+  contourpy          conda-forge/linux-64::contourpy-1.4.0-py314h5383ef5_2 
+  cpython            conda-forge/noarch::cpython-3.14.10-py314hd8ed1ab_100 
+  cuda-arch          conda-forge/noarch::cuda-arch-7.5-cuda13_ha2a1b47_3 
+  cuda-bindings      conda-forge/linux-64::cuda-bindings-13.5.0-py314hf3b331d_0 
+  cuda-crt-tools     conda-forge/linux-64::cuda-crt-tools-13.5.37-ha770c72_0 
+  cuda-cudart        conda-forge/linux-64::cuda-cudart-13.5.37-h393e864_0 
+  cuda-cudart_linux~ conda-forge/noarch::cuda-cudart_linux-64-13.5.37-h528332f_0 
+  cuda-cuobjdump     conda-forge/linux-64::cuda-cuobjdump-13.5.37-h0cf1943_0 
+  cuda-cupti         conda-forge/linux-64::cuda-cupti-13.5.25-h393e864_0 
+  cuda-nvcc-tools    conda-forge/linux-64::cuda-nvcc-tools-13.5.37-hecca717_0 
+  cuda-nvdisasm      conda-forge/linux-64::cuda-nvdisasm-13.5.37-h0cf1943_0 
+  cuda-nvrtc         conda-forge/linux-64::cuda-nvrtc-13.5.37-h393e864_0 
+  cuda-nvtx          conda-forge/linux-64::cuda-nvtx-13.5.25-h393e864_0 
+  cuda-nvvm-impl     conda-forge/linux-64::cuda-nvvm-impl-13.5.37-hb03c661_0 
+  cuda-nvvm-tools    conda-forge/linux-64::cuda-nvvm-tools-13.5.37-hb03c661_0 
+  cuda-pathfinder    conda-forge/noarch::cuda-pathfinder-1.9.1-pyh5ded981_0 
+  cuda-version       conda-forge/noarch::cuda-version-13.5-h3499c3b_3 
+  cudnn              conda-forge/linux-64::cudnn-9.28.1.4-hfd0372d_0 
+  cycler             conda-forge/noarch::cycler-0.12.1-pyhcf101f3_2 
+  cyrus-sasl         conda-forge/linux-64::cyrus-sasl-2.1.28-hac629b4_1 
+  dbus               conda-forge/linux-64::dbus-1.16.2-he8c428d_2 
+  double-conversion  conda-forge/linux-64::double-conversion-3.4.0-hecca717_0 
+  eigen-abi          conda-forge/linux-64::eigen-abi-5.0.1.80-hf414acd_3 
+  filelock           conda-forge/noarch::filelock-4.2.12-pyh5ded981_0 
+  fmt                conda-forge/linux-64::fmt-12.2.1-h93db7a8_0 
+  font-ttf-dejavu-s~ conda-forge/noarch::font-ttf-dejavu-sans-mono-2.37-hab24e00_0 
+  font-ttf-inconsol~ conda-forge/noarch::font-ttf-inconsolata-3.000-h77eed37_0 
+  font-ttf-source-c~ conda-forge/noarch::font-ttf-source-code-pro-2.038-h77eed37_0 
+  font-ttf-ubuntu    conda-forge/noarch::font-ttf-ubuntu-0.83-h77eed37_4 
+  fontconfig         conda-forge/linux-64::fontconfig-2.18.4-h4db4eae_0 
+  fonts-conda-ecosy~ conda-forge/noarch::fonts-conda-ecosystem-1-0 
+  fonts-conda-forge  conda-forge/noarch::fonts-conda-forge-1-hc364b38_1 
+  fonttools          conda-forge/linux-64::fonttools-4.68.0-py314h93e9acf_1 
+  freetype           conda-forge/linux-64::freetype-2.14.3-ha770c72_2 
+  freetype-py        conda-forge/noarch::freetype-py-2.3.0-pyhd8ed1ab_0 
+  fribidi            conda-forge/linux-64::fribidi-1.0.18-h7cc23a3_0 
+  fsspec             conda-forge/noarch::fsspec-2026.9.0-pyhd8ed1ab_0 
+  gmp                conda-forge/linux-64::gmp-6.3.0-hfd2156b_3 
+  gmpy2              conda-forge/linux-64::gmpy2-2.3.2-py314h1867f89_1 
+  graphite2          conda-forge/linux-64::graphite2-1.3.15-h54a6638_1 
+  icu                conda-forge/linux-64::icu-78.3-py310h44b86e0_2 
+  jinja2             conda-forge/noarch::jinja2-3.1.6-pyhcf101f3_1 
+  keyutils           conda-forge/linux-64::keyutils-1.6.3-h7cc23a3_1 
+  kiwisolver         conda-forge/linux-64::kiwisolver-1.5.1-py314h5383ef5_4 
+  krb5               conda-forge/linux-64::krb5-1.22.2-hbc21106_2 
+  lcms2              conda-forge/linux-64::lcms2-2.20-h9073bf1_0 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.46.1-default_hbd61a6d_103 
+  lerc               conda-forge/linux-64::lerc-4.3.0-he78707d_0 
+  libabseil          conda-forge/linux-64::libabseil-20260526.0-cxx17_hbb87c76_4 
+  libblas            conda-forge/linux-64::libblas-3.11.0-12_h4a7cf45_openblas 
+  libboost           conda-forge/linux-64::libboost-1.90.0-h1101c1b_3 
+  libboost-python    conda-forge/linux-64::libboost-python-1.90.0-py314haf67600_3 
+  libbrotlicommon    conda-forge/linux-64::libbrotlicommon-1.2.1-h39a168f_1 
+  libbrotlidec       conda-forge/linux-64::libbrotlidec-1.2.1-ha411449_1 
+  libbrotlienc       conda-forge/linux-64::libbrotlienc-1.2.1-h018ffa1_1 
+  libcap             conda-forge/linux-64::libcap-2.78-h084b8d7_1 
+  libcblas           conda-forge/linux-64::libcblas-3.11.0-12_h0358290_openblas 
+  libclang-cpp23.1   conda-forge/linux-64::libclang-cpp23.1-23.1.6-default_h0acdd01_0 
+  libclang13         conda-forge/linux-64::libclang13-23.1.6-default_hfbdf21f_0 
+  libcublas          conda-forge/linux-64::libcublas-13.10.0.20-h393e864_0 
+  libcudnn           conda-forge/linux-64::libcudnn-9.28.1.4-ha4ef42a_0 
+  libcudnn-dev       conda-forge/linux-64::libcudnn-dev-9.28.1.4-h345135a_0 
+  libcufft           conda-forge/linux-64::libcufft-12.5.0.14-h393e864_0 
+  libcufile          conda-forge/linux-64::libcufile-1.20.0.107-h63c01a6_0 
+  libcups            conda-forge/linux-64::libcups-2.3.3-h7a8fb5f_6 
+  libcurand          conda-forge/linux-64::libcurand-10.4.5.25-h393e864_0 
+  libcusolver        conda-forge/linux-64::libcusolver-12.4.1.2-h393e864_0 
+  libcusparse        conda-forge/linux-64::libcusparse-12.9.4.2-h393e864_0 
+  libdeflate         conda-forge/linux-64::libdeflate-1.26-h351257e_0 
+  libdrm             conda-forge/linux-64::libdrm-2.4.129-h7cc23a3_0 
+  libedit            conda-forge/linux-64::libedit-3.1.20260512-pl5321h373387f_0 
+  libegl             conda-forge/linux-64::libegl-1.7.0-ha4b6fd6_5 
+  libegl-devel       conda-forge/linux-64::libegl-devel-1.7.0-ha4b6fd6_5 
+  libexpat           conda-forge/linux-64::libexpat-2.9.0-hd2095e1_0 
+  libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 
+  libfreetype        conda-forge/linux-64::libfreetype-2.14.3-ha770c72_2 
+  libfreetype6       conda-forge/linux-64::libfreetype6-2.14.3-h5e6c136_2 
+  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_7 
+  libgcc-ng          conda-forge/linux-64::libgcc-ng-16.2.0-h69a702a_7 
+  libgfortran        conda-forge/linux-64::libgfortran-16.2.0-h69a702a_7 
+  libgfortran5       conda-forge/linux-64::libgfortran5-16.2.0-h6b99dfc_7 
+  libgl              conda-forge/linux-64::libgl-1.7.0-ha4b6fd6_5 
+  libgl-devel        conda-forge/linux-64::libgl-devel-1.7.0-ha4b6fd6_5 
+  libglib            conda-forge/linux-64::libglib-2.90.1-hb382ddc_3 
+  libglvnd           conda-forge/linux-64::libglvnd-1.7.0-ha4b6fd6_5 
+  libglx             conda-forge/linux-64::libglx-1.7.0-ha4b6fd6_5 
+  libglx-devel       conda-forge/linux-64::libglx-devel-1.7.0-ha4b6fd6_5 
+  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_7 
+  libharfbuzz        conda-forge/linux-64::libharfbuzz-15.0.0-h23af247_0 
+  libiconv           conda-forge/linux-64::libiconv-1.18-h0cb94f2_3 
+  libjpeg-turbo      conda-forge/linux-64::libjpeg-turbo-3.2.1-h7cc23a3_0 
+  liblapack          conda-forge/linux-64::liblapack-3.11.0-12_h47877c9_openblas 
+  liblapacke         conda-forge/linux-64::liblapacke-3.11.0-12_h6ae95b6_openblas 
+  libllvm23          conda-forge/linux-64::libllvm23-23.1.6-h474f4eb_0 
+  liblzma            conda-forge/linux-64::liblzma-5.8.3-hb03c661_1 
+  libmpdec           conda-forge/linux-64::libmpdec-4.0.0-hb03c661_2 
+  libnl              conda-forge/linux-64::libnl-3.11.0-hb03c661_1 
+  libntlm            conda-forge/linux-64::libntlm-1.8-hebe6cf0_3 
+  libnvfatbin        conda-forge/linux-64::libnvfatbin-13.5.37-h393e864_0 
+  libnvjitlink       conda-forge/linux-64::libnvjitlink-13.5.37-h393e864_0 
+  libopenblas        conda-forge/linux-64::libopenblas-0.3.34-pthreads_hf13c14d_2 
+  libopengl          conda-forge/linux-64::libopengl-1.7.0-ha4b6fd6_5 
+  libpciaccess       conda-forge/linux-64::libpciaccess-0.19-hb03c661_1 
+  libpng             conda-forge/linux-64::libpng-1.6.59-h922cc85_0 
+  libpq              conda-forge/linux-64::libpq-18.7-h3883810_1 
+  libprotobuf        conda-forge/linux-64::libprotobuf-7.35.1-h622638d_3 
+  libpython          conda-forge/linux-64::libpython-3.14.10-hd51c5da_100_cp314 
+  libraqm            conda-forge/linux-64::libraqm-0.11.0-h6406941_0 
+  librdkit           conda-forge/linux-64::librdkit-2026.03.6-h61648e3_0 
+  libsqlite          conda-forge/linux-64::libsqlite-3.54.1-h13e7031_0 
+  libstdcxx          conda-forge/linux-64::libstdcxx-16.2.0-h934c35e_7 
+  libsystemd0        conda-forge/linux-64::libsystemd0-262.2-h26e0ef7_1 
+  libtiff            conda-forge/linux-64::libtiff-4.7.2-h6d37cbf_2 
+  libtorch           pkgs/main/linux-64::libtorch-2.15.0-gpu_cuda130_h4f6288b_200 
+  libudev1           conda-forge/linux-64::libudev1-262.2-h26e0ef7_1 
+  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 
+  libuv              conda-forge/linux-64::libuv-1.52.1-h280c20c_1 
+  libvulkan-loader   conda-forge/linux-64::libvulkan-loader-1.4.357.0-h0e34353_2 
+  libwebp-base       conda-forge/linux-64::libwebp-base-1.6.0-hd42ef1d_1 
+  libxcb             conda-forge/linux-64::libxcb-1.17.0-hb83e432_3 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 
+  libxkbcommon       conda-forge/linux-64::libxkbcommon-1.13.2-h59c2f34_2 
+  libxml2            conda-forge/linux-64::libxml2-2.15.4-h7df9aa5_1 
+  libxml2-16         conda-forge/linux-64::libxml2-16-2.15.4-hf3af7cc_1 
+  libxslt            conda-forge/linux-64::libxslt-1.1.45-h8e12856_1 
+  libzlib            conda-forge/linux-64::libzlib-1.3.2-h25fd6f3_3 
+  magma              pkgs/main/linux-64::magma-2.10.0-h1391c4b_2 
+  markupsafe         conda-forge/linux-64::markupsafe-3.0.4-py314h93e9acf_5 
+  matplotlib         conda-forge/linux-64::matplotlib-3.11.2-py314h815e797_1 
+  matplotlib-base    conda-forge/linux-64::matplotlib-base-3.11.2-py314h9124352_1 
+  mpc                conda-forge/linux-64::mpc-1.4.1-ha2cb11d_0 
+  mpfr               conda-forge/linux-64::mpfr-4.2.2-ha2cb11d_1 
+  mpmath             conda-forge/noarch::mpmath-1.4.1-pyhd8ed1ab_0 
+  munkres            conda-forge/noarch::munkres-1.1.4-pyhd8ed1ab_1 
+  nccl               conda-forge/linux-64::nccl-2.32.6.1-hf1e94c4_0 
+  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 
+  networkx           conda-forge/noarch::networkx-3.7-pyhc364b38_0 
+  nomkl              conda-forge/noarch::nomkl-1.0-h5ca1d4c_0 
+  numpy              conda-forge/linux-64::numpy-2.5.5-py314hd3a7d6b_1 
+  nvmolkit           conda-forge/linux-64::nvmolkit-0.7.0-py314ha859653_0 
+  openblas           conda-forge/linux-64::openblas-0.3.34-pthreads_h299a788_2 
+  openjpeg           conda-forge/linux-64::openjpeg-2.5.4-heb1ab33_2 
+  openldap           conda-forge/linux-64::openldap-2.7.2-hbc21106_0 
+  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 
+  optree             conda-forge/linux-64::optree-0.20.0-py314hb3b7642_3 
+  packaging          conda-forge/noarch::packaging-26.3-pyhc364b38_0 
+  pandas             conda-forge/linux-64::pandas-3.1.1-np2py314h9e1d7c2_0 
+  pcre2              conda-forge/linux-64::pcre2-10.49-h8b3dc9c_0 
+  pillow             conda-forge/linux-64::pillow-13.0.0-py314h50bfbbb_1 
+  pip                conda-forge/noarch::pip-26.2.2-pyh145f28c_2 
+  pixman             conda-forge/linux-64::pixman-0.46.4-h54a6638_3 
+  pthread-stubs      conda-forge/linux-64::pthread-stubs-0.4-h7cc23a3_1004 
+  pybind11-abi       conda-forge/noarch::pybind11-abi-11-hc364b38_1 
+  pycairo            conda-forge/linux-64::pycairo-1.29.2-py314hb1bbd57_1 
+  pyparsing          conda-forge/noarch::pyparsing-3.3.3-pyh5ded981_0 
+  pyside6            conda-forge/linux-64::pyside6-6.12.0-py314h574d94f_1 
+  python             conda-forge/linux-64::python-3.14.10-hcd007b5_100_cp314 
+  python-dateutil    conda-forge/noarch::python-dateutil-4.0.0-pyh5ded981_0 
+  python-gil         conda-forge/noarch::python-gil-3.14.10-h4df99d1_100 
+  python-tzdata      conda-forge/noarch::python-tzdata-2026.6-pyh5ded981_0 
+  python_abi         conda-forge/noarch::python_abi-3.14-9_cp314 
+  pytorch            pkgs/main/linux-64::pytorch-2.15.0-gpu_cuda130_py314h7a37487_200 
+  qhull              conda-forge/linux-64::qhull-2020.2-haf43d43_6 
+  qt6-main           conda-forge/linux-64::qt6-main-6.12.0-pl5321hb5a8836_2 
+  rdkit              conda-forge/linux-64::rdkit-2026.03.6-py314hd4f27b0_0 
+  rdma-core          conda-forge/linux-64::rdma-core-65.0-h7b4f2e6_1 
+  readline           conda-forge/linux-64::readline-8.3-hd6e31c0_1 
+  reportlab          conda-forge/noarch::reportlab-5.1.0-pyh5ded981_0 
+  rlpycairo          conda-forge/noarch::rlpycairo-0.4.0-pyh6c17108_0 
+  scipy              conda-forge/linux-64::scipy-1.18.1-py314hd3a7d6b_4 
+  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 
+  sleef              conda-forge/linux-64::sleef-3.9.0-ha0421bc_0 
+  sqlalchemy         conda-forge/linux-64::sqlalchemy-2.1.9-py314hfe1a184_0 
+  sympy              conda-forge/noarch::sympy-1.14.0-pyh2585a3b_106 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 
+  tornado            conda-forge/linux-64::tornado-6.6.1-py314hfe1a184_0 
+  triton             conda-forge/linux-64::triton-3.9.0-cuda134py314hcfe9757_1 
+  typing-extensions  conda-forge/noarch::typing-extensions-4.16.0-h69aa097_0 
+  typing_extensions  conda-forge/noarch::typing_extensions-4.16.0-pyhcf101f3_0 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  wayland            conda-forge/linux-64::wayland-1.26.0-hc1c935e_2 
+  xcb-util           conda-forge/linux-64::xcb-util-0.4.1-hb83e432_3 
+  xcb-util-cursor    conda-forge/linux-64::xcb-util-cursor-0.1.6-h7cc23a3_1 
+  xcb-util-image     conda-forge/linux-64::xcb-util-image-0.4.0-hb83e432_3 
+  xcb-util-keysyms   conda-forge/linux-64::xcb-util-keysyms-0.4.1-hb711507_0 
+  xcb-util-renderut~ conda-forge/linux-64::xcb-util-renderutil-0.3.10-hb83e432_1 
+  xcb-util-wm        conda-forge/linux-64::xcb-util-wm-0.4.2-hb711507_0 
+  xkeyboard-config   conda-forge/linux-64::xkeyboard-config-2.48-hebe6cf0_1 
+  xorg-libice        conda-forge/linux-64::xorg-libice-1.1.2-h280c20c_0 
+  xorg-libsm         conda-forge/linux-64::xorg-libsm-1.2.6-h0d788c3_1 
+  xorg-libx11        conda-forge/linux-64::xorg-libx11-1.8.14-hb83e432_0 
+  xorg-libxau        conda-forge/linux-64::xorg-libxau-1.0.12-h7cc23a3_2 
+  xorg-libxcomposite conda-forge/linux-64::xorg-libxcomposite-0.4.7-hb03c661_0 
+  xorg-libxcursor    conda-forge/linux-64::xorg-libxcursor-1.2.3-h7cc23a3_1 
+  xorg-libxdamage    conda-forge/linux-64::xorg-libxdamage-1.1.6-hb9d3cd8_0 
+  xorg-libxdmcp      conda-forge/linux-64::xorg-libxdmcp-1.1.5-h7cc23a3_2 
+  xorg-libxext       conda-forge/linux-64::xorg-libxext-1.3.7-h7cc23a3_1 
+  xorg-libxfixes     conda-forge/linux-64::xorg-libxfixes-6.0.2-h7cc23a3_1 
+  xorg-libxi         conda-forge/linux-64::xorg-libxi-1.8.4-h7cc23a3_0 
+  xorg-libxrandr     conda-forge/linux-64::xorg-libxrandr-1.5.5-h7cc23a3_1 
+  xorg-libxrender    conda-forge/linux-64::xorg-libxrender-0.9.13-h7cc23a3_0 
+  xorg-libxtst       conda-forge/linux-64::xorg-libxtst-1.2.6-h7cc23a3_0 
+  xorg-libxxf86vm    conda-forge/linux-64::xorg-libxxf86vm-1.1.7-h7cc23a3_1 
+  xorg-xorgproto     conda-forge/linux-64::xorg-xorgproto-2025.1-hebe6cf0_3 
+  zlib-ng            conda-forge/linux-64::zlib-ng-2.3.3-hce19668_1 
+  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... done
+#
+# To activate this environment, use
+#
+#     $ conda activate cuda_smart
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+
+Channel "pkgs/main" has the following notices:
+  [warning] -- Wed Sep 30 00:00:00 2026
+  Anaconda will stop building new Python 3.10 packages on the main channel after October 31, 2026. Existing Python 3.10 packages will stay available but will no longer get new builds or security fixes. We recommend upgrading to Python 3.11 or later. Details: https://www.anaconda.com/docs/reference/policies-practices/python-version-support?utm_source=channel_notices
+
+  [info] -- Thu Aug  6 00:00:00 2026
+  main-x (Anaconda's new authenticated channel) is now generally available, with thousands of additional packages from our secure supply chain. Get started at: https://anaconda.com/docs/getting-started/main-x?utm_source=channel_notices
+

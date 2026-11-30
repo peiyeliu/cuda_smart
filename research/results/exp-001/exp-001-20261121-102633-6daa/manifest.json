@@ -1,0 +1,48 @@
+{
+  "id": "exp-001-20261121-102633-6daa",
+  "exp": "exp-001",
+  "owner": "<worker-1>",
+  "status": "error",
+  "error": "runner process disappeared (machine restart or killed)",
+  "cmd": [
+    "bash",
+    "experiments/exp-001/run_r1r2_clean.sh"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-001-20261121-102633-6daa",
+  "gpus": 0,
+  "cpus": 2,
+  "gpu_share": false,
+  "mem_gb": 0,
+  "gpu_ids": [],
+  "created": "2026-11-21T18:26:33+00:00",
+  "started": "2026-11-21T18:26:33+00:00",
+  "ended": "2026-11-21T19:12:26+00:00",
+  "log": "<repo>/research/results/exp-001/logs/exp-001-20261121-102633-6daa.log",
+  "provenance": {
+    "commit": "e0775fff03b14a07e7450b2a2150f5d9fd15de93",
+    "base_commit": "1d661a84c6312dc0e115a367f6f9a7b744a0a94a",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-001-20261121-102633-6daa",
+    "excluded_large_files": [],
+    "changes": "13 files changed, 615 insertions(+), 2 deletions(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "paper/main.tex",
+      "research/results/exp-001/exp-001-20261121-101951-lzbw/manifest.json",
+      "research/results/exp-001/logs/exp-001-20261121-101951-lzbw.log",
+      "research/results/exp-001/nsys/kernprof_raw_dfs_b4096_n100000.json"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-001-20261121-102633-6daa   # or: jobrunner job checkout exp-001-20261121-102633-6daa <dir>"
+}

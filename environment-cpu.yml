@@ -1,0 +1,18 @@
+# CPU-only environment (no CUDA, no nvMolKit). Versions = those of the research runs (research/results/exp-001/env/conda_env.yml).
+name: cuda-smarts-cpu
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.10
+  - rdkit=2026.03.6
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=3.1.1
+  - matplotlib-base=3.11.2
+  - pytest=9.2.0
+  - pip
+  # build toolchain for the CPU engine (OpenMP) and the wheel build
+  - cmake>=3.24
+  - make
+  - cxx-compiler
+  - scikit-build-core>=0.10

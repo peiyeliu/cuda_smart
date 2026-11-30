@@ -1,0 +1,71 @@
+[jobrunner] job exp-004-20261122-001159-p5hb start 2026-11-22T08:12:00+00:00 gpus=[] cpus=8
+[jobrunner] code: 67951547ed4b3bda01ebb6385e2c6f33928c38e4 (uncommitted changes snapshotted, base 23ad7a3cffcc) run dir <job-runs>/exp-004-20261122-001159-p5hb
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-004/fuzz_run.py --batches 35:100 --gt-procs 20 --threads 20 --arms cpu-d2,cpu-c2
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-001159-p5hb
+{"batch": 35, "n_supported": 997, "gt_pairs": 4061143, "t_gt": 267.3832907676697, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 36, "n_supported": 999, "gt_pairs": 4100599, "t_gt": 59.80599331855774, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 37, "n_supported": 1000, "gt_pairs": 3989431, "t_gt": 60.17897439002991, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 38, "n_supported": 998, "gt_pairs": 3852025, "t_gt": 59.07709765434265, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 39, "n_supported": 998, "gt_pairs": 3679263, "t_gt": 56.92264747619629, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 40, "n_supported": 996, "gt_pairs": 4457001, "t_gt": 62.62791895866394, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 41, "n_supported": 999, "gt_pairs": 4306709, "t_gt": 192.98518061637878, "cpu-d2": [0, 0, 65], "cpu-c2": [0, 0, 10]}
+{"batch": 42, "n_supported": 999, "gt_pairs": 3869214, "t_gt": 52.16495871543884, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 43, "n_supported": 997, "gt_pairs": 4388407, "t_gt": 60.455623149871826, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 44, "n_supported": 998, "gt_pairs": 3714905, "t_gt": 57.29430818557739, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 45, "n_supported": 1000, "gt_pairs": 4678719, "t_gt": 68.78153109550476, "cpu-d2": [0, 0, 11538], "cpu-c2": [0, 0, 13]}
+{"batch": 46, "n_supported": 997, "gt_pairs": 3779071, "t_gt": 61.95098805427551, "cpu-d2": [0, 0, 297], "cpu-c2": [0, 0, 45]}
+{"batch": 47, "n_supported": 1000, "gt_pairs": 5070407, "t_gt": 154.60556983947754, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 48, "n_supported": 995, "gt_pairs": 4120099, "t_gt": 190.55396962165833, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 49, "n_supported": 996, "gt_pairs": 5023551, "t_gt": 65.14311957359314, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 50, "n_supported": 995, "gt_pairs": 4454503, "t_gt": 54.51111721992493, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 51, "n_supported": 1000, "gt_pairs": 4517688, "t_gt": 57.82179570198059, "cpu-d2": [0, 0, 20377], "cpu-c2": [0, 0, 1764]}
+{"batch": 52, "n_supported": 998, "gt_pairs": 4390461, "t_gt": 52.23444175720215, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 53, "n_supported": 997, "gt_pairs": 4328074, "t_gt": 59.6365065574646, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 283]}
+{"batch": 54, "n_supported": 996, "gt_pairs": 5189187, "t_gt": 57.00837469100952, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 55, "n_supported": 999, "gt_pairs": 3657335, "t_gt": 60.54184293746948, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 56, "n_supported": 1000, "gt_pairs": 3799636, "t_gt": 58.15419054031372, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 57, "n_supported": 998, "gt_pairs": 3753670, "t_gt": 59.94515872001648, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 58, "n_supported": 999, "gt_pairs": 3951607, "t_gt": 61.43367648124695, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 59, "n_supported": 998, "gt_pairs": 3914326, "t_gt": 52.26798129081726, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 60, "n_supported": 1000, "gt_pairs": 4281060, "t_gt": 59.09890937805176, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 61, "n_supported": 998, "gt_pairs": 3955511, "t_gt": 62.76095366477966, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 62, "n_supported": 998, "gt_pairs": 4853446, "t_gt": 72.08501243591309, "cpu-d2": [0, 0, 54], "cpu-c2": [0, 0, 20]}
+{"batch": 63, "n_supported": 998, "gt_pairs": 4139729, "t_gt": 60.17905926704407, "cpu-d2": [0, 0, 26], "cpu-c2": [0, 0, 2]}
+{"batch": 64, "n_supported": 997, "gt_pairs": 3886671, "t_gt": 52.32786512374878, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 65, "n_supported": 998, "gt_pairs": 5070649, "t_gt": 59.5269558429718, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 66, "n_supported": 996, "gt_pairs": 4053167, "t_gt": 57.289780616760254, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 67, "n_supported": 1000, "gt_pairs": 3789967, "t_gt": 61.013070583343506, "cpu-d2": [0, 0, 305], "cpu-c2": [0, 0, 22]}
+{"batch": 68, "n_supported": 998, "gt_pairs": 4223601, "t_gt": 55.75686597824097, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 69, "n_supported": 997, "gt_pairs": 5310486, "t_gt": 53.76827073097229, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 70, "n_supported": 1000, "gt_pairs": 3831350, "t_gt": 60.64962983131409, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 71, "n_supported": 997, "gt_pairs": 4226915, "t_gt": 42.669063568115234, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 72, "n_supported": 999, "gt_pairs": 3949790, "t_gt": 178.81013464927673, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 73, "n_supported": 999, "gt_pairs": 4360017, "t_gt": 28.060444831848145, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 74, "n_supported": 996, "gt_pairs": 3142365, "t_gt": 30.864960193634033, "cpu-d2": [0, 0, 235], "cpu-c2": [0, 0, 34]}
+{"batch": 75, "n_supported": 999, "gt_pairs": 4097935, "t_gt": 27.506052255630493, "cpu-d2": [0, 0, 616], "cpu-c2": [0, 0, 22]}
+{"batch": 76, "n_supported": 997, "gt_pairs": 4285554, "t_gt": 28.66580295562744, "cpu-d2": [0, 0, 38], "cpu-c2": [0, 0, 10]}
+{"batch": 77, "n_supported": 995, "gt_pairs": 4258326, "t_gt": 236.9207727909088, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 34]}
+{"batch": 78, "n_supported": 998, "gt_pairs": 4167873, "t_gt": 36.215980768203735, "cpu-d2": [0, 0, 15], "cpu-c2": [0, 0, 4]}
+{"batch": 79, "n_supported": 999, "gt_pairs": 4670255, "t_gt": 27.868414163589478, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 80, "n_supported": 997, "gt_pairs": 4354053, "t_gt": 28.57857394218445, "cpu-d2": [0, 0, 122], "cpu-c2": [0, 0, 10]}
+{"batch": 81, "n_supported": 999, "gt_pairs": 3850435, "t_gt": 30.2468044757843, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 82, "n_supported": 999, "gt_pairs": 4394704, "t_gt": 33.49543237686157, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 83, "n_supported": 999, "gt_pairs": 4183970, "t_gt": 30.31840944290161, "cpu-d2": [0, 0, 78], "cpu-c2": [0, 0, 8]}
+{"batch": 84, "n_supported": 998, "gt_pairs": 4378142, "t_gt": 33.87744498252869, "cpu-d2": [0, 0, 19], "cpu-c2": [0, 0, 6]}
+{"batch": 85, "n_supported": 997, "gt_pairs": 4331414, "t_gt": 30.99378228187561, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 86, "n_supported": 999, "gt_pairs": 4184030, "t_gt": 35.43245267868042, "cpu-d2": [0, 0, 27], "cpu-c2": [0, 0, 6]}
+{"batch": 87, "n_supported": 997, "gt_pairs": 4552084, "t_gt": 33.373828411102295, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 88, "n_supported": 997, "gt_pairs": 4511636, "t_gt": 29.020687103271484, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 89, "n_supported": 1000, "gt_pairs": 5560502, "t_gt": 30.565234661102295, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 90, "n_supported": 1000, "gt_pairs": 4279207, "t_gt": 29.0610568523407, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 91, "n_supported": 998, "gt_pairs": 4529615, "t_gt": 44.97316384315491, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 92, "n_supported": 999, "gt_pairs": 4710422, "t_gt": 27.703784227371216, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 93, "n_supported": 995, "gt_pairs": 4825531, "t_gt": 36.330199003219604, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 94, "n_supported": 999, "gt_pairs": 4280390, "t_gt": 30.618613719940186, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 95, "n_supported": 1000, "gt_pairs": 3894104, "t_gt": 28.82696294784546, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 96, "n_supported": 997, "gt_pairs": 4351675, "t_gt": 29.67704677581787, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 97, "n_supported": 999, "gt_pairs": 3894185, "t_gt": 31.36111807823181, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 98, "n_supported": 1000, "gt_pairs": 4397904, "t_gt": 29.847613096237183, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 99, "n_supported": 996, "gt_pairs": 4933241, "t_gt": 84.66126990318298, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+[jobrunner] job exp-004-20261122-001159-p5hb exit code 0 at 2026-11-22T09:33:19+00:00
+[jobrunner] 65 file(s) written inside the run dir were moved to <repo>/research/results/exp-004/exp-004-20261122-001159-p5hb/worktree-outputs

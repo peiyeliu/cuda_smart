@@ -1,0 +1,107 @@
+{
+ "tag": "E3sweep_raw_gsi_b1024",
+ "n_mols": 100000,
+ "n_patterns": 1127,
+ "walls": [
+  35.5836526330022,
+  36.60718210900086,
+  36.32176116899791,
+  37.852661362994695,
+  36.15042163400358
+ ],
+ "median": 36.32176116899791,
+ "cv": 0.02306220910991991,
+ "build_s": null,
+ "stats": [
+  {
+   "n": 178,
+   "clk_med": 2538.5,
+   "clk_min": 180.0,
+   "temp_max": 51.2,
+   "power_med": 54.8,
+   "mem_max_mib": 5355.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 37.07765385699895,
+   "warmup": true
+  },
+  {
+   "n": 172,
+   "clk_med": 2516.0,
+   "clk_min": 180.0,
+   "temp_max": 51.9,
+   "power_med": 54.8,
+   "mem_max_mib": 5355.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 35.5836526330022,
+   "warmup": false
+  },
+  {
+   "n": 176,
+   "clk_med": 2535.0,
+   "clk_min": 180.0,
+   "temp_max": 52.4,
+   "power_med": 54.82,
+   "mem_max_mib": 5355.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 2,
+   "wall_s": 36.60718210900086,
+   "warmup": false
+  },
+  {
+   "n": 175,
+   "clk_med": 2527.0,
+   "clk_min": 180.0,
+   "temp_max": 52.6,
+   "power_med": 54.8,
+   "mem_max_mib": 5355.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 3,
+   "wall_s": 36.32176116899791,
+   "warmup": false
+  },
+  {
+   "n": 182,
+   "clk_med": 2542.0,
+   "clk_min": 180.0,
+   "temp_max": 52.9,
+   "power_med": 54.825,
+   "mem_max_mib": 5355.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 4,
+   "wall_s": 37.852661362994695,
+   "warmup": false
+  },
+  {
+   "n": 175,
+   "clk_med": 2505.0,
+   "clk_min": 180.0,
+   "temp_max": 53.3,
+   "power_med": 54.82,
+   "mem_max_mib": 5371.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 5,
+   "wall_s": 36.15042163400358,
+   "warmup": false
+  }
+ ]
+}

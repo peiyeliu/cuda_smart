@@ -1,0 +1,11 @@
+{
+ "cpu_allocation": {
+  "affinity": "224",
+  "cgroup_quota_cpus": "23",
+  "cgroup_quota_file": "/sys/fs/cgroup/cpu.max",
+  "vcpus_argument": "28",
+  "cpus_source": "cgroup_quota",
+  "cpus": "23"
+ },
+ "calibration": null
+}

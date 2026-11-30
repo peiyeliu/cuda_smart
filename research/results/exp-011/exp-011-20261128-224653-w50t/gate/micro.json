@@ -1,0 +1,20 @@
+{
+ "n": 100000,
+ "python_1_parse_us": 74.34880085005716,
+ "python_1_pack_us": 236.03616451997368,
+ "python_ipc_pickle_roundtrip_us": 0.3144472200074233,
+ "packed_bytes_per_molecule": 2182.52954,
+ "python_22_pack_wall_us_per_mol": 25.318108859937638,
+ "python_22_stats": {
+  "parse_s": 9.059866529976716,
+  "pack_s": 36.987989189015934
+ },
+ "native_1_wall_us": 84.05779660002736,
+ "native_1_parse_us": 63.062731660029385,
+ "native_1_pack_us": 4.580097569851205,
+ "native_join_us": 0.02641477003635373,
+ "native_22_wall_us": 8.506368500020471,
+ "native_22_parse_us": 5.143562700031907,
+ "native_22_pack_us": 0.8815459100151202,
+ "native_note": "arrays are written directly into numpy memory of the calling process: no hand-over copy"
+}

@@ -1,0 +1,10 @@
+[jobrunner] job exp-005-20261122-175034-153a start 2026-11-23T01:50:36+00:00 gpus=[0] cpus=16
+[jobrunner] code: f97a0ce5c764cd2bab8215cc7249cb9819626965 (uncommitted changes snapshotted, base 662f0ceb9596) run dir <job-runs>/exp-005-20261122-175034-153a
+[jobrunner] cmd: taskset -c 0-15 <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --packed data/chembl36/packed256 --label S1_gate_full2 --reps 0+1 --perm cost --coo --blobs data/chembl36/blobs --t4 b2nd:300:8 --out research/results/exp-005/S1
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-175034-153a
+disk->host load_s 2.6244902170001296
+[jobrunner gpu 17:51:36] 0, 97 %, 2743 MiB, 24463 MiB, 47.00
+[jobrunner gpu 17:52:36] 0, 0 %, 3075 MiB, 24463 MiB, 37.70
+[jobrunner gpu 17:53:37] 0, 0 %, 3075 MiB, 24463 MiB, 36.20
+{"kernel_ms": 43930.572578430176, "n_escapes": 118426, "total_wall_s": 44.24601737399644, "fallback_tail_s": 0.5686199909978313, "mode": "pipeline_b2nd", "budget": 300, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner] job exp-005-20261122-175034-153a exit code 0 at 2026-11-23T01:54:24+00:00

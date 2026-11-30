@@ -1,0 +1,49 @@
+{
+  "id": "exp-004-20261121-211006-wj9j",
+  "exp": "exp-004",
+  "owner": "<worker-2>",
+  "status": "failed",
+  "exit_code": 1,
+  "cmd": [
+    "<conda>/envs/cuda_smart/bin/python",
+    "data/zinc_sample.py",
+    "run",
+    "--procs",
+    "4"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261121-211006-wj9j",
+  "gpus": 0,
+  "cpus": 4,
+  "gpu_share": false,
+  "mem_gb": 4.0,
+  "gpu_ids": [],
+  "created": "2026-11-22T05:10:06+00:00",
+  "started": "2026-11-22T05:10:07+00:00",
+  "ended": "2026-11-22T05:28:42+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-211006-wj9j.log",
+  "provenance": {
+    "commit": "9bbbee2e31dadc29e2c108dad6bf403593caad47",
+    "base_commit": "d6816310029a553deedfadf6fe8beb1f37fdabfb",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-211006-wj9j",
+    "excluded_large_files": [],
+    "changes": "10 files changed, 688 insertions(+)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "src/cpu/cpu_engine.cpp",
+      "src/cspk/cpu.py"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-211006-wj9j   # or: jobrunner job checkout exp-004-20261121-211006-wj9j <dir>"
+}

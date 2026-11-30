@@ -1,0 +1,13 @@
+inexact: 0 of 84
+## orig 1e3..1e6
+a0p          budget 1e+03 warps  8 wall 1.46 kernel 1.21 esc 199 gpu-ans 0.998708 tail 0.05 cpu 8
+b2           budget 1e+03 warps 16 wall 0.70 kernel 0.43 esc 193 gpu-ans 0.998708 tail 0.10 cpu 9
+c2           budget 1e+03 warps  8 wall 0.68 kernel 0.42 esc 192 gpu-ans 0.998708 tail 0.09 cpu 9
+d2           budget 1e+03 warps  8 wall 0.75 kernel 0.51 esc 181 gpu-ans 0.998708 tail 0.07 cpu 9
+d2_nofilter  budget 1e+03 warps  8 wall 0.90 kernel 0.65 esc 181 gpu-ans 0.998708 tail 0.07 cpu 9
+## ext 1e2..1e6
+a0p          budget 3e+02 warps  8 wall 1.37 kernel 1.14 esc 2580 gpu-ans 0.998688 tail 0.07 cpu 9
+b2           budget 3e+02 warps  8 wall 0.67 kernel 0.41 esc 5033 gpu-ans 0.998666 tail 0.10 cpu 9
+c2           budget 3e+02 warps  8 wall 0.65 kernel 0.38 esc 1224 gpu-ans 0.998699 tail 0.12 cpu 9
+d2           budget 1e+03 warps  8 wall 0.75 kernel 0.51 esc 181 gpu-ans 0.998708 tail 0.07 cpu 9
+d2_nofilter  budget 1e+02 warps  8 wall 0.88 kernel 0.65 esc 12284 gpu-ans 0.998604 tail 0.07 cpu 9

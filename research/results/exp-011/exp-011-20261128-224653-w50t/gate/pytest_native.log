@@ -1,0 +1,182 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: <job-runs>/exp-011-20261128-224653-w50t
+configfile: pyproject.toml
+plugins: platformdirs-4.14.8, anyio-4.16.0
+collected 109 items
+
+tests/cpu/test_api.py ........                                           [  7%]
+tests/cpu/test_compiler.py ....                                          [ 11%]
+tests/cpu/test_exactness.py ...                                          [ 13%]
+tests/cpu/test_matching.py ......                                        [ 19%]
+tests/cpu/test_pack_compile.py ...                                       [ 22%]
+tests/cpu/test_pack_native.py ..............                             [ 34%]
+tests/cpu/test_packer.py ...............                                 [ 48%]
+tests/gpu/test_api_gpu.py ....                                           [ 52%]
+tests/gpu/test_baselines.py .ss.                                         [ 55%]
+tests/gpu/test_catalog_1k.py ....                                        [ 59%]
+tests/gpu/test_er_slice.py ...                                           [ 62%]
+tests/gpu/test_exp010_limits.py ........FFF                              [ 72%]
+tests/gpu/test_gpu_exactness.py .........................                [ 95%]
+tests/gpu/test_split.py .....                                            [100%]
+
+=================================== FAILURES ===================================
+__________________ test_overflow_paths_exact_on_10k[kw0-None] __________________
+
+blobs = [b'\xef\xbe\xad\xde\x00\x00\x00\x00\x10\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x11\x00\x00\x00\x8...cB\x02\x00\x00\x00\x06\x02\x13\x08\x06\x05\x03\x06\r\x0e\x0f\x11\x12\x0c\x17\x04\x00\x00\x00\x00\x00\x00\x00\x16', ...]
+truth = array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+      ..., False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]],
+      shape=(10000, 1251))
+kw = {}, counter = None
+
+    @pytest.mark.parametrize("kw,counter", [(dict(), None), (dict(budget=3, esc_cap=64), "relaunch_esc"), (dict(coo_cap=64), "relaunch_coo")])
+    def test_overflow_paths_exact_on_10k(blobs, truth, kw, counter):
+        with api.Matcher(patterns("rdfilters_all"), "cuda", **kw) as m:
+>           got = m.match([Chem.Mol(b) for b in blobs]); s = dict(m.stats)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/gpu/test_exp010_limits.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/cuda_smarts/api.py:443: in match
+    return next(self.match_stream([items], inline=self.procs <= 1 or len(items) <= INLINE_MAX))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/stream_native.py:137: in stream
+    t = time.monotonic(); x = a.result() if kind == "native" else a.get(); m.stats["wait_s"] += time.monotonic() - t
+                              ^^^^^^^^^^
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/_base.py:453: in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/_base.py:402: in __get_result
+    raise self._exception
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/thread.py:59: in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/stream_native.py:86: in _escapes_native
+    hit = m._native_queries().match_pairs([items_of(r) for r in u.tolist()], off, pats, threads=m.threads)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/pack_native.py:111: in match_pairs
+    b = join(smiles)
+        ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+smiles = [<rdkit.Chem.rdchem.Mol object at 0x726f16e376a0>, <rdkit.Chem.rdchem.Mol object at 0x726f16dab150>, <rdkit.Chem.rdche...at 0x726f0a2a6a20>, <rdkit.Chem.rdchem.Mol object at 0x726f09ef1a80>, <rdkit.Chem.rdchem.Mol object at 0x726f09ef2c50>]
+
+    def join(smiles):
+        """list of str -> bytes joined by NUL; TypeError if an item is not a str"""
+>       return "\0".join(smiles).encode()
+               ^^^^^^^^^^^^^^^^^
+E       TypeError: sequence item 0: expected str instance, Mol found
+
+python/cuda_smarts/pack_native.py:93: TypeError
+______________ test_overflow_paths_exact_on_10k[kw1-relaunch_esc] ______________
+
+blobs = [b'\xef\xbe\xad\xde\x00\x00\x00\x00\x10\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x11\x00\x00\x00\x8...cB\x02\x00\x00\x00\x06\x02\x13\x08\x06\x05\x03\x06\r\x0e\x0f\x11\x12\x0c\x17\x04\x00\x00\x00\x00\x00\x00\x00\x16', ...]
+truth = array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+      ..., False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]],
+      shape=(10000, 1251))
+kw = {'budget': 3, 'esc_cap': 64}, counter = 'relaunch_esc'
+
+    @pytest.mark.parametrize("kw,counter", [(dict(), None), (dict(budget=3, esc_cap=64), "relaunch_esc"), (dict(coo_cap=64), "relaunch_coo")])
+    def test_overflow_paths_exact_on_10k(blobs, truth, kw, counter):
+        with api.Matcher(patterns("rdfilters_all"), "cuda", **kw) as m:
+>           got = m.match([Chem.Mol(b) for b in blobs]); s = dict(m.stats)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/gpu/test_exp010_limits.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/cuda_smarts/api.py:443: in match
+    return next(self.match_stream([items], inline=self.procs <= 1 or len(items) <= INLINE_MAX))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/stream_native.py:137: in stream
+    t = time.monotonic(); x = a.result() if kind == "native" else a.get(); m.stats["wait_s"] += time.monotonic() - t
+                              ^^^^^^^^^^
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/_base.py:453: in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/_base.py:402: in __get_result
+    raise self._exception
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/thread.py:59: in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/stream_native.py:86: in _escapes_native
+    hit = m._native_queries().match_pairs([items_of(r) for r in u.tolist()], off, pats, threads=m.threads)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/pack_native.py:111: in match_pairs
+    b = join(smiles)
+        ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+smiles = [<rdkit.Chem.rdchem.Mol object at 0x726f0a4ee8e0>, <rdkit.Chem.rdchem.Mol object at 0x726f0a4bfce0>, <rdkit.Chem.rdche...726f0a333650>, <rdkit.Chem.rdchem.Mol object at 0x726f0a0c7fb0>, <rdkit.Chem.rdchem.Mol object at 0x726f0a4233d0>, ...]
+
+    def join(smiles):
+        """list of str -> bytes joined by NUL; TypeError if an item is not a str"""
+>       return "\0".join(smiles).encode()
+               ^^^^^^^^^^^^^^^^^
+E       TypeError: sequence item 0: expected str instance, Mol found
+
+python/cuda_smarts/pack_native.py:93: TypeError
+______________ test_overflow_paths_exact_on_10k[kw2-relaunch_coo] ______________
+
+blobs = [b'\xef\xbe\xad\xde\x00\x00\x00\x00\x10\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00\x10\x00\x00\x00\x11\x00\x00\x00\x8...cB\x02\x00\x00\x00\x06\x02\x13\x08\x06\x05\x03\x06\r\x0e\x0f\x11\x12\x0c\x17\x04\x00\x00\x00\x00\x00\x00\x00\x16', ...]
+truth = array([[False, False, False, ..., False, False, False],
+       [False, False, False, ..., False, False, False],
+      ..., False, ..., False, False, False],
+       [False, False, False, ..., False, False, False]],
+      shape=(10000, 1251))
+kw = {'coo_cap': 64}, counter = 'relaunch_coo'
+
+    @pytest.mark.parametrize("kw,counter", [(dict(), None), (dict(budget=3, esc_cap=64), "relaunch_esc"), (dict(coo_cap=64), "relaunch_coo")])
+    def test_overflow_paths_exact_on_10k(blobs, truth, kw, counter):
+        with api.Matcher(patterns("rdfilters_all"), "cuda", **kw) as m:
+>           got = m.match([Chem.Mol(b) for b in blobs]); s = dict(m.stats)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/gpu/test_exp010_limits.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+python/cuda_smarts/api.py:443: in match
+    return next(self.match_stream([items], inline=self.procs <= 1 or len(items) <= INLINE_MAX))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/stream_native.py:137: in stream
+    t = time.monotonic(); x = a.result() if kind == "native" else a.get(); m.stats["wait_s"] += time.monotonic() - t
+                              ^^^^^^^^^^
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/_base.py:453: in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/_base.py:402: in __get_result
+    raise self._exception
+<conda>/envs/cs_v5/lib/python3.13/concurrent/futures/thread.py:59: in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/stream_native.py:86: in _escapes_native
+    hit = m._native_queries().match_pairs([items_of(r) for r in u.tolist()], off, pats, threads=m.threads)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+python/cuda_smarts/pack_native.py:111: in match_pairs
+    b = join(smiles)
+        ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+smiles = [<rdkit.Chem.rdchem.Mol object at 0x726c31f012b0>, <rdkit.Chem.rdchem.Mol object at 0x726c31f01cb0>, <rdkit.Chem.rdche...at 0x726c31e30fe0>, <rdkit.Chem.rdchem.Mol object at 0x726f157df6f0>, <rdkit.Chem.rdchem.Mol object at 0x726f15471990>]
+
+    def join(smiles):
+        """list of str -> bytes joined by NUL; TypeError if an item is not a str"""
+>       return "\0".join(smiles).encode()
+               ^^^^^^^^^^^^^^^^^
+E       TypeError: sequence item 0: expected str instance, Mol found
+
+python/cuda_smarts/pack_native.py:93: TypeError
+=============================== warnings summary ===============================
+tests/cpu/test_api.py: 6 warnings
+tests/cpu/test_pack_native.py: 3 warnings
+tests/gpu/test_api_gpu.py: 6 warnings
+tests/gpu/test_baselines.py: 4 warnings
+  <conda>/envs/cs_v5/lib/python3.13/multiprocessing/popen_fork.py:73: DeprecationWarning: This process (pid=268987) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [2] tests/gpu/test_baselines.py:26: nvMolKit not installed
+====== 3 failed, 104 passed, 2 skipped, 19 warnings in 131.47s (0:02:11) =======

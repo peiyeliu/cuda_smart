@@ -1,0 +1,52 @@
+{
+ "patterns": 1155,
+ "supported": 1155,
+ "supported_fraction": 1.0,
+ "unsupported": {},
+ "atom_predicates_unique": 552,
+ "recursive_envs_unique": 366,
+ "bond_masks_unique": 16,
+ "trie_fixed_order": {
+  "steps_total": 10750,
+  "trie_nodes": 8399,
+  "saved_fraction": 0.21869767441860466,
+  "roots": 256
+ },
+ "trie_greedy": {
+  "steps_total": 10750,
+  "trie_nodes": 7638,
+  "saved_fraction": 0.28948837209302325,
+  "roots": 144
+ },
+ "pattern_size_hist": {
+  "1": 44,
+  "2": 88,
+  "3": 95,
+  "4": 110,
+  "5": 65,
+  "6": 62,
+  "7": 70,
+  "8": 77,
+  "9": 41,
+  "10": 41,
+  "11": 54,
+  "12": 53,
+  "13": 51,
+  "14": 70,
+  "15": 38,
+  "16": 36,
+  "17": 27,
+  "18": 32,
+  "19": 25,
+  "20": 23,
+  "21": 9,
+  "22": 9,
+  "23": 11,
+  "24": 16,
+  "25": 4,
+  "26": 1,
+  "27": 1,
+  "28": 1,
+  "29": 1
+ }
+}

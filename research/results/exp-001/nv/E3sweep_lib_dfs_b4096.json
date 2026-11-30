@@ -1,0 +1,105 @@
+{
+ "tag": "E3sweep_lib_dfs_b4096",
+ "n_mols": 100000,
+ "n_patterns": 1127,
+ "walls": [
+  5.327628703998926,
+  5.324567235002178,
+  5.421808609004074,
+  5.3934499159950064,
+  5.30760683400149
+ ],
+ "median": 5.327628703998926,
+ "cv": 0.009272979668470337,
+ "build_s": 4.466811656951904,
+ "stats": [
+  {
+   "n": 27,
+   "clk_med": 2062.0,
+   "clk_min": 1590.0,
+   "temp_max": 51.8,
+   "power_med": 48.32,
+   "mem_max_mib": 19150.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 5.542290229997889,
+   "warmup": true
+  },
+  {
+   "n": 26,
+   "clk_med": 1424.5,
+   "clk_min": 615.0,
+   "temp_max": 51.1,
+   "power_med": 40.19,
+   "mem_max_mib": 19150.0,
+   "throttle_reasons": [
+    "0x0000000000000004"
+   ],
+   "rep": 1,
+   "wall_s": 5.327628703998926,
+   "warmup": false
+  },
+  {
+   "n": 26,
+   "clk_med": 1398.5,
+   "clk_min": 225.0,
+   "temp_max": 51.1,
+   "power_med": 45.175,
+   "mem_max_mib": 19150.0,
+   "throttle_reasons": [
+    "0x0000000000000004"
+   ],
+   "rep": 2,
+   "wall_s": 5.324567235002178,
+   "warmup": false
+  },
+  {
+   "n": 27,
+   "clk_med": 1425.0,
+   "clk_min": 225.0,
+   "temp_max": 50.5,
+   "power_med": 43.32,
+   "mem_max_mib": 19150.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 3,
+   "wall_s": 5.421808609004074,
+   "warmup": false
+  },
+  {
+   "n": 27,
+   "clk_med": 1432.0,
+   "clk_min": 225.0,
+   "temp_max": 54.1,
+   "power_med": 45.69,
+   "mem_max_mib": 19150.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 4,
+   "wall_s": 5.3934499159950064,
+   "warmup": false
+  },
+  {
+   "n": 26,
+   "clk_med": 1406.0,
+   "clk_min": 202.0,
+   "temp_max": 50.2,
+   "power_med": 43.025000000000006,
+   "mem_max_mib": 19150.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 5,
+   "wall_s": 5.30760683400149,
+   "warmup": false
+  }
+ ]
+}

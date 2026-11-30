@@ -1,0 +1,83 @@
+[jobrunner] job exp-004-20261122-031145-tgad start 2026-11-22T11:11:47+00:00 gpus=[0] cpus=16
+[jobrunner] code: d8ce0f782a332161e6e0a52e132c43832f15777b (uncommitted changes snapshotted, base d8df2eefd0b6) run dir <job-runs>/exp-004-20261122-031145-tgad
+[jobrunner] cmd: bash experiments/exp-004/run_zg.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-031145-tgad
+[jobrunner gpu 03:12:47] 0, 0 %, 4414 MiB, 24463 MiB, 43.20
+[jobrunner gpu 03:13:47] 0, 0 %, 4414 MiB, 24463 MiB, 41.00
+[jobrunner gpu 03:14:47] 0, 0 %, 4414 MiB, 24463 MiB, 40.50
+[jobrunner gpu 03:15:47] 0, 0 %, 4414 MiB, 24463 MiB, 39.90
+[jobrunner gpu 03:16:47] 0, 0 %, 4414 MiB, 24463 MiB, 39.70
+[jobrunner gpu 03:17:47] 0, 0 %, 4414 MiB, 24463 MiB, 39.50
+[jobrunner gpu 03:18:47] 0, 0 %, 4414 MiB, 24463 MiB, 39.10
+[jobrunner gpu 03:19:47] 0, 0 %, 4414 MiB, 24463 MiB, 40.50
+[jobrunner gpu 03:20:47] 0, 0 %, 4414 MiB, 24463 MiB, 39.50
+[jobrunner gpu 03:21:48] 0, 0 %, 4414 MiB, 24463 MiB, 39.10
+[jobrunner gpu 03:22:48] 0, 0 %, 4414 MiB, 24463 MiB, 39.00
+[jobrunner gpu 03:23:48] 0, 0 %, 4414 MiB, 24463 MiB, 38.90
+[jobrunner gpu 03:24:48] 0, 0 %, 4414 MiB, 24463 MiB, 38.80
+[jobrunner gpu 03:25:48] 0, 0 %, 4414 MiB, 24463 MiB, 38.40
+[jobrunner gpu 03:26:48] 0, 0 %, 4414 MiB, 24463 MiB, 42.80
+[jobrunner gpu 03:27:48] 0, 0 %, 4414 MiB, 24463 MiB, 39.80
+[jobrunner gpu 03:28:48] 0, 0 %, 4414 MiB, 24463 MiB, 39.20
+[jobrunner gpu 03:29:49] 0, 0 %, 4414 MiB, 24463 MiB, 39.00
+[jobrunner gpu 03:30:49] 0, 0 %, 4414 MiB, 24463 MiB, 38.70
+[jobrunner gpu 03:31:49] 0, 0 %, 4414 MiB, 24463 MiB, 38.70
+[jobrunner gpu 03:32:49] 0, 99 %, 4414 MiB, 24463 MiB, 51.00
+[jobrunner gpu 03:33:49] 0, 100 %, 4414 MiB, 24463 MiB, 48.80
+[jobrunner gpu 03:34:49] 0, 100 %, 4414 MiB, 24463 MiB, 50.10
+[jobrunner gpu 03:35:49] 0, 97 %, 4414 MiB, 24463 MiB, 50.30
+[jobrunner gpu 03:36:49] 0, 100 %, 4414 MiB, 24463 MiB, 50.70
+12
+[jobrunner gpu 03:37:49] 0, 100 %, 4414 MiB, 24463 MiB, 51.00
+[jobrunner gpu 03:38:49] 0, 83 %, 4414 MiB, 24463 MiB, 51.50
+12
+[jobrunner gpu 03:39:49] 0, 0 %, 475 MiB, 24463 MiB, 45.80
+[jobrunner gpu 03:40:49] 0, 38 %, 1216 MiB, 24463 MiB, 45.40
+[jobrunner gpu 03:41:49] 0, 58 %, 15360 MiB, 24463 MiB, 50.00
+[jobrunner gpu 03:42:49] 0, 62 %, 19616 MiB, 24463 MiB, 47.50
+[jobrunner gpu 03:43:49] 0, 0 %, 1280 MiB, 24463 MiB, 43.80
+[jobrunner gpu 03:44:50] 0, 0 %, 1248 MiB, 24463 MiB, 44.00
+[jobrunner gpu 03:45:50] 0, 0 %, 1376 MiB, 24463 MiB, 43.90
+[jobrunner gpu 03:46:50] 0, 32 %, 1312 MiB, 24463 MiB, 45.90
+[jobrunner gpu 03:47:50] 0, 0 %, 1312 MiB, 24463 MiB, 44.40
+[jobrunner gpu 03:48:50] 0, 0 %, 1248 MiB, 24463 MiB, 43.70
+[jobrunner gpu 03:49:50] 0, 0 %, 1184 MiB, 24463 MiB, 45.00
+[jobrunner gpu 03:50:50] 0, 0 %, 1248 MiB, 24463 MiB, 43.50
+[jobrunner gpu 03:51:50] 0, 0 %, 1312 MiB, 24463 MiB, 43.50
+[jobrunner gpu 03:52:50] 0, 0 %, 1440 MiB, 24463 MiB, 44.00
+[jobrunner gpu 03:53:50] 0, 1 %, 1280 MiB, 24463 MiB, 48.00
+[jobrunner gpu 03:54:50] 0, 0 %, 1408 MiB, 24463 MiB, 44.00
+[jobrunner gpu 03:55:50] 0, 0 %, 1440 MiB, 24463 MiB, 43.50
+[jobrunner gpu 03:56:50] 0, 0 %, 1312 MiB, 24463 MiB, 43.30
+[jobrunner gpu 03:57:50] 0, 54 %, 15104 MiB, 24463 MiB, 49.10
+[jobrunner gpu 03:58:50] 0, 0 %, 1184 MiB, 24463 MiB, 43.60
+[jobrunner gpu 03:59:50] 0, 0 %, 1216 MiB, 24463 MiB, 43.90
+[jobrunner gpu 04:00:50] 0, 0 %, 1344 MiB, 24463 MiB, 43.60
+[jobrunner gpu 04:01:51] 0, 0 %, 1312 MiB, 24463 MiB, 43.60
+[jobrunner gpu 04:02:51] 0, 0 %, 1408 MiB, 24463 MiB, 43.90
+[jobrunner gpu 04:03:51] 0, 0 %, 1376 MiB, 24463 MiB, 44.50
+[jobrunner gpu 04:04:51] 0, 0 %, 1408 MiB, 24463 MiB, 44.10
+median 69.16305790399929 cv 0.007825152503386619
+[jobrunner gpu 04:05:51] 0, 53 %, 19680 MiB, 24463 MiB, 49.70
+[jobrunner gpu 04:06:51] 0, 0 %, 1184 MiB, 24463 MiB, 44.60
+[jobrunner gpu 04:07:51] 0, 0 %, 1184 MiB, 24463 MiB, 44.70
+[jobrunner gpu 04:08:51] 0, 66 %, 19744 MiB, 24463 MiB, 48.70
+[jobrunner gpu 04:09:51] 0, 63 %, 17472 MiB, 24463 MiB, 49.20
+[jobrunner gpu 04:10:51] 0, 0 %, 1248 MiB, 24463 MiB, 44.80
+[jobrunner gpu 04:11:51] 0, 0 %, 1280 MiB, 24463 MiB, 44.50
+[jobrunner gpu 04:12:51] 0, 0 %, 1280 MiB, 24463 MiB, 46.00
+[jobrunner gpu 04:13:51] 0, 0 %, 1280 MiB, 24463 MiB, 44.40
+[jobrunner gpu 04:14:51] 0, 71 %, 19872 MiB, 24463 MiB, 49.40
+[jobrunner gpu 04:15:51] 0, 0 %, 1344 MiB, 24463 MiB, 44.50
+[jobrunner gpu 04:16:51] 0, 0 %, 1184 MiB, 24463 MiB, 45.00
+[jobrunner gpu 04:17:51] 0, 55 %, 19712 MiB, 24463 MiB, 48.80
+[jobrunner gpu 04:18:51] 0, 0 %, 1344 MiB, 24463 MiB, 45.30
+[jobrunner gpu 04:19:51] 0, 0 %, 1280 MiB, 24463 MiB, 45.10
+[jobrunner gpu 04:20:52] 0, 0 %, 1280 MiB, 24463 MiB, 45.60
+[jobrunner gpu 04:21:52] 0, 59 %, 19840 MiB, 24463 MiB, 49.50
+[jobrunner gpu 04:22:52] 0, 0 %, 1248 MiB, 24463 MiB, 44.50
+[jobrunner gpu 04:23:52] 0, 0 %, 1339 MiB, 24463 MiB, 46.10
+[jobrunner gpu 04:24:52] 0, 0 %, 1275 MiB, 24463 MiB, 44.30
+[jobrunner gpu 04:25:52] 0, 76 %, 15227 MiB, 24463 MiB, 44.80
+median 180.99330669500705 cv 0.008323365731196864
+[jobrunner] job exp-004-20261122-031145-tgad exit code 0 at 2026-11-22T12:26:51+00:00

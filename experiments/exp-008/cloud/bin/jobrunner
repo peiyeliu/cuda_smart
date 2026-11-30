@@ -1,0 +1,3 @@
+#!/bin/sh
+# no-op stand-in: experiments/exp-011/harness_session.py asks the local job runner for other running jobs; on a rented instance there are none.
+exit 0

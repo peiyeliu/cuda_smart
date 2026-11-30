@@ -1,0 +1,13 @@
+[jobrunner] job exp-004-20261121-230400-dsoe start 2026-11-22T07:23:31+00:00 gpus=[] cpus=12
+[jobrunner] code: 046688d1dad0dfc70f03b11cad083c27b56bf8ec (uncommitted changes snapshotted, base 5ec132b1dc3c) run dir <job-runs>/exp-004-20261121-230400-dsoe
+[jobrunner] cmd: nice -n 10 bash -c <conda>/envs/cuda_smart/bin/python data/zinc_parse.py 12 && PACK_CHUNKS=data/zinc/chunks <conda>/envs/cuda_smart/bin/python experiments/exp-003/pack_all.py --procs 12 --out data/zinc/packed256 && <conda>/envs/cuda_smart/bin/python data/build_blobstore.py data/zinc/chunks data/zinc/blobs
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-230400-dsoe
+8 2000000
+16 4000000
+24 6000000
+32 8000000
+40 10000000
+{'total': 10000000, 'parsed': 10000000, 'failed': 0, 'parse_rate': 1.0, 'chunks': 40, 'heavy_mean': 23.0908334, 'heavy_pcts': {'1': 17.0, '25': 20.0, '50': 23.0, '75': 25.0, '99': 30.0, '99.9': 31.0}, 'heavy_max': 35, 'n_gt64': 0, 'n_gt128': 0, 'n_gt256': 0}
+{1: 10000000, 2: 0, 4: 0} 0 258.10912585258484
+molecules 10000000 bytes 3335034681
+[jobrunner] job exp-004-20261121-230400-dsoe exit code 0 at 2026-11-22T07:29:22+00:00

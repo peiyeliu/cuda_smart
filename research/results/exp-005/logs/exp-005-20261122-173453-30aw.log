@@ -1,0 +1,6 @@
+[jobrunner] job exp-005-20261122-173453-30aw start 2026-11-23T01:35:00+00:00 gpus=[] cpus=8
+[jobrunner] code: 6f7a229b7717e3c089f84c30e0ffe8d92f38f47c (uncommitted changes snapshotted, base b9af10a93405) run dir <job-runs>/exp-005-20261122-173453-30aw
+[jobrunner] cmd: nice -n 10 <conda>/envs/cuda_smart/bin/python experiments/exp-005/prep_seed1.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-173453-30aw
+seed1 packed: 36 files; <=256 fallback 103 <=128 fallback 526
+[jobrunner] job exp-005-20261122-173453-30aw exit code 0 at 2026-11-23T01:35:07+00:00

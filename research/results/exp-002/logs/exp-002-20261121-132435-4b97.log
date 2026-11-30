@@ -1,0 +1,7 @@
+[jobrunner] job exp-002-20261121-132435-4b97 start 2026-11-21T21:26:04+00:00 gpus=[] cpus=22
+[jobrunner] code: 999b9d577cb0a4e7556e6b2f75e914898503f9be (uncommitted changes snapshotted, base 1f42641be108) run dir <job-runs>/exp-002-20261121-132435-4b97
+[jobrunner] cmd: bash experiments/exp-002/run_x7_x4.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-002/exp-002-20261121-132435-4b97
+variants written; reparse failures kept as original: 0
+{'v1_vs_orig': {'only_orig': 0, 'only_variant': 0}, 'v2_vs_orig': {'only_orig': 0, 'only_variant': 0}, 'v3_vs_orig': {'only_orig': 0, 'only_variant': 0}, 'hits_orig': 69882}
+[jobrunner] job exp-002-20261121-132435-4b97 exit code 0 at 2026-11-21T21:29:11+00:00

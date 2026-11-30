@@ -1,0 +1,86 @@
+[jobrunner] job exp-003-20261121-191211-kxzq start 2026-11-22T03:12:11+00:00 gpus=[0] cpus=20
+[jobrunner] code: fd16e5ec33a2568acffb4497c980d5ff87c191b1 (uncommitted changes snapshotted, base 6e2416fe7b19) run dir <job-runs>/exp-003-20261121-191211-kxzq
+[jobrunner] cmd: bash -c <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --perm cost --out research/results/exp-003/T1 --packed data/chembl36/packed_100k --label T1_le128_100k --sub100k --t4 d2:1000:8,a0:1000:4 --reps 1+3 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --perm cost --out research/results/exp-003/T1 --packed data/chembl36/packed256_100k --label T1_le256_100k --sub100k --t4 d2:1000:8,a0:1000:4 --reps 1+3 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --perm cost --out research/results/exp-003/T1 --packed data/chembl36/packed --label T1_le128_full --t4 d2:1000:8,a0:1000:4 --reps 1+3 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --perm cost --out research/results/exp-003/T1 --packed data/chembl36/packed256 --label T1_le256_full --t4 d2:1000:8,a0:1000:4 --reps 1+3 && for N in 10000 100000 1000000; do <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --perm cost --out research/results/exp-003/T1 --packed data/chembl36/packed256 --label scan_$N --max-mols $N --t4 d2:1000:8,a0:1000:4 --reps 1+3; done
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-191211-kxzq
+disk->host load_s 0.2168998699999065
+{"kernel_ms": 1507.8604049682617, "n_escapes": 106, "total_wall_s": 1.7203846569973393, "fallback_tail_s": 0.10234284100079094, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"kernel_ms": 992.0748167037964, "n_escapes": 609, "total_wall_s": 1.7337367129985068, "fallback_tail_s": 0.5840903409989551, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"kernel_ms": 964.550238609314, "n_escapes": 609, "total_wall_s": 1.6789015789981931, "fallback_tail_s": 0.5547438920002605, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 383.474689245224, "n_escapes": 106, "total_wall_s": 1.6817840990006516, "fallback_tail_s": 1.1155695100023877, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 371.58271861076355, "n_escapes": 106, "total_wall_s": 1.620179214001837, "fallback_tail_s": 1.016685298000084, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 962.5725545883179, "n_escapes": 609, "total_wall_s": 1.7204927479979233, "fallback_tail_s": 0.6081036959985795, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 923.1272678375244, "n_escapes": 609, "total_wall_s": 1.963615597000171, "fallback_tail_s": 0.8833785830029228, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 394.93414330482483, "n_escapes": 106, "total_wall_s": 1.8004951650000294, "fallback_tail_s": 1.2144499220012221, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+disk->host load_s 0.09282046999942395
+{"kernel_ms": 669.5278415679932, "n_escapes": 181, "total_wall_s": 0.9319070540004759, "fallback_tail_s": 0.1307060149993049, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"kernel_ms": 1310.7871322631836, "n_escapes": 883, "total_wall_s": 1.5401303399994504, "fallback_tail_s": 0.05890151799758314, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"kernel_ms": 1300.1496028900146, "n_escapes": 883, "total_wall_s": 1.5241232859989395, "fallback_tail_s": 0.05792274799750885, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 529.1528956890106, "n_escapes": 181, "total_wall_s": 0.7880360949966416, "fallback_tail_s": 0.10354131199710537, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 522.0305602550507, "n_escapes": 181, "total_wall_s": 0.7289664649979386, "fallback_tail_s": 0.08026005899955635, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 1307.7669830322266, "n_escapes": 883, "total_wall_s": 1.5237471200016444, "fallback_tail_s": 0.05882173300051363, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 1348.1123914718628, "n_escapes": 883, "total_wall_s": 1.5515972819994204, "fallback_tail_s": 0.05495284000062384, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 522.2126080989838, "n_escapes": 181, "total_wall_s": 0.7437100009992719, "fallback_tail_s": 0.08165675199779798, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+[jobrunner gpu 19:13:12] 0, 0 %, 475 MiB, 24463 MiB, 43.00
+disk->host load_s 10.070732821001002
+[jobrunner gpu 19:14:12] 0, 0 %, 766 MiB, 24463 MiB, 40.20
+[jobrunner gpu 19:15:12] 0, 0 %, 766 MiB, 24463 MiB, 38.00
+{"kernel_ms": 11699.312175750732, "n_escapes": 12704, "total_wall_s": 20.789486615998612, "fallback_tail_s": 8.043548822999583, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner gpu 19:16:12] 0, 100 %, 1820 MiB, 24463 MiB, 49.80
+[jobrunner gpu 19:17:12] 0, 0 %, 766 MiB, 24463 MiB, 39.00
+[jobrunner gpu 19:18:12] 0, 0 %, 766 MiB, 24463 MiB, 37.20
+{"kernel_ms": 19602.205520629883, "n_escapes": 16651, "total_wall_s": 20.827959579997696, "fallback_tail_s": 0.13527326400071615, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner gpu 19:19:12] 0, 100 %, 1776 MiB, 24463 MiB, 48.60
+{"kernel_ms": 19343.584030151367, "n_escapes": 16651, "total_wall_s": 20.610648334997677, "fallback_tail_s": 0.143455219000316, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 11159.504737854004, "n_escapes": 12704, "total_wall_s": 20.324386579999555, "fallback_tail_s": 8.056764206998196, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 11255.304992675781, "n_escapes": 12704, "total_wall_s": 21.195351016998757, "fallback_tail_s": 8.623001875999762, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+[jobrunner gpu 19:20:13] 0, 100 %, 1714 MiB, 24463 MiB, 52.80
+{"kernel_ms": 21790.391227722168, "n_escapes": 16651, "total_wall_s": 23.05748170100196, "fallback_tail_s": 0.14362193499982823, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 21972.962310791016, "n_escapes": 16651, "total_wall_s": 23.22923354700106, "fallback_tail_s": 0.12396656700002495, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 11361.672760009766, "n_escapes": 12704, "total_wall_s": 21.906756288997713, "fallback_tail_s": 9.308937886999047, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+[jobrunner gpu 19:21:13] 0, 0 %, 475 MiB, 24463 MiB, 47.20
+disk->host load_s 1.6128868180021527
+[jobrunner gpu 19:22:13] 0, 0 %, 898 MiB, 24463 MiB, 40.00
+[jobrunner gpu 19:23:13] 0, 0 %, 898 MiB, 24463 MiB, 38.00
+{"kernel_ms": 12809.346217155457, "n_escapes": 14596, "total_wall_s": 14.172391821000929, "fallback_tail_s": 0.5323004739984754, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner gpu 19:24:13] 0, 100 %, 1862 MiB, 24463 MiB, 47.70
+[jobrunner gpu 19:25:14] 0, 0 %, 898 MiB, 24463 MiB, 38.50
+[jobrunner gpu 19:26:14] 0, 0 %, 898 MiB, 24463 MiB, 37.10
+{"kernel_ms": 22733.377738952637, "n_escapes": 23745, "total_wall_s": 24.07621370599736, "fallback_tail_s": 0.4849463979990105, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner gpu 19:27:14] 0, 100 %, 1860 MiB, 24463 MiB, 47.70
+{"kernel_ms": 22046.37643814087, "n_escapes": 23745, "total_wall_s": 23.68391500799771, "fallback_tail_s": 0.5181042990006972, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 12102.045914649963, "n_escapes": 14596, "total_wall_s": 13.64726917200096, "fallback_tail_s": 0.5375976579998678, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 12188.092080116272, "n_escapes": 14596, "total_wall_s": 13.7107614810011, "fallback_tail_s": 0.5141458610014524, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+[jobrunner gpu 19:28:14] 0, 100 %, 1558 MiB, 24463 MiB, 51.10
+{"kernel_ms": 24680.187732696533, "n_escapes": 23745, "total_wall_s": 26.231249217998993, "fallback_tail_s": 0.5506356420009979, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 24854.900575637817, "n_escapes": 23745, "total_wall_s": 26.332439074998547, "fallback_tail_s": 0.536000771997351, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 12161.994751930237, "n_escapes": 14596, "total_wall_s": 13.870646851999481, "fallback_tail_s": 0.6114036069993745, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+disk->host load_s 1.7089103959988279
+{"kernel_ms": 126.06575775146484, "n_escapes": 21, "total_wall_s": 1.57007294199866, "fallback_tail_s": 1.4030459009991318, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0}
+{"kernel_ms": 46.329345703125, "n_escapes": 72, "total_wall_s": 1.6533089889999246, "fallback_tail_s": 1.5763060899989796, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0}
+{"kernel_ms": 44.26063919067383, "n_escapes": 72, "total_wall_s": 1.5073892939981306, "fallback_tail_s": 1.435393881998607, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 20.307071685791016, "n_escapes": 21, "total_wall_s": 1.5464124760001141, "fallback_tail_s": 1.5006835010026407, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 20.273279190063477, "n_escapes": 21, "total_wall_s": 1.5417653779986722, "fallback_tail_s": 1.4956843450017914, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 42.170623779296875, "n_escapes": 72, "total_wall_s": 1.558932283998729, "fallback_tail_s": 1.4773714969996945, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 49.0283203125, "n_escapes": 72, "total_wall_s": 1.5537283230005414, "fallback_tail_s": 1.4660819529999571, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 25.53980827331543, "n_escapes": 21, "total_wall_s": 1.402502528999321, "fallback_tail_s": 1.3395634389999032, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+disk->host load_s 2.0172165949988994
+[jobrunner gpu 19:29:14] 0, 0 %, 475 MiB, 24463 MiB, 44.00
+{"kernel_ms": 402.55511474609375, "n_escapes": 71, "total_wall_s": 2.753426536000916, "fallback_tail_s": 2.0836191259986663, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0}
+{"kernel_ms": 581.1918334960938, "n_escapes": 349, "total_wall_s": 2.455004219998955, "fallback_tail_s": 1.6179413589998148, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0}
+{"kernel_ms": 582.7532958984375, "n_escapes": 349, "total_wall_s": 2.465776901000936, "fallback_tail_s": 1.6376985120004974, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 284.88421630859375, "n_escapes": 71, "total_wall_s": 2.540032054999756, "fallback_tail_s": 1.9254919640006847, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 276.7796936035156, "n_escapes": 71, "total_wall_s": 2.746617574000993, "fallback_tail_s": 2.200089273002959, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 550.9354858398438, "n_escapes": 349, "total_wall_s": 2.6296822869990137, "fallback_tail_s": 1.7471011839988932, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 564.7443237304688, "n_escapes": 349, "total_wall_s": 2.6066968060004, "fallback_tail_s": 1.70773099500002, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 282.9303894042969, "n_escapes": 71, "total_wall_s": 2.575386526001239, "fallback_tail_s": 1.9588779760015314, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+disk->host load_s 2.5224355649988865
+{"kernel_ms": 4774.929423332214, "n_escapes": 11776, "total_wall_s": 6.864070128001913, "fallback_tail_s": 1.4425086810006178, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0}
+{"kernel_ms": 9111.031595230103, "n_escapes": 11657, "total_wall_s": 10.679091922000225, "fallback_tail_s": 0.9810320329997921, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 0}
+{"kernel_ms": 8963.190659999847, "n_escapes": 11657, "total_wall_s": 10.437581796999439, "fallback_tail_s": 0.9468843769973319, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 1}
+{"kernel_ms": 4352.267354726791, "n_escapes": 11776, "total_wall_s": 6.444373462996737, "fallback_tail_s": 1.2443560499996238, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+[jobrunner gpu 19:30:14] 0, 84 %, 1434 MiB, 24463 MiB, 51.50
+{"kernel_ms": 4413.477256059647, "n_escapes": 11776, "total_wall_s": 6.5549018290003005, "fallback_tail_s": 1.2952079210008378, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 9030.099875450134, "n_escapes": 11657, "total_wall_s": 10.581473642003402, "fallback_tail_s": 0.8763750670004811, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 2}
+{"kernel_ms": 9121.019268989563, "n_escapes": 11657, "total_wall_s": 10.45801558599851, "fallback_tail_s": 0.9105259880016092, "mode": "pipeline_a0", "budget": 1000, "warps": 4, "repeat": 3}
+{"kernel_ms": 4377.126781702042, "n_escapes": 11776, "total_wall_s": 6.422327994998341, "fallback_tail_s": 1.234909050999704, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+[jobrunner] job exp-003-20261121-191211-kxzq exit code 0 at 2026-11-22T03:30:47+00:00

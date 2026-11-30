@@ -1,0 +1,17 @@
+{
+ "n_gt_mols": 3299,
+ "n_over_1024": 0,
+ "n_gpu_mols": 3299,
+ "n_by_W8": 3259,
+ "n_pairs": 3810345,
+ "gt_hits": 51858,
+ "tool_hits": 51858,
+ "FP": 0,
+ "FN": 0,
+ "n_escapes": 0,
+ "gpu_s": 6.637607464042958,
+ "rdkit_escape_s": 0.00017013000615406781,
+ "budget": 1000000,
+ "warps": 8,
+ "max_atoms": 780
+}

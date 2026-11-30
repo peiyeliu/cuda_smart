@@ -1,0 +1,107 @@
+{
+ "tag": "E3sweep_raw_dfs_b1024",
+ "n_mols": 100000,
+ "n_patterns": 1127,
+ "walls": [
+  28.46509287400113,
+  31.733090039997478,
+  30.901067630002217,
+  31.38894512799743,
+  30.57664302399644
+ ],
+ "median": 30.901067630002217,
+ "cv": 0.04181522443444389,
+ "build_s": null,
+ "stats": [
+  {
+   "n": 148,
+   "clk_med": 2557.5,
+   "clk_min": 172.0,
+   "temp_max": 53.1,
+   "power_med": 54.805,
+   "mem_max_mib": 4537.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 30.735255105995748,
+   "warmup": true
+  },
+  {
+   "n": 137,
+   "clk_med": 2542.0,
+   "clk_min": 180.0,
+   "temp_max": 55.4,
+   "power_med": 54.85,
+   "mem_max_mib": 4537.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 28.46509287400113,
+   "warmup": false
+  },
+  {
+   "n": 153,
+   "clk_med": 2572.0,
+   "clk_min": 180.0,
+   "temp_max": 52.8,
+   "power_med": 54.81,
+   "mem_max_mib": 4537.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 2,
+   "wall_s": 31.733090039997478,
+   "warmup": false
+  },
+  {
+   "n": 149,
+   "clk_med": 2610.0,
+   "clk_min": 180.0,
+   "temp_max": 53.0,
+   "power_med": 54.84,
+   "mem_max_mib": 4537.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 3,
+   "wall_s": 30.901067630002217,
+   "warmup": false
+  },
+  {
+   "n": 151,
+   "clk_med": 2512.0,
+   "clk_min": 180.0,
+   "temp_max": 56.2,
+   "power_med": 54.67,
+   "mem_max_mib": 4537.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 4,
+   "wall_s": 31.38894512799743,
+   "warmup": false
+  },
+  {
+   "n": 146,
+   "clk_med": 2591.0,
+   "clk_min": 180.0,
+   "temp_max": 53.8,
+   "power_med": 54.76,
+   "mem_max_mib": 4537.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 5,
+   "wall_s": 30.57664302399644,
+   "warmup": false
+  }
+ ]
+}

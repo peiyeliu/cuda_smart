@@ -1,0 +1,74 @@
+{
+ "tag": "E3msweep_lib_dfs_b2048_m300_s2",
+ "n_mols": 100000,
+ "n_patterns": 300,
+ "walls": [
+  1.8126640240006964,
+  1.841673520000768,
+  1.7734643580042757
+ ],
+ "median": 1.8126640240006964,
+ "cv": 0.018919929656871802,
+ "build_s": 4.117697715759277,
+ "stats": [
+  {
+   "n": 10,
+   "clk_med": 2208.5,
+   "clk_min": 1590.0,
+   "temp_max": 45.1,
+   "power_med": 47.61,
+   "mem_max_mib": 12844.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 1.9878118119959254,
+   "warmup": true
+  },
+  {
+   "n": 9,
+   "clk_med": 1987.0,
+   "clk_min": 1590.0,
+   "temp_max": 45.8,
+   "power_med": 46.48,
+   "mem_max_mib": 14988.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 1.8126640240006964,
+   "warmup": false
+  },
+  {
+   "n": 9,
+   "clk_med": 1830.0,
+   "clk_min": 1597.0,
+   "temp_max": 45.2,
+   "power_med": 43.9,
+   "mem_max_mib": 14988.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 2,
+   "wall_s": 1.841673520000768,
+   "warmup": false
+  },
+  {
+   "n": 8,
+   "clk_med": 1215.0,
+   "clk_min": 225.0,
+   "temp_max": 46.0,
+   "power_med": 37.86,
+   "mem_max_mib": 14988.0,
+   "throttle_reasons": [
+    "0x0000000000000004"
+   ],
+   "rep": 3,
+   "wall_s": 1.7734643580042757,
+   "warmup": false
+  }
+ ]
+}

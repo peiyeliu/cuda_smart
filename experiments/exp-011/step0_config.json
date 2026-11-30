@@ -1,0 +1,9 @@
+{
+ "note": "tasks / l_batch / p_procs: the exp-010 settings (old-packer arms and baselines). native_tasks / threads: chosen on perm1_100k (step0.md). cpu_arms: the faster of cpu-d2 / cpu-c2 per workload in exp-010 (jobs cfod, 3r83; u1155 and pains: M = 1155 of the M sweep, job imsm).",
+ "tasks": 16,
+ "l_batch": 200,
+ "p_procs": {"w1a": 22, "w1b": 22, "w1b_default": 22, "w2": 22, "nc": 22, "u1155": 22},
+ "native_tasks": 4,
+ "threads": 22,
+ "cpu_arms": {"w1a": "cpu-c2", "w1b": "cpu-c2", "w1b_default": "cpu-c2", "w2": "cpu-d2", "nc": "cpu-c2", "u1155": "cpu-c2", "pains": "cpu-c2"}
+}

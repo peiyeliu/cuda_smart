@@ -1,0 +1,52 @@
+{
+ "arm": "a0",
+ "budget": 1000,
+ "warps": 4,
+ "catalog": "experiments/exp-003/catalog/catalog_v2_1127.npz",
+ "patterns": 1155,
+ "n_mols": 99871,
+ "median_kernel_busy_s": 0.9946296879999998,
+ "reps": [
+  {
+   "rep": 0,
+   "n_events": 183,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.9622229699999998,
+   "kernel_sum_s": 0.9622229699999998,
+   "cuda_event_kernel_ms": 969.6254367828369
+  },
+  {
+   "rep": 1,
+   "n_events": 183,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 1.0091464170000002,
+   "kernel_sum_s": 1.0091464170000002,
+   "cuda_event_kernel_ms": 1017.375937461853
+  },
+  {
+   "rep": 2,
+   "n_events": 183,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.9694014439999997,
+   "kernel_sum_s": 0.9694014439999997,
+   "cuda_event_kernel_ms": 977.5483245849609
+  },
+  {
+   "rep": 3,
+   "n_events": 183,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 0.9946296879999998,
+   "kernel_sum_s": 0.9946296879999997,
+   "cuda_event_kernel_ms": 1003.1032934188843
+  },
+  {
+   "rep": 4,
+   "n_events": 183,
+   "n_kernels": 36,
+   "kernel_union_busy_s": 1.004838,
+   "kernel_sum_s": 1.004838,
+   "cuda_event_kernel_ms": 1013.7663116455078
+  }
+ ],
+ "commit": "53e768eb416130e80b1807dbf6556a1e0dc84af4"
+}

@@ -1,0 +1,21 @@
+[jobrunner] job exp-005-20261122-173521-ng9x start 2026-11-23T01:39:03+00:00 gpus=[0] cpus=16
+[jobrunner] code: 70dc5f2fde0846565753902e2adce9b0263f92e6 (uncommitted changes snapshotted, base b9af10a93405) run dir <job-runs>/exp-005-20261122-173521-ng9x
+[jobrunner] cmd: taskset -c 0-15 <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --packed data/chembl36/packed256_seed1 --packed128 data/chembl36/packed_seed1_128 --sub100k --sub-idx data/chembl36/chunks/subsample100k_seed1_idx.npy --label seed1_100k_T1 --reps 1+3 --perm cost --coo --merge 100000 --blobs data/chembl36/blobs --tune --arms a0@128,a0,a0p,b2,b2g,b2nd,c2,d2 --budgets 100,300,1000,10000,100000,1000000 --warps-grid 4,8,16 --out research/results/exp-005/tuning_seed1
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-173521-ng9x
+Traceback (most recent call last):
+  File "<job-runs>/exp-005-20261122-173521-ng9x/experiments/exp-003/t_pipeline.py", line 201, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "<job-runs>/exp-005-20261122-173521-ng9x/experiments/exp-003/t_pipeline.py", line 128, in main
+    chunks128 = pipeline.load_host(sorted(glob.glob(f"{A.packed128}/chunk_*.cspk"))); fb128 = np.load(f"{A.packed128}/fallback_idx.npy")
+  File "<job-runs>/exp-005-20261122-173521-ng9x/src/cspk/pipeline.py", line 12, in load_host
+    p = read_cspk(f); out.append({k: (np.array(v) if isinstance(v, np.ndarray) else v) for k, v in p.items()})
+  File "<job-runs>/exp-005-20261122-173521-ng9x/src/cspk/pack.py", line 70, in read_cspk
+    raw = np.memmap(path, np.uint8, "r")
+  File "<conda>/envs/cuda_smart/lib/python3.14/site-packages/numpy/_core/memmap.py", line 235, in __new__
+    f_ctx = open(
+        os.fspath(filename),
+        ('r' if mode == 'c' else mode) + 'b'
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data/chembl36/packed_seed1_128/chunk_000_W1.cspk'
+[jobrunner] job exp-005-20261122-173521-ng9x exit code 1 at 2026-11-23T01:39:03+00:00

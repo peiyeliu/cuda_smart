@@ -1,0 +1,3 @@
+disk->host load_s 0.08321412099985537
+{"kernel_ms": 434.86198103427887, "n_escapes": 0, "total_wall_s": 0.48333922499978144, "fallback_tail_s": 2.497200011930545e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 112700000, "gt_hits": 629839, "tool_hits": 629839, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.6619343389529725e-08}}
+{"kernel_ms": 312.2114222049713, "n_escapes": 0, "total_wall_s": 0.47222738999971625, "fallback_tail_s": 0.12195050299987997, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}

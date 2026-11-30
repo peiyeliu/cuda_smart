@@ -1,0 +1,2 @@
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          50G  8.4G   42G  17% /

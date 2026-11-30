@@ -1,0 +1,3 @@
+# exp-013 gate
+
+Job `exp-013-20261129-184732-7i5i` (untimed): **60 / 60 cells passed** (6 sizes x 5 arms x {100k, full ChEMBL}): 128-bit multiset checksum of (molecule, pattern) over the checked GPU scope, including RDKit-answered escape pairs, equals the RDKit ground truth. GPU-unsupported patterns answered by RDKit: 0/0/0/3/6/10 at K = 300/600/1155/3000/5000/7605. d2-nf = driver arm `d2_nofilter` (trie launch, count filter off; existing kernel mode, no new code). Logged per run in `exp-013-20261129-184732-7i5i/runs.jsonl`: escapes and fallback times. Sub-catalog passes and re-launch counts are **not** logged (the driver was reused unchanged): deviation from the plan; truncated lists raise an error in `gpu.py` since exp-007 and the checksum would show lost pairs.

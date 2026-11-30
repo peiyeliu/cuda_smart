@@ -1,0 +1,102 @@
+path	reason
+paper/main.aux	LaTeX build products
+paper/main.bbl	LaTeX build products
+paper/main.blg	LaTeX build products
+paper/main.fdb_latexmk	LaTeX build products
+paper/main.fls	LaTeX build products
+paper/main.log	LaTeX build products
+paper/main.out	LaTeX build products
+repro/nvmolkit/issue_drafts/ISSUE_DRAFT_element_conjunction.md	unposted upstream issue draft (reproducer scripts are kept)
+repro/nvmolkit/issue_drafts/ISSUE_DRAFT_er_bond_negation_fp.md	unposted upstream issue draft (reproducer scripts are kept)
+repro/nvmolkit/issue_drafts/ISSUE_DRAFT_er_recursive_ringbond_fn.md	unposted upstream issue draft (reproducer scripts are kept)
+repro/nvmolkit/issue_drafts/ISSUE_DRAFT_h_primitive.md	unposted upstream issue draft (reproducer scripts are kept)
+repro/nvmolkit/issue_drafts/ISSUE_DRAFT_library_prescreen.md	unposted upstream issue draft (reproducer scripts are kept)
+repro/nvmolkit/issue_drafts/ISSUE_DRAFT_numeric_wraparound.md	unposted upstream issue draft (reproducer scripts are kept)
+research/literature/README.md	literature reading notes not cited by the paper
+research/literature/landscape.md	literature reading notes not cited by the paper
+research/literature/notes/adamczyk2024skfp.md	literature reading notes not cited by the paper
+research/literature/notes/decaro2025sigmo.md	literature reading notes not cited by the paper
+research/literature/notes/ehrlich2012.md	literature reading notes not cited by the paper
+research/literature/notes/gpu_subgraph_others.md	literature reading notes not cited by the paper
+research/literature/notes/mqo_continuous.md	literature reading notes not cited by the paper
+research/literature/notes/nvmolkit.md	literature reading notes not cited by the paper
+research/literature/notes/nvmolkit_source.md	literature reading notes not cited by the paper
+research/literature/notes/rahman2026smsd.md	literature reading notes not cited by the paper
+research/literature/notes/ren2016mqo.md	literature reading notes not cited by the paper
+research/literature/notes/rong2020grover.md	literature reading notes not cited by the paper
+research/literature/notes/rowe2024onemorequery.md	literature reading notes not cited by the paper
+research/literature/notes/vaskin2023.md	literature reading notes not cited by the paper
+research/literature/notes/wang2020gsm.md	literature reading notes not cited by the paper
+research/literature/notes/whitehouse2024gpu.md	literature reading notes not cited by the paper
+research/literature/notes/zeng2020gsi.md	literature reading notes not cited by the paper
+research/results/exp-004/upstream/ISSUE_DRAFT_element_conjunction.md	unposted upstream issue draft (reproducer scripts are kept)
+research/results/exp-004/upstream/ISSUE_DRAFT_h_primitive.md	unposted upstream issue draft (reproducer scripts are kept)
+research/results/exp-004/upstream/ISSUE_DRAFT_library_prescreen.md	unposted upstream issue draft (reproducer scripts are kept)
+research/results/exp-004/upstream/ISSUE_DRAFT_numeric_wraparound.md	unposted upstream issue draft (reproducer scripts are kept)
+research/results/exp-005/upstream/ISSUE_DRAFT_er_bond_negation_fp.md	unposted upstream issue draft (reproducer scripts are kept)
+research/results/exp-005/upstream/ISSUE_DRAFT_er_recursive_ringbond_fn.md	unposted upstream issue draft (reproducer scripts are kept)
+research/review/review-1.md	internal pre-submission review notes
+research/review/review-2.md	internal pre-submission review notes
+research/review/review-3.md	internal pre-submission review notes
+research/review/review-4.md	internal pre-submission review notes
+research/results/exp-009/logs/	per-process arm logs / job logs (7 files)
+research/results/exp-011/exp-011-20261129-012323-e2fl/arm_logs/	per-process arm logs / job logs (288 files)
+research/results/exp-011/exp-011-20261129-021413-6ifx/arm_logs/	per-process arm logs / job logs (98 files)
+research/results/exp-011/exp-011-20261129-021413-6ifx/timeline_full.jsonl	larger than 3 MB
+research/results/exp-011/exp-011-20261129-083034-s4ua/arm_logs/	per-process arm logs / job logs (17 files)
+research/results/exp-011/exp-011-20261129-093839-eiv8/arm_logs/	per-process arm logs / job logs (20 files)
+research/results/exp-011/exp-011-20261129-101516-9dl2/arm_logs/	per-process arm logs / job logs (208 files)
+research/results/exp-011/exp-011-20261129-101516-9dl2/timeline.jsonl	larger than 3 MB
+research/results/exp-011/exp-011-20261129-172934-h8ld/arm_logs/	per-process arm logs / job logs (40 files)
+research/results/exp-011/logs/	per-process arm logs / job logs (10 files)
+research/results/exp-012/exp-012-20261129-093555-0asv/	dry-run / smoke records of an experiment that has not been run or reported (4 files)
+research/results/exp-012/exp-012-20261129-093555-0asv/gate/	dry-run / smoke records of an experiment that has not been run or reported (3 files)
+research/results/exp-012/logs/	dry-run / smoke records of an experiment that has not been run or reported
+research/results/exp-013/logs/	per-process arm logs / job logs (3 files)
+research/results/exp-014/logs/	per-process arm logs / job logs (7 files)
+research/results/exp-015/logs/	per-process arm logs / job logs (3 files)
+research/PUBLICATION_PLAN.md, research/IMPROVEMENT_PLAN.md	the author's internal planning documents
+research/literature/citation_check.md and newer reading notes	literature reading notes
+research/literature/pdfs/	third-party full texts (never tracked)
+research/review/	internal review notes
+research/notebook/ (entries of other runs, index)	only the entries of E8–E11 and exp-015 are included
+paper/<venue>/, paper/original/CHANGES.md, paper/experiment-map.md, paper/authors.md	journal-specific versions and internal paper files
+research/results/exp-008/exp-008-20261129-184549-03pj/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+research/results/exp-008/exp-008-20261129-184549-03pj/results/	exp-008: step logs, local dry-run job folders and result tarballs (7 files)
+research/results/exp-008/exp-008-20261129-184728-zkwi/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+research/results/exp-008/exp-008-20261129-184728-zkwi/results/	exp-008: step logs, local dry-run job folders and result tarballs (13 files)
+research/results/exp-008/exp-008-20261129-184909-2xe3/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+research/results/exp-008/exp-008-20261129-184909-2xe3/results/	exp-008: step logs, local dry-run job folders and result tarballs (27 files)
+research/results/exp-008/exp-008-20261129-184909-2xe3/results/S3_gate/	exp-008: step logs, local dry-run job folders and result tarballs (3 files)
+research/results/exp-008/exp-008-20261129-184909-2xe3/results/S4_matching/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+research/results/exp-008/exp-008-20261129-184909-2xe3/results/S5_end_to_end/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+research/results/exp-008/exp-008-20261129-184909-2xe3/results/S5_end_to_end/arm_logs/	exp-008: step logs, local dry-run job folders and result tarballs (32 files)
+research/results/exp-008/exp-008-20261130-085601-d0rb/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/	exp-008: step logs, local dry-run job folders and result tarballs (7 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/A/	exp-008: step logs, local dry-run job folders and result tarballs (2 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/A/results/	exp-008: step logs, local dry-run job folders and result tarballs (32 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/A/results/S3_gate/	exp-008: step logs, local dry-run job folders and result tarballs (3 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/A/results/S4_matching/	exp-008: step logs, local dry-run job folders and result tarballs (7 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/A/results/S5_end_to_end/	exp-008: step logs, local dry-run job folders and result tarballs (4 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/A/results/S5_logs/	exp-008: step logs, local dry-run job folders and result tarballs (2 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/B/	exp-008: step logs, local dry-run job folders and result tarballs (2 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/B/results/	exp-008: step logs, local dry-run job folders and result tarballs (30 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/B/results/S3_gate/	exp-008: step logs, local dry-run job folders and result tarballs (3 files)
+research/results/exp-008/exp-008-20261130-110148-x4mq/B/results/S4_matching/	exp-008: step logs, local dry-run job folders and result tarballs (7 files)
+research/results/exp-008/h100-run2-attempt1/	exp-008: step logs, local dry-run job folders and result tarballs (10 files)
+research/results/exp-008/h100-run2/	exp-008: step logs, local dry-run job folders and result tarballs (16 files)
+research/results/exp-008/h100-run2/S5_end_to_end/	exp-008: step logs, local dry-run job folders and result tarballs
+research/results/exp-008/h100/	exp-008: step logs, local dry-run job folders and result tarballs (15 files)
+research/results/exp-008/h100/S5_end_to_end/	exp-008: step logs, local dry-run job folders and result tarballs
+research/results/exp-008/logs/	exp-008: step logs, local dry-run job folders and result tarballs (5 files)
+data/exp008/	data bundles of the cloud runs (about 0.9 GB each) and result tarballs
+exp-008 cost statements	prices, spending caps and bills removed from the exp-008 records, plans and cloud README
+research/results/exp-008/*/nvidia-smi-q.txt (GPU PDI lines)	per-device identifier removed
+research/results/exp-015/exp-015-20261129-2226*, -2259* and their notebook entry	checks of this public copy, not experiment records
+paper/	the manuscript (text, PDF, bibliography, figure PDFs); the figure script and its tables are in repro/figures/
+research/plans/, research/design/	planning, design and review documents
+research/literature/	literature analysis, reading notes and probe scripts
+experiments/exp-010/SUBMIT.md, research/results/exp-010/session_estimate.md	job submission notes and a planning estimate
+release/HUMAN_DECISIONS.md, release/PAPER_CHECK.md, release/INVENTORY.md, release/make_inventory.py	decision list, review of the manuscript, restructuring inventory and its tool
+repro/data/, repro/make_figures.py, repro/check_paper_numbers.py, repro/paper_number_check.md, repro/build_archive.py, repro/extra_files.txt, repro/MANIFEST.tsv, repro/EXCLUDED.tsv	earlier figure and number-check bundle tied to the manuscript; replaced by repro/figures/
+(internal files)	configuration, coordination notes and change logs of the internal tooling

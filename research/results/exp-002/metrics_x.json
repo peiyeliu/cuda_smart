@@ -1,0 +1,134 @@
+{
+ "X1": {
+  "mols_checked": 2838907,
+  "atoms_checked": 85614620,
+  "mismatches": {
+   "Z": 0,
+   "degree": 0,
+   "total_degree": 0,
+   "total_H": 0,
+   "implicit_H": 0,
+   "h_atom": 0,
+   "charge": 0,
+   "total_valence": 0,
+   "flags": 0,
+   "ring_count": 0,
+   "min_ring": 0,
+   "ring_bonds": 0,
+   "hybrid": 0,
+   "hetero_nbrs": 0,
+   "aliph_hetero_nbrs": 0,
+   "isotope": 0,
+   "adj": 0
+  },
+  "ok": true
+ },
+ "X7_100k": {
+  "1": {
+   "walls": [
+    27.075576305389404,
+    26.47857427597046,
+    27.29177761077881
+   ],
+   "median_s": 27.075576305389404,
+   "mean_s": 26.94864273071289,
+   "std_s": 0.4211994957510915,
+   "ms_per_mol": 0.27075576305389404,
+   "mols_per_s": 3693.3655214605706
+  },
+  "22": {
+   "walls": [
+    12.806988954544067,
+    12.88020372390747,
+    12.857135534286499
+   ],
+   "median_s": 12.857135534286499,
+   "mean_s": 12.848109404246012,
+   "std_s": 0.037432657945501505,
+   "ms_per_mol": 0.12857135534286498,
+   "mols_per_s": 7777.782207656369
+  }
+ },
+ "pack_full_4procs_nice": {
+  "stats": {
+   "1": 2786517,
+   "2": 52390
+  },
+  "fallback": 15893,
+  "wall_s": 262.96827840805054,
+  "procs": 4
+ },
+ "X4": {
+  "hits_orig": 69882,
+  "only_orig": [
+   0,
+   0,
+   0
+  ],
+  "only_variant": [
+   0,
+   0,
+   0
+  ],
+  "reparse_failures": 0,
+  "mols": 10000,
+  "patterns": 1155
+ },
+ "compiler_crosscheck": {
+  "mols": 953,
+  "FP": 0,
+  "FN": 0
+ },
+ "X2": {
+  "patterns": 1155,
+  "supported": 1155,
+  "supported_fraction": 1.0,
+  "unsupported": {},
+  "atom_predicates_unique": 552,
+  "recursive_envs_unique": 366,
+  "bond_masks_unique": 16,
+  "trie_fixed_order": {
+   "steps_total": 10750,
+   "trie_nodes": 8399,
+   "saved_fraction": 0.21869767441860466,
+   "roots": 256
+  },
+  "trie_greedy": {
+   "steps_total": 10750,
+   "trie_nodes": 7638,
+   "saved_fraction": 0.28948837209302325,
+   "roots": 144
+  },
+  "pattern_size_hist": {
+   "1": 44,
+   "2": 88,
+   "3": 95,
+   "4": 110,
+   "5": 65,
+   "6": 62,
+   "7": 70,
+   "8": 77,
+   "9": 41,
+   "10": 41,
+   "11": 54,
+   "12": 53,
+   "13": 51,
+   "14": 70,
+   "15": 38,
+   "16": 36,
+   "17": 27,
+   "18": 32,
+   "19": 25,
+   "20": 23,
+   "21": 9,
+   "22": 9,
+   "23": 11,
+   "24": 16,
+   "25": 4,
+   "26": 1,
+   "27": 1,
+   "28": 1,
+   "29": 1
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 34.440611362457275, "procs": 1, "repeat": 0, "warmup": true}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 27.075576305389404, "procs": 1, "repeat": 1, "warmup": false}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 26.47857427597046, "procs": 1, "repeat": 2, "warmup": false}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 27.29177761077881, "procs": 1, "repeat": 3, "warmup": false}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 12.721628904342651, "procs": 22, "repeat": 0, "warmup": true}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 12.806988954544067, "procs": 22, "repeat": 1, "warmup": false}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 12.88020372390747, "procs": 22, "repeat": 2, "warmup": false}
+{"stats": {"1": 97576, "2": 1838}, "fallback": 586, "wall_s": 12.857135534286499, "procs": 22, "repeat": 3, "warmup": false}

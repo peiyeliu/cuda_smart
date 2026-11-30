@@ -1,0 +1,4 @@
+Generating SQLite file <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite from <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.nsys-rep
+Processing [<repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+SKIPPED: <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite does not contain CUDA kernel data.
+

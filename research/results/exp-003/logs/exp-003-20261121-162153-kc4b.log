@@ -1,0 +1,6 @@
+[jobrunner] job exp-003-20261121-162153-kc4b start 2026-11-22T00:23:36+00:00 gpus=[] cpus=6
+[jobrunner] code: 0d738a526a15595e4872a2622ada7f34e885a463 (uncommitted changes snapshotted, base 1d99705ff8c6) run dir <job-runs>/exp-003-20261121-162153-kc4b
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-003/pack_all.py --procs 6 --out data/chembl36/p3_100k --sel data/chembl36/chunks/subsample100k_idx.npy
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-162153-kc4b
+{1: 97576, 2: 1838, 4: 457} 129 7.303894758224487
+[jobrunner] job exp-003-20261121-162153-kc4b exit code 0 at 2026-11-22T00:23:43+00:00

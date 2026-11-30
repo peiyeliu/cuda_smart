@@ -1,0 +1,47 @@
+{
+ "sets": {
+  "medchem": {
+   "n": 2458,
+   "n_unique_smarts": 2240,
+   "sha256_json": "fb53b83da9eac7a180578dceb93e7db4921f92972177aed9ec906488bd0925c2",
+   "sha256_smarts": "4bb1dab33a35f772a9ff09dd495de33b19d3d02dc13500980a786184c879a036"
+  },
+  "rdfilters_all": {
+   "n": 1251,
+   "n_unique_smarts": 1139,
+   "sha256_json": "0cf7aaba47fbd7827576ad5fbc8994bc40ff003e19e50ad4027032d49bb7b4f1",
+   "sha256_smarts": "3ccb1fefa1eb4fa96fc170c73c8b00a26233f161457c4b71cd5ec25d89f23ca2"
+  },
+  "rdfilters_default": {
+   "n": 91,
+   "n_unique_smarts": 91,
+   "sha256_json": "f70272dc729834589845331a22cf0ea4ca9a8e183079f6b079214bdd73149621",
+   "sha256_smarts": "1095442f435862d245466c0bedf283bbf045a70b09273476e57355893ece936a"
+  },
+  "klekota_roth": {
+   "n": 4860,
+   "n_unique_smarts": 4860,
+   "sha256_json": "2a212021de350d3339d4896eab3616098e08b26e8d5b79de7c6e6a16ca066fe4",
+   "sha256_smarts": "7e15c7eb1d7024feb74e7a1b10530a89f2823b0dff1380feb7c7f878dd18daf2"
+  },
+  "laggner": {
+   "n": 306,
+   "n_unique_smarts": 305,
+   "sha256_json": "b04f15b8e35c8cace20a8ed9838a68e5f046b249d9763b7f5827ba2f714fc797",
+   "sha256_smarts": "123ef66e212a76bf88102325c08180012ab5aafbad96fffc9ef46fba0d11c9c4"
+  },
+  "fr": {
+   "n": 85,
+   "n_unique_smarts": 84,
+   "sha256_json": "3c6addc51ca029f19b6be7d896bf23d5f3768eb21bb2016b0c9a110d3535e4d0",
+   "sha256_smarts": "43385fd65cd14406b7869421b0a30cb261a2ce731df8b31ce0d8401e8373add2"
+  }
+ },
+ "versions": {
+  "rdkit": "2026.3.6",
+  "medchem": "2.1.1",
+  "rd_filters": "0.1",
+  "scikit-fingerprints": "0.0.0",
+  "datamol": "0.13.0"
+ }
+}

@@ -1,0 +1,372 @@
+[
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_00.py",
+  "smarts": "[#35;C]",
+  "smiles": "Cc1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_01.py",
+  "smarts": "[#7;C]",
+  "smiles": "CCc1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_02.py",
+  "smarts": "[*&P&O]:,-[*]",
+  "smiles": "Oc1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_03.py",
+  "smarts": "[N;C]-;!@[x0;H0]",
+  "smiles": "COc1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_04.py",
+  "smarts": "[#34&c]",
+  "smiles": "c1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_05.py",
+  "smarts": "[s;c]",
+  "smiles": "c1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_06.py",
+  "smarts": "[Sic]",
+  "smiles": "c1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_07.py",
+  "smarts": "[!H0]!@[n;c]",
+  "smiles": "Cc1ccccc1.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_08.py",
+  "smarts": "[D513,R1]=[!D0,v]",
+  "smiles": "O=P",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_09.py",
+  "smarts": "[h0]",
+  "smiles": "CC(C)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_10.py",
+  "smarts": "[!h]",
+  "smiles": "CC(C)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_11.py",
+  "smarts": "[H!h]",
+  "smiles": "CC(C)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_12.py",
+  "smarts": "[H1&h0;!$([h2])]",
+  "smiles": "CC(C)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_13.py",
+  "smarts": "[!H]=[hh2]",
+  "smiles": "[CH]n1ccc(=[NH2+])nc1.c1ccccc1.c1ccccc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_14.py",
+  "smarts": "[r8;h1]~[H1,z6!D0]",
+  "smiles": "CC1CCCCCCC1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_15.py",
+  "smarts": "[h&!$([!v0&18H](#[!a;!$([*&-2](:[R6]~[r8])=;@[F;h0&!H1])]=,#[X6;h1&H2])-;!@[h1,h0])]",
+  "smiles": "O=C([O-])c1nc2[nH]c(=O)[nH]c(=O)c2[nH]1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_16.py",
+  "smarts": "N(!@n)-,=[h]",
+  "smiles": "[CH]N[n+]1ccon1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_17.py",
+  "smarts": "a-;@[h1&!R6](@[#7])~O",
+  "smiles": "O[C@H]1c2nccnc2CN1c1ccccn1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_18.py",
+  "smarts": "[H3&*]-,=[h&$([r])]-C",
+  "smiles": "C[C@H]1CCCCO1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_19.py",
+  "smarts": "[!h,x6]-[!H3;!+0&h]",
+  "smiles": "C[NH2+][C@H](C)Cc1ccccc1.c1ccccc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_20.py",
+  "smarts": "[h3]",
+  "smiles": "[11CH3]Oc1ccccc1.c1ccccc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_21.py",
+  "smarts": "[!h0!a]",
+  "smiles": "[11CH3].c1ccccc1.c1ccccc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_22.py",
+  "smarts": "[r6&h1]",
+  "smiles": "C[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@@H]1O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_23.py",
+  "smarts": "[#5,a](-[h2]):c",
+  "smiles": "[14CH2]c1cccc(-c2ccccc2)c1.c1ccccc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_24.py",
+  "smarts": "[h2]",
+  "smiles": "[15OH2]",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_25.py",
+  "smarts": "[+1h0]",
+  "smiles": "C[NH+](C)C.c1ccncc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_26.py",
+  "smarts": "S:,-[h1]",
+  "smiles": "CCS",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_27.py",
+  "smarts": "*!@[h0]",
+  "smiles": "CC(C)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_28.py",
+  "smarts": "[!h2]",
+  "smiles": "[15OH2]",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_29.py",
+  "smarts": "[!h]([h1,A2H])!@[x0,H4;#35]",
+  "smiles": "Cc1c(Br)[nH]c2ccccc12.c1ccccc1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_30.py",
+  "smarts": "[a&h]~[#7]",
+  "smiles": "c1ccc2[nH]nnc2c1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_31.py",
+  "smarts": "[h1]:,-[v&!H3&!n]",
+  "smiles": "*CC",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_32.py",
+  "smarts": "COS(=O)O[*h;H1]",
+  "smiles": "O=S1O[CH][CH]O1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_33.py",
+  "smarts": "[h;a]",
+  "smiles": "Nc1nc(N)c(N)c(=O)[nH]1",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: True",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_34.py",
+  "smarts": "[!o!H3](-[h2]-;!@[!R6,!h3;h0])(!:*)=[D]",
+  "smiles": "C[C@H](O)CC(=O)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_35.py",
+  "smarts": "[h0]-[x6,h]",
+  "smiles": "CC(C)O",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): False"
+  ],
+  "reproduced_in_fresh_process": false
+ },
+ {
+  "file": "research/results/exp-004/upstream/fuzz/auto/repro_36.py",
+  "smarts": "S!:[!H;h0]",
+  "smiles": "[11CH3]S",
+  "fresh_process_output": [
+   "RDKit HasSubstructMatch: False",
+   "nvMolKit hasSubstructMatch (raw API): True"
+  ],
+  "reproduced_in_fresh_process": true
+ }
+]

@@ -1,0 +1,6 @@
+[jobrunner] job exp-005-20261122-173328-a12d start 2026-11-23T01:33:30+00:00 gpus=[] cpus=12
+[jobrunner] code: 266a4f9c615eebb6b5acd125934f7c54ee904a52 (uncommitted changes snapshotted, base 0d4ab232d47a) run dir <job-runs>/exp-005-20261122-173328-a12d
+[jobrunner] cmd: nice -n 10 <conda>/envs/cuda_smart/bin/python experiments/exp-005/test_nodedup.py 10000 12
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-173328-a12d
+{"mols": 9995, "FP": 0, "FN": 0, "K": 13579, "R": 1046, "wall_s": 75.7000322341919}
+[jobrunner] job exp-005-20261122-173328-a12d exit code 0 at 2026-11-23T01:34:58+00:00

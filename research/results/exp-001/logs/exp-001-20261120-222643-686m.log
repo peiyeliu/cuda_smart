@@ -1,0 +1,7 @@
+[jobrunner] job exp-001-20261120-222643-686m start 2026-11-21T09:03:11+00:00 gpus=[] cpus=22
+[jobrunner] code: 7420e03966590943b47db69adb5e387a20cf03ec (uncommitted changes snapshotted, base 5d9a6fd176ad) run dir <job-runs>/exp-001-20261120-222643-686m
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-001/rdkit_baselines.py --mode R3 --data full --repeats 1 --procs 22 --tag full_gt --save-hits data/chembl36/gt/R3_full.npz
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261120-222643-686m
+mode=R3 data=full mols=2854800 patterns=1155 procs=22
+{"exp": "exp-001", "mode": "R3", "data": "full", "tag": "full_gt", "mols": 2854800, "patterns": 1155, "M": 0, "draw": 0, "repeat": 0, "warmup": false, "wall_s": 946.5125172550033, "mols_per_s": 3016.124930158613, "pairs_per_s": 3483624.294333198, "hits": 18301565, "procs": 22, "chunk": 1000, "commit": "7420e03966590943b47db69adb5e387a20cf03ec", "ts": 1795252744.3491557}
+[jobrunner] job exp-001-20261120-222643-686m exit code 0 at 2026-11-21T09:19:10+00:00

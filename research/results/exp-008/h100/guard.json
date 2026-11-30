@@ -1,0 +1,116 @@
+{
+ "arch": "sm_90",
+ "optin_limit_bytes": 232448,
+ "n_exceeding": 12,
+ "n_rejected": 12,
+ "configs": [
+  {
+   "mode": "b/c (v1)",
+   "catalog_KR": 14625,
+   "W": 2,
+   "warps": 4,
+   "bytes": 248832,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b/c (v1)",
+   "catalog_KR": 14625,
+   "W": 2,
+   "warps": 8,
+   "bytes": 248832,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b/c (v1)",
+   "catalog_KR": 14625,
+   "W": 2,
+   "warps": 16,
+   "bytes": 248832,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b/c (v1)",
+   "catalog_KR": 14625,
+   "W": 4,
+   "warps": 4,
+   "bytes": 522240,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b/c (v1)",
+   "catalog_KR": 14625,
+   "W": 4,
+   "warps": 8,
+   "bytes": 522240,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b/c (v1)",
+   "catalog_KR": 14625,
+   "W": 4,
+   "warps": 16,
+   "bytes": 522240,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b2/c2/d2",
+   "catalog_KR": 14625,
+   "W": 2,
+   "warps": 4,
+   "bytes": 248336,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b2/c2/d2",
+   "catalog_KR": 14625,
+   "W": 2,
+   "warps": 8,
+   "bytes": 248336,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b2/c2/d2",
+   "catalog_KR": 14625,
+   "W": 2,
+   "warps": 16,
+   "bytes": 248336,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b2/c2/d2",
+   "catalog_KR": 14625,
+   "W": 4,
+   "warps": 4,
+   "bytes": 521248,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b2/c2/d2",
+   "catalog_KR": 14625,
+   "W": 4,
+   "warps": 8,
+   "bytes": 521248,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  },
+  {
+   "mode": "b2/c2/d2",
+   "catalog_KR": 14625,
+   "W": 4,
+   "warps": 16,
+   "bytes": 521248,
+   "limit": 232448,
+   "guard": "rejected: cs_match failed (see stderr: e.g. dynamic shared memory request exceeds the device limit)"
+  }
+ ]
+}

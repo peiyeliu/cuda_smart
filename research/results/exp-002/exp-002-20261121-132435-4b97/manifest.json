@@ -1,0 +1,46 @@
+{
+  "id": "exp-002-20261121-132435-4b97",
+  "exp": "exp-002",
+  "owner": "<worker-1>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "experiments/exp-002/run_x7_x4.sh"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-002-20261121-132435-4b97",
+  "gpus": 0,
+  "cpus": 22,
+  "gpu_share": false,
+  "mem_gb": 16.0,
+  "gpu_ids": [],
+  "created": "2026-11-21T21:25:49+00:00",
+  "started": "2026-11-21T21:26:04+00:00",
+  "ended": "2026-11-21T21:29:11+00:00",
+  "log": "<repo>/research/results/exp-002/logs/exp-002-20261121-132435-4b97.log",
+  "provenance": {
+    "commit": "999b9d577cb0a4e7556e6b2f75e914898503f9be",
+    "base_commit": "1f42641be1084ceacba16eaa9cb46bee5a0a35d9",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-002-20261121-132435-4b97",
+    "excluded_large_files": [],
+    "changes": "10 files changed, 493 insertions(+)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "experiments/exp-002/run_x7_x4.sh",
+      "paper/main.tex"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-002-20261121-132435-4b97   # or: jobrunner job checkout exp-002-20261121-132435-4b97 <dir>"
+}

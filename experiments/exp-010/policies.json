@@ -1,0 +1,13 @@
+{"comment": "exp-010 Step 0.7: the 10 warm policies of H6d (rd_filters rule sets and fixed combinations), in session order; fixed before any warm run. Pattern counts as loaded.",
+ "policies": [
+  {"id": "pol1",  "sets": ["Inpharmatica"], "n": 91},
+  {"id": "pol2",  "sets": ["PAINS"], "n": 481},
+  {"id": "pol3",  "sets": ["BMS", "Dundee", "Glaxo"], "n": 340},
+  {"id": "pol4",  "sets": ["BMS"], "n": 180},
+  {"id": "pol5",  "sets": ["Dundee"], "n": 105},
+  {"id": "pol6",  "sets": ["Glaxo"], "n": 55},
+  {"id": "pol7",  "sets": ["SureChEMBL"], "n": 166},
+  {"id": "pol8",  "sets": ["MLSMR"], "n": 116},
+  {"id": "pol9",  "sets": ["LINT", "Inpharmatica", "PAINS"], "n": 629},
+  {"id": "pol10", "sets": ["BMS", "Dundee", "Glaxo", "Inpharmatica", "LINT", "MLSMR", "PAINS", "SureChEMBL"], "n": 1251}
+ ]}

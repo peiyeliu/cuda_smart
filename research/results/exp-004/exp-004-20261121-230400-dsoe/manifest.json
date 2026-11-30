@@ -1,0 +1,59 @@
+{
+  "id": "exp-004-20261121-230400-dsoe",
+  "exp": "exp-004",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "nice",
+    "-n",
+    "10",
+    "bash",
+    "-c",
+    "<conda>/envs/cuda_smart/bin/python data/zinc_parse.py 12 && PACK_CHUNKS=data/zinc/chunks <conda>/envs/cuda_smart/bin/python experiments/exp-003/pack_all.py --procs 12 --out data/zinc/packed256 && <conda>/envs/cuda_smart/bin/python data/build_blobstore.py data/zinc/chunks data/zinc/blobs"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261121-230400-dsoe",
+  "gpus": 0,
+  "cpus": 12,
+  "gpu_share": false,
+  "mem_gb": 14.0,
+  "gpu_ids": [],
+  "created": "2026-11-22T07:04:00+00:00",
+  "started": "2026-11-22T07:23:31+00:00",
+  "ended": "2026-11-22T07:29:22+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-230400-dsoe.log",
+  "provenance": {
+    "commit": "046688d1dad0dfc70f03b11cad083c27b56bf8ec",
+    "base_commit": "5ec132b1dc3cd7732f3c1413df47b339a2efa9af",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-230400-dsoe",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "20 files changed, 674 insertions(+), 6 deletions(-)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/exp-004-20261121-225755-yfdp/manifest.json",
+      "research/results/exp-004/exp-004-20261121-230249-yk4o/manifest.json",
+      "research/results/exp-004/fuzz/reports/batch_0000.json",
+      "research/results/exp-004/logs/exp-004-20261121-225755-yfdp.log",
+      "research/results/exp-004/logs/exp-004-20261121-230249-yk4o.log",
+      "research/results/exp-004/zinc/stats.json",
+      "research/results/exp-004/zinc/zinc10m.sha256"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-230400-dsoe   # or: jobrunner job checkout exp-004-20261121-230400-dsoe <dir>"
+}

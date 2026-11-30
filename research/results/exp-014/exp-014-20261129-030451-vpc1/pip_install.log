@@ -1,0 +1,1848 @@
+Using pip 26.2.2 from <conda>/envs/cs_nvmain/lib/python3.14/site-packages/pip (python 3.14)
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Running command Preparing metadata (pyproject.toml)
+  running dist_info
+  creating /tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info
+  writing /tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/dependency_links.txt
+  writing requirements to /tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/requires.txt
+  writing top-level names to /tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/SOURCES.txt'
+  writing manifest file '/tmp/pip-modern-metadata-a6u47m1k/nvMolKit.egg-info/SOURCES.txt'
+  creating '/tmp/pip-modern-metadata-a6u47m1k/nvmolkit-0.8.0.dist-info'
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: nvMolKit
+  Building wheel for nvMolKit (pyproject.toml): started
+  Running command Building wheel for nvMolKit (pyproject.toml)
+
+
+  --------------------------------------------------------------------------------
+  -- Trying 'Ninja' generator
+  --------------------------------
+  ---------------------------
+  ----------------------
+  -----------------
+  ------------
+  -------
+  --
+  The --no-warn-unused-cli option is deprecated.  Use -Wno-unused-cli instead.
+  -- The CXX compiler identification is GNU 14.4.0
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: <conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-c++ - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- The CUDA compiler identification is NVIDIA 12.9.86 with host compiler GNU 14.4.0
+  -- Detecting CUDA compiler ABI info
+  -- Detecting CUDA compiler ABI info - done
+  -- Check for working CUDA compiler: <conda>/envs/cs_nvmain/bin/nvcc - skipped
+  -- Detecting CUDA compile features
+  -- Detecting CUDA compile features - done
+  -- Configuring done (1.8s)
+  -- Generating done (0.0s)
+  -- Build files have been written to: <home>/exp014/nvMolKit/_cmake_test_compile/build
+  --
+  -------
+  ------------
+  -----------------
+  ----------------------
+  ---------------------------
+  --------------------------------
+  -- Trying 'Ninja' generator - success
+  --------------------------------------------------------------------------------
+
+  Configuring Project
+    Working directory:
+      <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-build
+    Command:
+      <conda>/envs/cs_nvmain/bin/cmake <home>/exp014/nvMolKit -G Ninja --no-warn-unused-cli -DCMAKE_INSTALL_PREFIX:PATH=<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit -DPYTHON_VERSION_STRING:STRING=3.14.10 -DSKBUILD:INTERNAL=TRUE -DCMAKE_MODULE_PATH:PATH=<conda>/envs/cs_nvmain/lib/python3.14/site-packages/skbuild/resources/cmake -DPYTHON_EXECUTABLE:PATH=<conda>/envs/cs_nvmain/bin/python -DPYTHON_INCLUDE_DIR:PATH=<conda>/envs/cs_nvmain/include/python3.14 -DPYTHON_LIBRARY:PATH=<conda>/envs/cs_nvmain/lib/libpython3.14.so -DPython_EXECUTABLE:PATH=<conda>/envs/cs_nvmain/bin/python -DPython_ROOT_DIR:PATH=<conda>/envs/cs_nvmain -DPython_FIND_REGISTRY:STRING=NEVER -DPython_INCLUDE_DIR:PATH=<conda>/envs/cs_nvmain/include/python3.14 -DPython_NumPy_INCLUDE_DIRS:PATH=<conda>/envs/cs_nvmain/lib/python3.14/site-packages/numpy/_core/include -DPython3_EXECUTABLE:PATH=<conda>/envs/cs_nvmain/bin/python -DPython3_ROOT_DIR:PATH=<conda>/envs/cs_nvmain -DPython3_FIND_REGISTRY:STRING=NEVER -DPython3_INCLUDE_DIR:PATH=<conda>/envs/cs_nvmain/include/python3.14 -DPython3_NumPy_INCLUDE_DIRS:PATH=<conda>/envs/cs_nvmain/lib/python3.14/site-packages/numpy/_core/include -DCMAKE_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ar -DCMAKE_CXX_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_C_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ranlib -DCMAKE_CXX_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_C_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_LINKER=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ld -DCMAKE_STRIP=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-strip -DCMAKE_BUILD_TYPE=Release -DNVMOLKIT_EXTRA_DEV_FLAGS=OFF -DNVMOLKIT_BUILD_PYTHON_BINDINGS=ON -DNVMOLKIT_BUILD_TESTS=OFF -DNVMOLKIT_BUILD_BENCHMARKS=OFF -DNVMOLKIT_CUDA_TARGET_MODE=native -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<conda>/envs/cs_nvmain -DCMAKE_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ar -DCMAKE_CXX_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_C_COMPILER_AR=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ar -DCMAKE_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ranlib -DCMAKE_CXX_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_C_COMPILER_RANLIB=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-gcc-ranlib -DCMAKE_LINKER=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-ld -DCMAKE_STRIP=<conda>/envs/cs_nvmain/bin/x86_64-conda-linux-gnu-strip -DCMAKE_BUILD_TYPE=Release
+
+  The --no-warn-unused-cli option is deprecated.  Use -Wno-unused-cli instead.
+  -- CCCL not found, using bundled CUDA headers
+  -- NVMOLKIT_CUDA_TARGET_MODE=native: Using native CUDA architecture for fast local builds
+  nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+  -- Finding boost libs: serialization;iostreams;python314;numpy314
+  -- NVMOLKIT_BUILD_PYTHON_BINDINGS set on, Building python bindings
+  -- NVMOLKIT_BUILD_TESTS set off, Not building tests
+  -- NVMOLKIT_BUILD_BENCHMARKS set off, Not building benchmarks
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:23 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:36 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:42 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:49 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:59 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:68 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:89 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:97 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:114 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:123 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:132 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:141 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:149 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:156 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    nvmolkit/CMakeLists.txt:164 (installpythontarget)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  CMake Warning (policy) at cmake/python_install.cmake:33 (install):
+    Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+    "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+    command to set the policy and suppress this warning.
+  Call Stack (most recent call first):
+    cmake/python_install.cmake:49 (installpythontarget)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    cmake/python_install.cmake:57 (installpythonsharedlibraries)
+    nvmolkit/CMakeLists.txt:166 (installpythonsharedlibraries)
+  This warning is for project developers.  Use -Wno-author or -Wno-policy to
+  suppress it.
+
+  -- Configuring done (47.7s)
+  -- Generating done (0.1s)
+  -- Build files have been written to: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-build
+  [1/288] Generating CXX dyndep file src/utils/CMakeFiles/exceptions.dir/CXX.dd
+  [2/287] Generating CXX dyndep file src/forcefields/CMakeFiles/batched_forcefield.dir/CXX.dd
+  [3/286] Generating CXX dyndep file rdkit_extensions/CMakeFiles/rdkit_bounds_matrix.dir/CXX.dd
+  [4/286] Generating CXX dyndep file src/forcefields/CMakeFiles/forcefield_constraints.dir/CXX.dd
+  [5/286] Generating CXX dyndep file src/substruct/CMakeFiles/packed_bonds.dir/CXX.dd
+  [6/286] Generating CXX dyndep file src/utils/CMakeFiles/openmp_helpers.dir/CXX.dd
+  [7/286] Generating CXX dyndep file rdkit_extensions/CMakeFiles/rdkit_dist_geom_flattened.dir/CXX.dd
+  [8/286] Generating CXX dyndep file rdkit_extensions/CMakeFiles/rdkit_mmff_flattened.dir/CXX.dd
+  [9/286] Generating CXX dyndep file src/utils/CMakeFiles/device.dir/CXX.dd
+  [10/285] Generating CXX dyndep file src/CMakeFiles/embedder_utils.dir/CXX.dd
+  [11/285] Scanning <home>/exp014/nvMolKit/src/mcs/mcs_graph.cpp for CXX dependencies
+  [12/285] Building CXX object src/substruct/CMakeFiles/packed_bonds.dir/packed_bonds.cpp.o
+  [13/285] Generating CXX dyndep file src/substruct/CMakeFiles/molecules.dir/CXX.dd
+  [14/285] Scanning <home>/exp014/nvMolKit/src/conformer/device_coord_collector.cpp for CXX dependencies
+  [15/285] Scanning <home>/exp014/nvMolKit/src/utils/pinned_host_allocator.cpp for CXX dependencies
+  [16/285] Generating CXX dyndep file src/utils/CMakeFiles/p2p.dir/CXX.dd
+  [17/285] Linking CXX shared library src/utils/libexceptions.so
+  [18/285] Linking CXX shared library src/forcefields/libbatched_forcefield.so
+  [19/285] Linking CXX shared library src/utils/libdevice.so
+  [20/285] Building CXX object src/utils/CMakeFiles/openmp_helpers.dir/openmp_helpers.cpp.o
+  [21/285] Linking CUDA shared library src/forcefields/libff_kernel_utils.so
+  [22/285] Scanning <home>/exp014/nvMolKit/src/etkdg_impl.cpp for CXX dependencies
+  [23/285] Building CXX object src/forcefields/CMakeFiles/forcefield_constraints.dir/forcefield_constraints.cpp.o
+  [24/285] Linking CXX shared library src/forcefields/libforcefield_constraints.so
+  [25/285] Linking CUDA shared library src/libtriangle_smooth.so
+  [26/285] Scanning <home>/exp014/nvMolKit/rdkit_extensions/uff_flattened_builder.cpp for CXX dependencies
+  [27/285] Generating CXX dyndep file src/CMakeFiles/etkdg_impl.dir/CXX.dd
+  [28/285] Generating CXX dyndep file src/conformer/CMakeFiles/device_coord_collector.dir/CXX.dd
+  [29/285] Scanning <home>/exp014/nvMolKit/rdkit_extensions/conformer_pruning.cpp for CXX dependencies
+  [30/285] Scanning <home>/exp014/nvMolKit/src/conformer/ff_device_collect.cpp for CXX dependencies
+  [31/285] Scanning <home>/exp014/nvMolKit/src/conformer/conformer_coord_upload.cpp for CXX dependencies
+  [32/285] Scanning <home>/exp014/nvMolKit/src/forcefields/ff_utils.cpp for CXX dependencies
+  [33/285] Generating CXX dyndep file src/mcs/CMakeFiles/mcs_fmcs_foundations.dir/CXX.dd
+  [34/285] Building CXX object rdkit_extensions/CMakeFiles/rdkit_bounds_matrix.dir/bounds_matrix.cpp.o
+  [35/285] Linking CXX shared library src/substruct/libpacked_bonds.so
+  [36/285] Linking CXX shared library rdkit_extensions/librdkit_bounds_matrix.so
+  [37/285] Building CXX object rdkit_extensions/CMakeFiles/rdkit_dist_geom_flattened.dir/dist_geom_flattened_builder.cpp.o
+  [38/285] Scanning <home>/exp014/nvMolKit/src/substruct/minibatch_planner.cpp for CXX dependencies
+  [39/285] Scanning <home>/exp014/nvMolKit/src/substruct/substruct_launch_config.cpp for CXX dependencies
+  [40/285] Scanning <home>/exp014/nvMolKit/src/substruct/pinned_buffer_pool.cpp for CXX dependencies
+  [41/285] Scanning <home>/exp014/nvMolKit/src/minimizer/bfgs_common.cpp for CXX dependencies
+  [42/285] Generating CXX dyndep file src/utils/CMakeFiles/pinned_host_allocator.dir/CXX.dd
+  [43/285] Scanning <home>/exp014/nvMolKit/src/substruct/pattern_screen.cpp for CXX dependencies
+  [44/285] Linking CXX shared library src/utils/libopenmp_helpers.so
+  [45/285] Building CUDA object src/forcefields/CMakeFiles/mmff.dir/mmff.cu.o
+  [46/285] Building CXX object src/utils/CMakeFiles/p2p.dir/p2p.cpp.o
+  [47/285] Generating CXX dyndep file rdkit_extensions/CMakeFiles/rdkit_uff_flattened.dir/CXX.dd
+  [48/285] Generating CXX dyndep file rdkit_extensions/CMakeFiles/conformer_pruning.dir/CXX.dd
+  [49/285] Building CXX object rdkit_extensions/CMakeFiles/rdkit_mmff_flattened.dir/mmff_flattened_builder.cpp.o
+  [50/285] Scanning <home>/exp014/nvMolKit/src/similarity.cpp for CXX dependencies
+  [51/285] Scanning <home>/exp014/nvMolKit/src/substruct/substruct_search_internal.cpp for CXX dependencies
+  [52/285] Scanning <home>/exp014/nvMolKit/src/tfd/tfd_common.cpp for CXX dependencies
+  [53/285] Scanning <home>/exp014/nvMolKit/src/tfd/tfd_cpu.cpp for CXX dependencies
+  [54/285] Scanning <home>/exp014/nvMolKit/src/morgan_fingerprint_gpu.cpp for CXX dependencies
+  [55/285] Scanning <home>/exp014/nvMolKit/src/morgan_fingerprint.cpp for CXX dependencies
+  [56/285] Scanning <home>/exp014/nvMolKit/src/morgan_fingerprint_cpu.cpp for CXX dependencies
+  [57/285] Scanning <home>/exp014/nvMolKit/src/morgan_fingerprint_common.cpp for CXX dependencies
+  [58/285] Scanning <home>/exp014/nvMolKit/src/descriptors3d_mol.cpp for CXX dependencies
+  [59/285] Building CXX object src/CMakeFiles/embedder_utils.dir/embedder_utils.cpp.o
+  [60/285] Linking CXX shared library src/libembedder_utils.so
+  [61/285] Scanning <home>/exp014/nvMolKit/src/etkdg.cpp for CXX dependencies
+  [62/285] Scanning <home>/exp014/nvMolKit/src/conformer/device_conformer_pruning.cpp for CXX dependencies
+  [63/285] Generating CXX dyndep file src/conformer/CMakeFiles/ff_device_collect.dir/CXX.dd
+  [64/285] Generating CXX dyndep file src/conformer/CMakeFiles/conformer_coord_upload.dir/CXX.dd
+  [65/285] Generating CXX dyndep file src/forcefields/CMakeFiles/ff_utils.dir/CXX.dd
+  [66/285] Scanning <home>/exp014/nvMolKit/src/conformer_rmsd_mol.cpp for CXX dependencies
+  [67/285] Building CUDA object src/forcefields/CMakeFiles/dist_geom.dir/dist_geom.cu.o
+  [68/285] Building CXX object src/conformer/CMakeFiles/device_coord_collector.dir/device_coord_collector.cpp.o
+  [69/285] Building CUDA object src/conformer/CMakeFiles/device_coord_collector.dir/device_coord_gather.cu.o
+  [70/285] Building CUDA object src/CMakeFiles/symmetricEigenSolver.dir/symmetric_eigensolver.cu.o
+  [71/285] Building CXX object src/substruct/CMakeFiles/molecules.dir/molecules.cpp.o
+  [72/285] Linking CUDA shared library src/libsymmetricEigenSolver.so
+  [73/285] Building CUDA object src/forcefields/CMakeFiles/dg_batched_forcefield.dir/dg_batched_forcefield.cu.o
+  [74/285] Building CUDA object src/forcefields/CMakeFiles/etk_batched_forcefield.dir/etk_batched_forcefield.cu.o
+  [75/285] Building CXX object src/CMakeFiles/etkdg_impl.dir/etkdg_impl.cpp.o
+  [76/285] Generating CXX dyndep file src/minimizer/CMakeFiles/bfgs_common.dir/CXX.dd
+  [77/285] Building CUDA object src/forcefields/CMakeFiles/mmff.dir/mmff_kernels.cu.o
+  [78/285] Building CUDA object src/forcefields/CMakeFiles/uff.dir/uff.cu.o
+  [79/285] Linking CUDA shared library src/forcefields/libmmff.so
+  [80/285] Building CUDA object src/forcefields/CMakeFiles/dist_geom.dir/dist_geom_kernels.cu.o
+  [81/285] Linking CXX shared library rdkit_extensions/librdkit_mmff_flattened.so
+  [82/285] Building CUDA object src/forcefields/CMakeFiles/dist_geom.dir/coord_gen.cu.o
+  [83/285] Linking CXX shared library src/substruct/libmolecules.so
+  [84/285] Linking CUDA shared library src/forcefields/libdist_geom.so
+  [85/285] Linking CXX shared library rdkit_extensions/librdkit_dist_geom_flattened.so
+  [86/285] Generating CXX dyndep file src/substruct/CMakeFiles/substructure_search.dir/CXX.dd
+  [87/285] Generating CXX dyndep file src/substruct/CMakeFiles/pattern_screen.dir/CXX.dd
+  [88/285] Building CXX object src/mcs/CMakeFiles/mcs_fmcs_foundations.dir/mcs_graph.cpp.o
+  [89/285] Scanning <home>/exp014/nvMolKit/src/minimizer/uff_minimize.cpp for CXX dependencies
+  [90/285] Scanning <home>/exp014/nvMolKit/src/minimizer/mmff_minimize.cpp for CXX dependencies
+  [91/285] Generating CXX dyndep file src/tfd/CMakeFiles/tfd_cpu.dir/CXX.dd
+  [92/285] Linking CXX shared library src/utils/libp2p.so
+  [93/285] Building CXX object src/utils/CMakeFiles/pinned_host_allocator.dir/pinned_host_allocator.cpp.o
+  [94/285] Building CUDA object src/forcefields/CMakeFiles/aio_etkdg_batched_forcefield.dir/aio_etkdg_batched_forcefield.cu.o
+  [95/285] Scanning <home>/exp014/nvMolKit/src/substruct/substruct_library.cpp for CXX dependencies
+  [96/285] Scanning <home>/exp014/nvMolKit/src/tfd/tfd_gpu.cpp for CXX dependencies
+  [97/285] Scanning <home>/exp014/nvMolKit/rdkit_extensions/mmff_contribs.cpp for CXX dependencies
+  [98/285] Generating CXX dyndep file src/CMakeFiles/Similarity.dir/CXX.dd
+  [99/285] Scanning <home>/exp014/nvMolKit/rdkit_extensions/mmff_builder.cpp for CXX dependencies
+  [100/285] Generating CXX dyndep file src/CMakeFiles/morganFingerprint.dir/CXX.dd
+  [101/285] Building CUDA object src/mcs/CMakeFiles/mcs_fmcs_foundations.dir/fmcs_cuda/fmcs_match_tables.cu.o
+  [102/285] Generating CXX dyndep file src/CMakeFiles/descriptors3d_mol.dir/CXX.dd
+  [103/285] Building CXX object rdkit_extensions/CMakeFiles/rdkit_uff_flattened.dir/uff_flattened_builder.cpp.o
+  [104/285] Building CXX object rdkit_extensions/CMakeFiles/conformer_pruning.dir/conformer_pruning.cpp.o
+  [105/285] Building CUDA object src/forcefields/CMakeFiles/uff.dir/uff_kernels.cu.o
+  [106/285] Building CUDA object src/CMakeFiles/etkdg_impl.dir/etkdg_kernels.cu.o
+  [107/285] Linking CXX shared library src/libetkdg_impl.so
+  [108/285] Building CUDA object src/minimizer/CMakeFiles/bfgs.dir/bfgs_hessian.cu.o
+  [109/285] Building CUDA object src/minimizer/CMakeFiles/bfgs.dir/bfgs_minimize.cu.o
+  [110/285] Generating CXX dyndep file src/CMakeFiles/etkdg.dir/CXX.dd
+  [111/285] Building CUDA object src/CMakeFiles/similarity_kernels.dir/similarity_kernels.cu.o
+  [112/285] Building CUDA object src/CMakeFiles/etkdg_stages.dir/etkdg_stage_coordgen.cu.o
+  [113/285] Generating CXX dyndep file src/CMakeFiles/conformer_rmsd_mol.dir/CXX.dd
+  [114/285] Linking CXX shared library src/conformer/libdevice_coord_collector.so
+  [115/285] Building CUDA object src/CMakeFiles/etkdg_stages.dir/etkdg_stage_update_conformers.cu.o
+  [116/285] Building CUDA object src/conformer/CMakeFiles/etkdg_device_collect.dir/etkdg_device_collect.cu.o
+  [117/285] Building CUDA object src/CMakeFiles/etkdg_stages.dir/etkdg_stage_distgeom_minimize.cu.o
+  [118/285] Building CUDA object src/CMakeFiles/etkdg_stages.dir/etkdg_stage_stereochem_checks.cu.o
+  [119/285] Linking CUDA shared library src/forcefields/libuff.so
+  [120/285] Building CXX object src/conformer/CMakeFiles/ff_device_collect.dir/ff_device_collect.cpp.o
+  [121/285] Building CUDA object src/CMakeFiles/descriptors3d.dir/descriptors3d.cu.o
+  [122/285] Linking CUDA shared library src/forcefields/libdg_batched_forcefield.so
+  [123/285] Linking CUDA shared library src/forcefields/libetk_batched_forcefield.so
+  [124/285] Building CUDA object src/CMakeFiles/conformer_rmsd.dir/conformer_rmsd.cu.o
+  [125/285] Linking CUDA shared library src/forcefields/libaio_etkdg_batched_forcefield.so
+  [126/285] Building CXX object src/forcefields/CMakeFiles/ff_utils.dir/ff_utils.cpp.o
+  [127/285] Building CXX object src/conformer/CMakeFiles/conformer_coord_upload.dir/conformer_coord_upload.cpp.o
+  [128/285] Generating CXX dyndep file src/minimizer/CMakeFiles/mmff_minimize.dir/CXX.dd
+  [129/285] Generating CXX dyndep file src/minimizer/CMakeFiles/uff_minimize.dir/CXX.dd
+  [130/285] Building CUDA object src/CMakeFiles/morganFingerprintKernels.dir/morgan_fingerprint_kernels.cu.o
+  [131/285] Linking CXX shared library src/mcs/libmcs_fmcs_foundations.so
+  [132/285] Building CUDA object src/CMakeFiles/etkdg_stages.dir/etkdg_stage_etk_minimization.cu.o
+  [133/285] Building CUDA object src/forcefields/CMakeFiles/mmff_batched_forcefield.dir/mmff_batched_forcefield.cu.o
+  [134/285] Building CUDA object src/forcefields/CMakeFiles/uff_batched_forcefield.dir/uff_batched_forcefield.cu.o
+  [135/285] Building CUDA object src/CMakeFiles/diversity_pickers.dir/diversity_pickers.cu.o
+  [136/285] Building CUDA object src/CMakeFiles/etkdg_stages.dir/etkdg_stage_aio_minimization.cu.o
+  [137/285] Building CXX object src/minimizer/CMakeFiles/bfgs_common.dir/bfgs_common.cpp.o
+  [138/285] Building CXX object src/substruct/CMakeFiles/substructure_search.dir/substruct_launch_config.cpp.o
+  [139/285] Building CXX object src/substruct/CMakeFiles/substructure_search.dir/pinned_buffer_pool.cpp.o
+  [140/285] Building CXX object src/substruct/CMakeFiles/substructure_search.dir/minibatch_planner.cpp.o
+  [141/285] Generating CXX dyndep file src/substruct/CMakeFiles/substruct_library.dir/CXX.dd
+  [142/285] Building CXX object src/substruct/CMakeFiles/pattern_screen.dir/pattern_screen.cpp.o
+  [143/285] Linking CXX shared library src/utils/libpinned_host_allocator.so
+  [144/285] Building CUDA object src/substruct/CMakeFiles/substruct_kernels.dir/substruct_kernels.cu.o
+  [145/285] Linking CUDA shared library src/substruct/libsubstruct_kernels.so
+  [146/285] Building CUDA object src/utils/CMakeFiles/device_convert.dir/device_convert.cu.o
+  [147/285] Building CUDA object src/substruct/CMakeFiles/substructure_search.dir/gpu_executor.cu.o
+  [148/285] Building CUDA object src/tfd/CMakeFiles/tfd_kernels.dir/tfd_kernels.cu.o
+  [149/285] Generating CXX dyndep file src/tfd/CMakeFiles/tfd_gpu.dir/CXX.dd
+  [150/285] Building CXX object src/substruct/CMakeFiles/substructure_search.dir/substruct_search_internal.cpp.o
+  [151/285] Building CUDA object src/substruct/CMakeFiles/substructure_search.dir/recursive_preprocessor.cu.o
+  [152/285] Building CXX object src/tfd/CMakeFiles/tfd_cpu.dir/tfd_cpu.cpp.o
+  [153/285] Scanning <home>/exp014/nvMolKit/nvmolkit/DataStructs.cpp for CXX dependencies
+  [154/285] Scanning <home>/exp014/nvMolKit/nvmolkit/fingerprints.cpp for CXX dependencies
+  [155/285] Building CXX object src/tfd/CMakeFiles/tfd_cpu.dir/tfd_common.cpp.o
+  [156/285] Scanning <home>/exp014/nvMolKit/nvmolkit/types.cpp for CXX dependencies
+  [157/285] Scanning <home>/exp014/nvMolKit/nvmolkit/array_helpers.cpp for CXX dependencies
+  [158/285] Building CUDA object src/minimizer/CMakeFiles/fire_minimizer.dir/fire_minimize_permol_kernels.cu.o
+  [159/285] Scanning <home>/exp014/nvMolKit/nvmolkit/mmffOptimization.cpp for CXX dependencies
+  [160/285] Scanning <home>/exp014/nvMolKit/nvmolkit/uffOptimization.cpp for CXX dependencies
+  [161/285] Building CUDA object src/minimizer/CMakeFiles/fire_minimizer.dir/fire_minimizer.cu.o
+  [162/285] Scanning <home>/exp014/nvMolKit/nvmolkit/embedMolecules.cpp for CXX dependencies
+  [163/285] Scanning <home>/exp014/nvMolKit/nvmolkit/batchedForcefield.cpp for CXX dependencies
+  [164/285] Scanning <home>/exp014/nvMolKit/nvmolkit/clustering.cpp for CXX dependencies
+  [165/285] Linking CXX shared library rdkit_extensions/librdkit_uff_flattened.so
+  [166/285] Generating CXX dyndep file rdkit_extensions/CMakeFiles/mmff_contribs.dir/CXX.dd
+  [167/285] Generating CXX dyndep file rdkit_extensions/CMakeFiles/mmff_builder.dir/CXX.dd
+  [168/285] Linking CXX shared library rdkit_extensions/libconformer_pruning.so
+  [169/285] Linking CUDA shared library src/libsimilarity_kernels.so
+  [170/285] Scanning <home>/exp014/nvMolKit/nvmolkit/conformerRmsd.cpp for CXX dependencies
+  [171/285] Linking CUDA shared library src/libmorganFingerprintKernels.so
+  [172/285] Building CUDA object src/substruct/CMakeFiles/pattern_screen.dir/pattern_screen.cu.o
+  [173/285] Scanning <home>/exp014/nvMolKit/nvmolkit/descriptors3d.cpp for CXX dependencies
+  [174/285] Scanning <home>/exp014/nvMolKit/nvmolkit/substructure.cpp for CXX dependencies
+  [175/285] Scanning <home>/exp014/nvMolKit/nvmolkit/substructLibrary.cpp for CXX dependencies
+  [176/285] Scanning <home>/exp014/nvMolKit/nvmolkit/mcs.cpp for CXX dependencies
+  [177/285] Scanning <home>/exp014/nvMolKit/nvmolkit/tfd.cpp for CXX dependencies
+  [178/285] Linking CUDA shared library src/libdescriptors3d.so
+  [179/285] Building CXX object src/CMakeFiles/Similarity.dir/similarity.cpp.o
+  [180/285] Building CUDA object src/tfd/CMakeFiles/tfd_cpu.dir/tfd_transfer.cu.o
+  [181/285] Building CXX object src/CMakeFiles/morganFingerprint.dir/morgan_fingerprint.cpp.o
+  [182/285] Building CXX object src/CMakeFiles/morganFingerprint.dir/morgan_fingerprint_common.cpp.o
+  [183/285] Building CXX object src/CMakeFiles/etkdg.dir/conformer/device_conformer_pruning.cpp.o
+  [184/285] Linking CUDA shared library src/libdiversity_pickers.so
+  [185/285] Building CXX object src/CMakeFiles/morganFingerprint.dir/morgan_fingerprint_cpu.cpp.o
+  [186/285] Building CUDA object src/substruct/CMakeFiles/substructure_search.dir/substruct_search.cu.o
+  [187/285] Building CXX object src/CMakeFiles/descriptors3d_mol.dir/descriptors3d_mol.cpp.o
+  [188/285] Linking CUDA shared library src/libconformer_rmsd.so
+  [189/285] Building CUDA object src/mcs/CMakeFiles/mcs_fmcs_core.dir/fmcs_cuda/fmcs.cu.o
+  ptxas info    : 24 bytes gmem
+  ptxas info    : Compiling entry function '_ZN3mcs4fmcs10fmcsKernelILi128ELi128EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy' for 'sm_120'
+  ptxas info    : Function properties for _ZN3mcs4fmcs10fmcsKernelILi128ELi128EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy
+      2208 bytes stack frame, 72 bytes spill stores, 140 bytes spill loads
+  ptxas info    : Used 64 registers, used 1 barriers, 2208 bytes cumulative stack size
+  ptxas info    : Compile time = 1450.823 ms
+  ptxas info    : Compiling entry function '_ZN3mcs4fmcs10fmcsKernelILi64ELi64EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy' for 'sm_120'
+  ptxas info    : Function properties for _ZN3mcs4fmcs10fmcsKernelILi64ELi64EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy
+      576 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 64 registers, used 1 barriers, 576 bytes cumulative stack size
+  ptxas info    : Compile time = 679.226 ms
+  ptxas info    : Compiling entry function '_ZN3mcs4fmcs10fmcsKernelILi32ELi32EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy' for 'sm_120'
+  ptxas info    : Function properties for _ZN3mcs4fmcs10fmcsKernelILi32ELi32EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy
+      160 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 63 registers, used 1 barriers, 160 bytes cumulative stack size
+  ptxas info    : Compile time = 471.881 ms
+  ptxas info    : Compiling entry function '_ZN3mcs4fmcs10fmcsKernelILi16ELi16EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy' for 'sm_120'
+  ptxas info    : Function properties for _ZN3mcs4fmcs10fmcsKernelILi16ELi16EEEvPKNS0_18DevicePerPairInputEPNS0_15DeviceMCSResultIXT_EXT0_EEEPNS0_10QueuedSeedIXT_EXT0_EXT_EXT0_EEEiiy
+      80 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+  ptxas info    : Used 63 registers, used 1 barriers, 80 bytes cumulative stack size
+  ptxas info    : Compile time = 447.204 ms
+  [190/285] Building CXX object src/CMakeFiles/morganFingerprint.dir/morgan_fingerprint_gpu.cpp.o
+  [191/285] Linking CUDA shared library src/conformer/libetkdg_device_collect.so
+  [192/285] Linking CXX shared library src/conformer/libff_device_collect.so
+  [193/285] Linking CXX shared library src/conformer/libconformer_coord_upload.so
+  [194/285] Linking CXX shared library src/forcefields/libff_utils.so
+  [195/285] Linking CUDA shared library src/forcefields/libmmff_batched_forcefield.so
+  [196/285] Linking CUDA shared library src/forcefields/libuff_batched_forcefield.so
+  [197/285] Linking CXX shared library src/minimizer/libbfgs_common.so
+  [198/285] Linking CUDA shared library src/minimizer/libfire_minimizer.so
+  [199/285] Building CXX object src/CMakeFiles/etkdg.dir/etkdg.cpp.o
+  [200/285] Linking CUDA shared library src/mcs/libmcs_fmcs_core.so
+  [201/285] Building CXX object src/CMakeFiles/conformer_rmsd_mol.dir/conformer_rmsd_mol.cpp.o
+  [202/285] Linking CXX shared library src/substruct/libsubstructure_search.so
+  [203/285] Linking CXX shared library src/substruct/libpattern_screen.so
+  [204/285] Building CUDA object src/CMakeFiles/kmeans.dir/kmeans_mma.cu.o
+  [205/285] Linking CUDA shared library src/utils/libdevice_convert.so
+  [206/285] Linking CXX shared library src/tfd/libtfd_cpu.so
+  [207/285] Linking CUDA shared library src/tfd/libtfd_kernels.so
+  [208/285] Building CXX object src/minimizer/CMakeFiles/uff_minimize.dir/uff_minimize.cpp.o
+  [209/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_DataStructs.dir/CXX.dd
+  [210/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_Fingerprints.dir/CXX.dd
+  [211/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_arrayHelpers.dir/CXX.dd
+  [212/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_types.dir/CXX.dd
+  [213/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_mmffOptimization.dir/CXX.dd
+  [214/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_uffOptimization.dir/CXX.dd
+  [215/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_batchedForcefield.dir/CXX.dd
+  [216/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_embedMolecules.dir/CXX.dd
+  [217/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_clustering.dir/CXX.dd
+  [218/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_conformerRmsd.dir/CXX.dd
+  [219/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_descriptors3d.dir/CXX.dd
+  [220/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_substructure.dir/CXX.dd
+  [221/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_substructLibrary.dir/CXX.dd
+  [222/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_mcs.dir/CXX.dd
+  [223/285] Generating CXX dyndep file nvmolkit/CMakeFiles/_TFD.dir/CXX.dd
+  [224/285] Building CXX object src/minimizer/CMakeFiles/mmff_minimize.dir/mmff_minimize.cpp.o
+  [225/285] Building CUDA object src/CMakeFiles/butina.dir/fused_butina.cu.o
+  [226/285] Linking CXX shared library src/libSimilarity.so
+  [227/285] Linking CXX shared library src/libmorganFingerprint.so
+  [228/285] Linking CXX shared library src/libdescriptors3d_mol.so
+  [229/285] Linking CXX shared library src/libconformer_rmsd_mol.so
+  [230/285] Building CUDA object src/CMakeFiles/butina.dir/butina.cu.o
+  [231/285] Linking CUDA shared library src/libbutina.so
+  [232/285] Building CXX object src/substruct/CMakeFiles/substruct_library.dir/substruct_library.cpp.o
+  [233/285] Building CXX object src/tfd/CMakeFiles/tfd_gpu.dir/tfd_gpu.cpp.o
+  [234/285] Building CUDA object src/CMakeFiles/fingerprint_search.dir/fingerprint_search.cu.o
+  [235/285] Linking CXX shared library src/substruct/libsubstruct_library.so
+  [236/285] Linking CXX shared library src/tfd/libtfd_gpu.so
+  [237/285] Linking CUDA shared library src/libfingerprint_search.so
+  [238/285] Building CXX object rdkit_extensions/CMakeFiles/mmff_contribs.dir/mmff_contribs.cpp.o
+  [239/285] Building CXX object rdkit_extensions/CMakeFiles/mmff_builder.dir/mmff_builder.cpp.o
+  [240/285] Building CUDA object src/CMakeFiles/bitbirch.dir/bitbirch.cu.o
+  [241/285] Linking CUDA shared library src/libbitbirch.so
+  [242/285] Building CUDA object src/CMakeFiles/kmeans.dir/kmeans.cu.o
+  [243/285] Linking CUDA shared library src/libkmeans.so
+  [244/285] Building CXX object nvmolkit/CMakeFiles/_DataStructs.dir/DataStructs.cpp.o
+  [245/285] Building CXX object nvmolkit/CMakeFiles/_arrayHelpers.dir/array_helpers.cpp.o
+  [246/285] Building CXX object nvmolkit/CMakeFiles/_types.dir/types.cpp.o
+  [247/285] Building CUDA object src/CMakeFiles/aap.dir/aap.cu.o
+  [248/285] Linking CUDA shared library src/libaap.so
+  [249/285] Building CXX object nvmolkit/CMakeFiles/_Fingerprints.dir/fingerprints.cpp.o
+  [250/285] Building CUDA object src/mcs/CMakeFiles/mcs_search.dir/mcs_search.cu.o
+  [251/285] Linking CUDA shared library src/mcs/libmcs_search.so
+  [252/285] Building CXX object nvmolkit/CMakeFiles/_mmffOptimization.dir/mmffOptimization.cpp.o
+  [253/285] Linking CXX shared library rdkit_extensions/libmmff_contribs.so
+  [254/285] Building CXX object nvmolkit/CMakeFiles/_uffOptimization.dir/uffOptimization.cpp.o
+  [255/285] Linking CXX shared library rdkit_extensions/libmmff_builder.so
+  [256/285] Linking CXX shared module nvmolkit/_DataStructs.so
+  [257/285] Linking CXX shared module nvmolkit/_Fingerprints.so
+  [258/285] Building CXX object nvmolkit/CMakeFiles/_embedMolecules.dir/embedMolecules.cpp.o
+  [259/285] Linking CXX shared module nvmolkit/_arrayHelpers.so
+  [260/285] Linking CXX shared module nvmolkit/_types.so
+  [261/285] Building CXX object nvmolkit/CMakeFiles/_conformerRmsd.dir/conformerRmsd.cpp.o
+  [262/285] Linking CXX shared module nvmolkit/_conformerRmsd.so
+  [263/285] Building CXX object nvmolkit/CMakeFiles/_descriptors3d.dir/descriptors3d.cpp.o
+  [264/285] Linking CXX shared module nvmolkit/_descriptors3d.so
+  [265/285] Building CXX object nvmolkit/CMakeFiles/_substructure.dir/substructure.cpp.o
+  [266/285] Building CXX object nvmolkit/CMakeFiles/_substructLibrary.dir/substructLibrary.cpp.o
+  [267/285] Linking CXX shared module nvmolkit/_substructure.so
+  [268/285] Linking CXX shared module nvmolkit/_substructLibrary.so
+  [269/285] Building CXX object nvmolkit/CMakeFiles/_clustering.dir/clustering.cpp.o
+  [270/285] Linking CXX shared module nvmolkit/_clustering.so
+  [271/285] Building CXX object nvmolkit/CMakeFiles/_batchedForcefield.dir/batchedForcefield.cpp.o
+  [272/285] Building CXX object nvmolkit/CMakeFiles/_mcs.dir/mcs.cpp.o
+  [273/285] Linking CXX shared module nvmolkit/_mcs.so
+  [274/285] Building CXX object nvmolkit/CMakeFiles/_TFD.dir/tfd.cpp.o
+  [275/285] Linking CXX shared module nvmolkit/_TFD.so
+  [276/285] Building CUDA object src/minimizer/CMakeFiles/bfgs.dir/bfgs_minimize_permol_kernels.cu.o
+  [277/285] Linking CUDA shared library src/minimizer/libbfgs.so
+  [278/285] Linking CXX shared library src/minimizer/libmmff_minimize.so
+  [279/285] Linking CXX shared library src/minimizer/libuff_minimize.so
+  [280/285] Linking CUDA shared library src/libetkdg_stages.so
+  [281/285] Linking CXX shared module nvmolkit/_mmffOptimization.so
+  [282/285] Linking CXX shared module nvmolkit/_batchedForcefield.so
+  [283/285] Linking CXX shared module nvmolkit/_uffOptimization.so
+  [284/285] Linking CXX shared library src/libetkdg.so
+  [285/285] Linking CXX shared module nvmolkit/_embedMolecules.so
+  [1/1] Installing Python libraries
+  -- Install configuration: "Release"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_DataStructs.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_DataStructs.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_Fingerprints.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_Fingerprints.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_arrayHelpers.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_arrayHelpers.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_types.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_types.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_mmffOptimization.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_mmffOptimization.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_uffOptimization.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_uffOptimization.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_batchedForcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_batchedForcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_embedMolecules.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_embedMolecules.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_clustering.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_clustering.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_conformerRmsd.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_conformerRmsd.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_descriptors3d.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_descriptors3d.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_substructure.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_substructure.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_substructLibrary.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_substructLibrary.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_mcs.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_mcs.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_TFD.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./_TFD.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_mmff_flattened.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./librdkit_mmff_flattened.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_uff_flattened.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./librdkit_uff_flattened.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_contribs.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmmff_contribs.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_builder.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmmff_builder.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_dist_geom_flattened.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./librdkit_dist_geom_flattened.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_bounds_matrix.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./librdkit_bounds_matrix.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_pruning.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libconformer_pruning.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsimilarity_kernels.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libsimilarity_kernels.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libSimilarity.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libSimilarity.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmorganFingerprintKernels.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmorganFingerprintKernels.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmorganFingerprint.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmorganFingerprint.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsymmetricEigenSolver.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libsymmetricEigenSolver.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdescriptors3d.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdescriptors3d.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdescriptors3d_mol.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdescriptors3d_mol.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtriangle_smooth.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libtriangle_smooth.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libembedder_utils.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libembedder_utils.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg_impl.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libetkdg_impl.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg_stages.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libetkdg_stages.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libetkdg.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbutina.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libbutina.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbitbirch.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libbitbirch.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libaap.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libaap.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdiversity_pickers.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdiversity_pickers.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libfingerprint_search.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libfingerprint_search.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libkmeans.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libkmeans.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_rmsd.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libconformer_rmsd.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_rmsd_mol.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libconformer_rmsd_mol.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdevice_coord_collector.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdevice_coord_collector.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg_device_collect.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libetkdg_device_collect.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libff_device_collect.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libff_device_collect.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_coord_upload.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libconformer_coord_upload.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libff_kernel_utils.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libff_kernel_utils.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libff_utils.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libff_utils.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbatched_forcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libbatched_forcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libforcefield_constraints.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libforcefield_constraints.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmmff.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libuff.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libuff.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdist_geom.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdist_geom.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_batched_forcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmmff_batched_forcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libuff_batched_forcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libuff_batched_forcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdg_batched_forcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdg_batched_forcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetk_batched_forcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libetk_batched_forcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libaio_etkdg_batched_forcefield.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libaio_etkdg_batched_forcefield.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbfgs.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libbfgs.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbfgs_common.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libbfgs_common.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libfire_minimizer.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libfire_minimizer.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_minimize.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmmff_minimize.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libuff_minimize.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libuff_minimize.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmcs_fmcs_foundations.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmcs_fmcs_foundations.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmcs_fmcs_core.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmcs_fmcs_core.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmcs_search.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmcs_search.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libpacked_bonds.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libpacked_bonds.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmolecules.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libmolecules.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsubstruct_kernels.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libsubstruct_kernels.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsubstructure_search.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libsubstructure_search.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libpattern_screen.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libpattern_screen.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsubstruct_library.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libsubstruct_library.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libexceptions.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libexceptions.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdevice_convert.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdevice_convert.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libpinned_host_allocator.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libpinned_host_allocator.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdevice.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libdevice.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libopenmp_helpers.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libopenmp_helpers.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libp2p.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libp2p.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtfd_cpu.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libtfd_cpu.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtfd_kernels.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libtfd_kernels.so" to "$ORIGIN"
+  -- Installing: <home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtfd_gpu.so
+  -- Set non-toolchain portion of runtime path of "<home>/exp014/nvMolKit/_skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/./libtfd_gpu.so" to "$ORIGIN"
+
+  copying nvmolkit/descriptors3d.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/descriptors3d.py
+  copying nvmolkit/conformerRmsd.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/conformerRmsd.py
+  copying nvmolkit/pickers.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/pickers.py
+  copying nvmolkit/clustering.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/clustering.py
+  copying nvmolkit/batchedForcefield.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/batchedForcefield.py
+  copying nvmolkit/__init__.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/__init__.py
+  copying nvmolkit/fingerprints.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/fingerprints.py
+  copying nvmolkit/uffOptimization.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/uffOptimization.py
+  copying nvmolkit/substruct_library.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/substruct_library.py
+  copying nvmolkit/mcs.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/mcs.py
+  copying nvmolkit/types.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/types.py
+  copying nvmolkit/substructure.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/substructure.py
+  copying nvmolkit/_distance_inputs.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_distance_inputs.py
+  copying nvmolkit/embedMolecules.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/embedMolecules.py
+  copying nvmolkit/mmffOptimization.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/mmffOptimization.py
+  copying nvmolkit/tfd.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/tfd.py
+  copying nvmolkit/similarity.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/similarity.py
+  copying nvmolkit/_mmff_bridge.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_mmff_bridge.py
+  copying nvmolkit/_fingerprint_inputs.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_fingerprint_inputs.py
+  creating directory _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune
+  copying nvmolkit/autotune/_core.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_core.py
+  copying nvmolkit/autotune/tune_mmff_optimize.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_mmff_optimize.py
+  copying nvmolkit/autotune/tune_uff_optimize.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_uff_optimize.py
+  copying nvmolkit/autotune/tune_batched_forcefield.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_batched_forcefield.py
+  copying nvmolkit/autotune/__init__.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/__init__.py
+  copying nvmolkit/autotune/tune_mcs.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_mcs.py
+  copying nvmolkit/autotune/_ff_common.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_ff_common.py
+  copying nvmolkit/autotune/tune_substructure.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_substructure.py
+  copying nvmolkit/autotune/_calibration.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_calibration.py
+  copying nvmolkit/autotune/_persistence.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_persistence.py
+  copying nvmolkit/autotune/tune_embed_molecules.py -> _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_embed_molecules.py
+
+  running bdist_wheel
+  running build
+  running build_py
+  creating _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/descriptors3d.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/conformerRmsd.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/pickers.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/clustering.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/batchedForcefield.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/__init__.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/fingerprints.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/uffOptimization.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/substruct_library.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/mcs.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/types.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/substructure.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_distance_inputs.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/embedMolecules.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/mmffOptimization.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/tfd.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/similarity.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_mmff_bridge.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_fingerprint_inputs.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  creating _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_core.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_mmff_optimize.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_uff_optimize.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_batched_forcefield.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/__init__.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_mcs.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_ff_common.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_substructure.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_calibration.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/_persistence.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/autotune/tune_embed_molecules.py -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune
+  running egg_info
+  creating nvMolKit.egg-info
+  writing nvMolKit.egg-info/PKG-INFO
+  writing dependency_links to nvMolKit.egg-info/dependency_links.txt
+  writing requirements to nvMolKit.egg-info/requires.txt
+  writing top-level names to nvMolKit.egg-info/top_level.txt
+  writing manifest file 'nvMolKit.egg-info/SOURCES.txt'
+  reading manifest file 'nvMolKit.egg-info/SOURCES.txt'
+  writing manifest file 'nvMolKit.egg-info/SOURCES.txt'
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_DataStructs.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_Fingerprints.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_TFD.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_arrayHelpers.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_batchedForcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_clustering.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_conformerRmsd.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_descriptors3d.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_embedMolecules.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_mcs.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_mmffOptimization.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_substructLibrary.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_substructure.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_types.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/_uffOptimization.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libSimilarity.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libaap.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libaio_etkdg_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbatched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbfgs.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbfgs_common.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbitbirch.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libbutina.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_coord_upload.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_pruning.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_rmsd.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libconformer_rmsd_mol.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdescriptors3d.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdescriptors3d_mol.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdevice.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdevice_convert.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdevice_coord_collector.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdg_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdist_geom.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libdiversity_pickers.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libembedder_utils.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetk_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg_device_collect.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg_impl.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libetkdg_stages.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libexceptions.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libff_device_collect.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libff_kernel_utils.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libff_utils.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libfingerprint_search.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libfire_minimizer.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libforcefield_constraints.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libkmeans.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmcs_fmcs_core.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmcs_fmcs_foundations.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmcs_search.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_builder.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_contribs.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmmff_minimize.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmolecules.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmorganFingerprint.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libmorganFingerprintKernels.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libopenmp_helpers.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libp2p.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libpacked_bonds.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libpattern_screen.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libpinned_host_allocator.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_bounds_matrix.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_dist_geom_flattened.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_mmff_flattened.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/librdkit_uff_flattened.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsimilarity_kernels.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsubstruct_kernels.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsubstruct_library.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsubstructure_search.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libsymmetricEigenSolver.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtfd_cpu.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtfd_gpu.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtfd_kernels.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libtriangle_smooth.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libuff.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libuff_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/cmake-install/nvmolkit/libuff_minimize.so -> _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit
+  copied 30 files
+  running build_ext
+  installing to _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel
+  running install
+  running install_lib
+  creating _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel
+  creating _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/librdkit_uff_flattened.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libsubstruct_library.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libembedder_utils.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libkmeans.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libaio_etkdg_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libbitbirch.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libbutina.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdg_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libpattern_screen.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_mcs.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/descriptors3d.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libtfd_kernels.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libaap.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmorganFingerprint.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libpinned_host_allocator.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libtfd_cpu.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libsubstructure_search.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libconformer_coord_upload.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdescriptors3d_mol.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/conformerRmsd.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/pickers.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libconformer_rmsd_mol.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmmff.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmmff_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_TFD.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libuff.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdevice_coord_collector.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_embedMolecules.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_types.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdist_geom.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmcs_fmcs_core.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libetkdg.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_descriptors3d.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/librdkit_dist_geom_flattened.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdevice_convert.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/clustering.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libff_kernel_utils.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libopenmp_helpers.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libuff_minimize.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmmff_minimize.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_arrayHelpers.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libSimilarity.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/batchedForcefield.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_DataStructs.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_clustering.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/__init__.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libsubstruct_kernels.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libforcefield_constraints.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libbfgs.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_Fingerprints.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/fingerprints.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  creating _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/_core.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/tune_mmff_optimize.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/tune_uff_optimize.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/tune_batched_forcefield.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/__init__.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/tune_mcs.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/_ff_common.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/tune_substructure.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/_calibration.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/_persistence.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/autotune/tune_embed_molecules.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit/autotune
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmolecules.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmcs_search.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/uffOptimization.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/substruct_library.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/librdkit_bounds_matrix.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libetkdg_device_collect.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/mcs.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdevice.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdescriptors3d.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libuff_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_conformerRmsd.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libfire_minimizer.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libfingerprint_search.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libtriangle_smooth.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libdiversity_pickers.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libexceptions.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/types.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmcs_fmcs_foundations.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/substructure.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libbatched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libetkdg_impl.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_uffOptimization.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libconformer_rmsd.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libp2p.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_mmffOptimization.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_distance_inputs.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libff_utils.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libbfgs_common.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libsymmetricEigenSolver.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libetkdg_stages.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libtfd_gpu.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_substructure.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmmff_builder.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libpacked_bonds.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/embedMolecules.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmmff_contribs.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/mmffOptimization.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libsimilarity_kernels.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/tfd.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libff_device_collect.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libetk_batched_forcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_batchedForcefield.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_substructLibrary.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/similarity.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/librdkit_mmff_flattened.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libconformer_pruning.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_mmff_bridge.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/libmorganFingerprintKernels.so -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copying _skbuild/linux-x86_64-3.14/setuptools/lib.linux-x86_64-cpython-314/nvmolkit/_fingerprint_inputs.py -> _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvmolkit
+  copied 111 files
+  running install_egg_info
+  Copying nvMolKit.egg-info to _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/./nvMolKit-0.8.0-py3.14.egg-info
+  running install_scripts
+  copied 0 files
+  creating _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel/nvmolkit-0.8.0.dist-info/WHEEL
+  creating '/tmp/pip-ephem-wheel-cache-yqdywhyj/wheels/ce/37/e6/2d58a6d44ca9e462e7d717888eafeeb53da83e51daf77f7434/tmpf7binenf/.tmp-x5h9wrhh/nvmolkit-0.8.0-cp314-cp314-linux_x86_64.whl' and adding '_skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel' to it
+  adding 'nvmolkit/_DataStructs.so'
+  adding 'nvmolkit/_Fingerprints.so'
+  adding 'nvmolkit/_TFD.so'
+  adding 'nvmolkit/__init__.py'
+  adding 'nvmolkit/_arrayHelpers.so'
+  adding 'nvmolkit/_batchedForcefield.so'
+  adding 'nvmolkit/_clustering.so'
+  adding 'nvmolkit/_conformerRmsd.so'
+  adding 'nvmolkit/_descriptors3d.so'
+  adding 'nvmolkit/_distance_inputs.py'
+  adding 'nvmolkit/_embedMolecules.so'
+  adding 'nvmolkit/_fingerprint_inputs.py'
+  adding 'nvmolkit/_mcs.so'
+  adding 'nvmolkit/_mmffOptimization.so'
+  adding 'nvmolkit/_mmff_bridge.py'
+  adding 'nvmolkit/_substructLibrary.so'
+  adding 'nvmolkit/_substructure.so'
+  adding 'nvmolkit/_types.so'
+  adding 'nvmolkit/_uffOptimization.so'
+  adding 'nvmolkit/batchedForcefield.py'
+  adding 'nvmolkit/clustering.py'
+  adding 'nvmolkit/conformerRmsd.py'
+  adding 'nvmolkit/descriptors3d.py'
+  adding 'nvmolkit/embedMolecules.py'
+  adding 'nvmolkit/fingerprints.py'
+  adding 'nvmolkit/libSimilarity.so'
+  adding 'nvmolkit/libaap.so'
+  adding 'nvmolkit/libaio_etkdg_batched_forcefield.so'
+  adding 'nvmolkit/libbatched_forcefield.so'
+  adding 'nvmolkit/libbfgs.so'
+  adding 'nvmolkit/libbfgs_common.so'
+  adding 'nvmolkit/libbitbirch.so'
+  adding 'nvmolkit/libbutina.so'
+  adding 'nvmolkit/libconformer_coord_upload.so'
+  adding 'nvmolkit/libconformer_pruning.so'
+  adding 'nvmolkit/libconformer_rmsd.so'
+  adding 'nvmolkit/libconformer_rmsd_mol.so'
+  adding 'nvmolkit/libdescriptors3d.so'
+  adding 'nvmolkit/libdescriptors3d_mol.so'
+  adding 'nvmolkit/libdevice.so'
+  adding 'nvmolkit/libdevice_convert.so'
+  adding 'nvmolkit/libdevice_coord_collector.so'
+  adding 'nvmolkit/libdg_batched_forcefield.so'
+  adding 'nvmolkit/libdist_geom.so'
+  adding 'nvmolkit/libdiversity_pickers.so'
+  adding 'nvmolkit/libembedder_utils.so'
+  adding 'nvmolkit/libetk_batched_forcefield.so'
+  adding 'nvmolkit/libetkdg.so'
+  adding 'nvmolkit/libetkdg_device_collect.so'
+  adding 'nvmolkit/libetkdg_impl.so'
+  adding 'nvmolkit/libetkdg_stages.so'
+  adding 'nvmolkit/libexceptions.so'
+  adding 'nvmolkit/libff_device_collect.so'
+  adding 'nvmolkit/libff_kernel_utils.so'
+  adding 'nvmolkit/libff_utils.so'
+  adding 'nvmolkit/libfingerprint_search.so'
+  adding 'nvmolkit/libfire_minimizer.so'
+  adding 'nvmolkit/libforcefield_constraints.so'
+  adding 'nvmolkit/libkmeans.so'
+  adding 'nvmolkit/libmcs_fmcs_core.so'
+  adding 'nvmolkit/libmcs_fmcs_foundations.so'
+  adding 'nvmolkit/libmcs_search.so'
+  adding 'nvmolkit/libmmff.so'
+  adding 'nvmolkit/libmmff_batched_forcefield.so'
+  adding 'nvmolkit/libmmff_builder.so'
+  adding 'nvmolkit/libmmff_contribs.so'
+  adding 'nvmolkit/libmmff_minimize.so'
+  adding 'nvmolkit/libmolecules.so'
+  adding 'nvmolkit/libmorganFingerprint.so'
+  adding 'nvmolkit/libmorganFingerprintKernels.so'
+  adding 'nvmolkit/libopenmp_helpers.so'
+  adding 'nvmolkit/libp2p.so'
+  adding 'nvmolkit/libpacked_bonds.so'
+  adding 'nvmolkit/libpattern_screen.so'
+  adding 'nvmolkit/libpinned_host_allocator.so'
+  adding 'nvmolkit/librdkit_bounds_matrix.so'
+  adding 'nvmolkit/librdkit_dist_geom_flattened.so'
+  adding 'nvmolkit/librdkit_mmff_flattened.so'
+  adding 'nvmolkit/librdkit_uff_flattened.so'
+  adding 'nvmolkit/libsimilarity_kernels.so'
+  adding 'nvmolkit/libsubstruct_kernels.so'
+  adding 'nvmolkit/libsubstruct_library.so'
+  adding 'nvmolkit/libsubstructure_search.so'
+  adding 'nvmolkit/libsymmetricEigenSolver.so'
+  adding 'nvmolkit/libtfd_cpu.so'
+  adding 'nvmolkit/libtfd_gpu.so'
+  adding 'nvmolkit/libtfd_kernels.so'
+  adding 'nvmolkit/libtriangle_smooth.so'
+  adding 'nvmolkit/libuff.so'
+  adding 'nvmolkit/libuff_batched_forcefield.so'
+  adding 'nvmolkit/libuff_minimize.so'
+  adding 'nvmolkit/mcs.py'
+  adding 'nvmolkit/mmffOptimization.py'
+  adding 'nvmolkit/pickers.py'
+  adding 'nvmolkit/similarity.py'
+  adding 'nvmolkit/substruct_library.py'
+  adding 'nvmolkit/substructure.py'
+  adding 'nvmolkit/tfd.py'
+  adding 'nvmolkit/types.py'
+  adding 'nvmolkit/uffOptimization.py'
+  adding 'nvmolkit/autotune/__init__.py'
+  adding 'nvmolkit/autotune/_calibration.py'
+  adding 'nvmolkit/autotune/_core.py'
+  adding 'nvmolkit/autotune/_ff_common.py'
+  adding 'nvmolkit/autotune/_persistence.py'
+  adding 'nvmolkit/autotune/tune_batched_forcefield.py'
+  adding 'nvmolkit/autotune/tune_embed_molecules.py'
+  adding 'nvmolkit/autotune/tune_mcs.py'
+  adding 'nvmolkit/autotune/tune_mmff_optimize.py'
+  adding 'nvmolkit/autotune/tune_substructure.py'
+  adding 'nvmolkit/autotune/tune_uff_optimize.py'
+  adding 'nvmolkit-0.8.0.dist-info/METADATA'
+  adding 'nvmolkit-0.8.0.dist-info/WHEEL'
+  adding 'nvmolkit-0.8.0.dist-info/top_level.txt'
+  adding 'nvmolkit-0.8.0.dist-info/RECORD'
+  removing _skbuild/linux-x86_64-3.14/setuptools/bdist.linux-x86_64/wheel
+  Building wheel for nvMolKit (pyproject.toml): finished with status 'done'
+  Created wheel for nvMolKit: filename=nvmolkit-0.8.0-cp314-cp314-linux_x86_64.whl size=11224067 sha256=8092216438c2fabd03034dcde7e7ee4f0f9546d7e2de0587cc4cbbedf4326bf7
+  Stored in directory: /tmp/pip-ephem-wheel-cache-yqdywhyj/wheels/ce/37/e6/2d58a6d44ca9e462e7d717888eafeeb53da83e51daf77f7434
+Successfully built nvMolKit
+Installing collected packages: nvMolKit
+Successfully installed nvMolKit-0.8.0

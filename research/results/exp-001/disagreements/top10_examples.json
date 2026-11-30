@@ -1,0 +1,62 @@
+[
+ {
+  "pattern_id": 1042,
+  "smarts": "[C&!$(CN)](=O)!@[C;h1,h2;H1,H2][F,Cl,Br,I]",
+  "families": [
+   "CHEMBL_SureChEMBL"
+  ],
+  "n_disagreements": 128,
+  "type": "FN",
+  "configs": [
+   "E3full_lib_dfs_b2048",
+   "E3full_lib_gsi_b1024",
+   "E3full_raw_dfs_b4096",
+   "E3full_raw_gsi_b4096"
+  ],
+  "mol_global_idx": 450459,
+  "chembl_id": "CHEMBL448994",
+  "smiles": "O=C[C@H](Br)CBr",
+  "n_atoms": 6,
+  "rdkit_hasmatch": true,
+  "cause_label": "TBD (manual)"
+ },
+ {
+  "pattern_id": 829,
+  "smarts": "[$([!#1&!#6&!#7&!#8&!#9&!#15&!#16&!#17&!#35&!#53]~*),$([!#1&!#6&!#7&!#8&!#9&!#15&!#16&!#17&!#35&!#53&h])]",
+  "families": [
+   "CHEMBL_Inpharmatica"
+  ],
+  "n_disagreements": 80,
+  "type": "FN",
+  "configs": [
+   "E3full_lib_dfs_b2048",
+   "E3full_lib_gsi_b1024",
+   "E3full_raw_dfs_b4096",
+   "E3full_raw_gsi_b4096"
+  ],
+  "mol_global_idx": 976424,
+  "chembl_id": "CHEMBL1235891",
+  "smiles": "[SeH2]",
+  "n_atoms": 1,
+  "rdkit_hasmatch": true,
+  "cause_label": "TBD (manual)"
+ },
+ {
+  "pattern_id": 879,
+  "smarts": "a1aaaa2ccc3ccccc3c12",
+  "families": [
+   "CHEMBL_Inpharmatica"
+  ],
+  "n_disagreements": 6,
+  "type": "FN",
+  "configs": [
+   "E3full_lib_gsi_b1024"
+  ],
+  "mol_global_idx": 924862,
+  "chembl_id": "CHEMBL407026",
+  "smiles": "COC1CC(=O)CC23C4=c5c6c7c8c9c%10c%11c%12c%13c%14c%15c%16c%17c%18c%19c%20c(c%21c%22c%23c(c5c5c6c6c8c%11c8c%11c%12c%12c%14c(c%15%19)c%14c%20c%22c%15c%19c%23c5c(c68)c%19c%11c%12c%14%15)C%2112)C%18C3C1(C4)C(OC)CC(=O)CC%171C(=C9C7)C%16C%10%13",
+  "n_atoms": 74,
+  "rdkit_hasmatch": true,
+  "cause_label": "TBD (manual)"
+ }
+]

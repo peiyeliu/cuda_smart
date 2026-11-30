@@ -1,0 +1,77 @@
+[jobrunner] job exp-004-20261121-222047-5ps0 start 2026-11-22T06:20:48+00:00 gpus=[] cpus=18
+[jobrunner] code: c6361a52d2d59340008424c4f20d663a751462d6 (uncommitted changes snapshotted, base 2141967444ba) run dir <job-runs>/exp-004-20261121-222047-5ps0
+[jobrunner] cmd: bash experiments/exp-004/run_f2.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-222047-5ps0
+{"arm": "cpu-d2", "threads": 22, "repeat": 0, "total_wall_s": 1.9811230810009874, "engine_s": 1.1246758769848384, "fallback_tail_s": 0.6220516989997122, "n_escape_pairs": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"arm": "cpu-c2", "threads": 22, "repeat": 0, "total_wall_s": 1.942602198003442, "engine_s": 1.0952705049930955, "fallback_tail_s": 0.5886526679969393, "n_escape_pairs": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"arm": "cpu-b2", "threads": 22, "repeat": 0, "total_wall_s": 2.019930670998292, "engine_s": 1.146907652982918, "fallback_tail_s": 0.6069250869986718, "n_escape_pairs": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 0, "total_wall_s": 2.089215157000581, "engine_s": 1.217371409999032, "fallback_tail_s": 0.598952348002058, "n_escape_pairs": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"arm": "cpu-a", "threads": 22, "repeat": 0, "total_wall_s": 4.9392176090041175, "engine_s": 4.0977636219977285, "fallback_tail_s": 0.5951772240005084, "n_escape_pairs": 0, "exactness": {"n_pairs": 115500000, "gt_hits": 640645, "tool_hits": 640645, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.5974025974025973e-08}}
+{"arm": "cpu-c2", "threads": 22, "repeat": 1, "total_wall_s": 2.0093853380021756, "engine_s": 1.1410813069960568, "fallback_tail_s": 0.6004220370014082, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 1, "total_wall_s": 2.154936371000076, "engine_s": 1.2733068509915029, "fallback_tail_s": 0.6315168509972864, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 1, "total_wall_s": 2.1099340620057774, "engine_s": 1.2870249729821808, "fallback_tail_s": 0.5813350530006574, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 1, "total_wall_s": 5.124181289000262, "engine_s": 4.262436555000022, "fallback_tail_s": 0.61170162599592, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 1, "total_wall_s": 1.9486947619952844, "engine_s": 1.1637919150016387, "fallback_tail_s": 0.5491701579958317, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 2, "total_wall_s": 1.949720367003465, "engine_s": 1.1421470220157062, "fallback_tail_s": 0.5769664740000735, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 2, "total_wall_s": 1.9630665220029186, "engine_s": 1.144254674021795, "fallback_tail_s": 0.5650662309999461, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 2, "total_wall_s": 4.579003596001712, "engine_s": 3.8047613129674573, "fallback_tail_s": 0.5414131689976784, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 2, "total_wall_s": 1.8600971429987112, "engine_s": 1.0669795910071116, "fallback_tail_s": 0.5677040789960301, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 2, "total_wall_s": 1.8880755480058724, "engine_s": 1.0752922489773482, "fallback_tail_s": 0.5737447070059716, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 3, "total_wall_s": 1.9685905429942068, "engine_s": 1.1596420549758477, "fallback_tail_s": 0.5819659569970099, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 3, "total_wall_s": 4.677896506997058, "engine_s": 3.865495460020611, "fallback_tail_s": 0.5688055589998839, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 3, "total_wall_s": 1.906047246993694, "engine_s": 1.0925686589835095, "fallback_tail_s": 0.5975196239960496, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 3, "total_wall_s": 2.05225129199971, "engine_s": 1.1836689130141167, "fallback_tail_s": 0.6259687619967735, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 3, "total_wall_s": 1.990910251995956, "engine_s": 1.173864310978388, "fallback_tail_s": 0.5752830119963619, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 4, "total_wall_s": 5.117234559998906, "engine_s": 4.284909678994154, "fallback_tail_s": 0.5701993800030323, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 4, "total_wall_s": 2.0701936050027143, "engine_s": 1.2118680450075772, "fallback_tail_s": 0.6051427939964924, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 4, "total_wall_s": 2.0155536830061465, "engine_s": 1.176552385011746, "fallback_tail_s": 0.5850713630061364, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 4, "total_wall_s": 2.031252218002919, "engine_s": 1.1975902450139984, "fallback_tail_s": 0.5724881409987574, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 4, "total_wall_s": 2.06621267599985, "engine_s": 1.2140232840029057, "fallback_tail_s": 0.5991194689995609, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 5, "total_wall_s": 2.0680520120004076, "engine_s": 1.2048787569874548, "fallback_tail_s": 0.5936021790039376, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 5, "total_wall_s": 1.9559626010013744, "engine_s": 1.1473072679582401, "fallback_tail_s": 0.544672839998384, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 5, "total_wall_s": 2.045043694000924, "engine_s": 1.2149365209770622, "fallback_tail_s": 0.5754322860011598, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 5, "total_wall_s": 2.0415014889949816, "engine_s": 1.2073628579964861, "fallback_tail_s": 0.572375504001684, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 5, "total_wall_s": 5.035067428994807, "engine_s": 4.20587247297226, "fallback_tail_s": 0.5670434579951689, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 1, "repeat": 0, "total_wall_s": 14.335656012000982, "engine_s": 10.990929609004525, "fallback_tail_s": 3.1394876210033544, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 1, "repeat": 0, "total_wall_s": 12.83075200500025, "engine_s": 9.638643753009092, "fallback_tail_s": 2.9947370560039417, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 1, "repeat": 1, "total_wall_s": 12.91051168100239, "engine_s": 9.70703480897646, "fallback_tail_s": 3.005644688004395, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 1, "repeat": 1, "total_wall_s": 13.479760139998689, "engine_s": 10.333190784011094, "fallback_tail_s": 2.9495154809992528, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 1, "repeat": 2, "total_wall_s": 13.47053213899926, "engine_s": 10.281614090999938, "fallback_tail_s": 2.9906672349970904, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 1, "repeat": 2, "total_wall_s": 12.987746678001713, "engine_s": 9.842033661981986, "fallback_tail_s": 2.949090381996939, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 1, "repeat": 3, "total_wall_s": 12.709748966997722, "engine_s": 9.634040736986208, "fallback_tail_s": 2.8805418769989046, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 1, "repeat": 3, "total_wall_s": 13.524797316997137, "engine_s": 10.41745308197278, "fallback_tail_s": 2.910399194995989, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 4, "repeat": 0, "total_wall_s": 3.881094116004533, "engine_s": 2.7987279400331317, "fallback_tail_s": 0.8739661590007017, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 4, "repeat": 0, "total_wall_s": 3.702153861995612, "engine_s": 2.664168742012407, "fallback_tail_s": 0.8432068350011832, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 4, "repeat": 1, "total_wall_s": 3.698621812000056, "engine_s": 2.650847736003925, "fallback_tail_s": 0.8559827159988345, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 4, "repeat": 1, "total_wall_s": 3.7941169979967526, "engine_s": 2.7657993089960655, "fallback_tail_s": 0.8339405459992122, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 4, "repeat": 2, "total_wall_s": 3.8078425409985357, "engine_s": 2.768361164999078, "fallback_tail_s": 0.8464373889946728, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 4, "repeat": 2, "total_wall_s": 3.6747892329949536, "engine_s": 2.6494458130255225, "fallback_tail_s": 0.83108407400141, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 4, "repeat": 3, "total_wall_s": 3.7358673979979358, "engine_s": 2.6853610539765214, "fallback_tail_s": 0.8517352609997033, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 4, "repeat": 3, "total_wall_s": 3.886548556998605, "engine_s": 2.8461256720038364, "fallback_tail_s": 0.8435631530010141, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 16, "repeat": 0, "total_wall_s": 2.175633557002584, "engine_s": 1.2811199869902339, "fallback_tail_s": 0.6393977260013344, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 16, "repeat": 0, "total_wall_s": 2.1237003690039273, "engine_s": 1.2587744550037314, "fallback_tail_s": 0.6317420740015223, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 16, "repeat": 1, "total_wall_s": 2.0637725830019917, "engine_s": 1.2218953470073757, "fallback_tail_s": 0.5968035830010194, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 16, "repeat": 1, "total_wall_s": 2.0786210399965057, "engine_s": 1.2562256960009108, "fallback_tail_s": 0.5762572349995025, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 16, "repeat": 2, "total_wall_s": 2.09076855800231, "engine_s": 1.2659414120062138, "fallback_tail_s": 0.5952136479972978, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 16, "repeat": 2, "total_wall_s": 2.016132172997459, "engine_s": 1.2349639720050618, "fallback_tail_s": 0.5587646179992589, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 16, "repeat": 3, "total_wall_s": 1.9362300180000602, "engine_s": 1.1487875640232232, "fallback_tail_s": 0.5651377300018794, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 16, "repeat": 3, "total_wall_s": 2.027565301003051, "engine_s": 1.2373106610102695, "fallback_tail_s": 0.5634688089994597, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 0, "total_wall_s": 34.8301404599988, "engine_s": 21.39602518700849, "fallback_tail_s": 5.890948650994687, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 0, "total_wall_s": 33.65518355699896, "engine_s": 20.176811095006997, "fallback_tail_s": 5.965183087995683, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 0, "total_wall_s": 36.13165792100335, "engine_s": 21.974291279970203, "fallback_tail_s": 5.972683149004297, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 0, "total_wall_s": 36.16940473300201, "engine_s": 21.756861056011985, "fallback_tail_s": 6.13578376499936, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 1, "total_wall_s": 34.36370554599853, "engine_s": 20.40595411299728, "fallback_tail_s": 6.044115430995589, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 1, "total_wall_s": 36.69015768400277, "engine_s": 21.91261172799568, "fallback_tail_s": 6.221379602000525, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 1, "total_wall_s": 35.587156433997734, "engine_s": 21.614932434000366, "fallback_tail_s": 5.873462376999669, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 1, "total_wall_s": 35.316027774999384, "engine_s": 21.57751393596118, "fallback_tail_s": 5.730053267994663, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 2, "total_wall_s": 35.81347931500204, "engine_s": 21.816497911000624, "fallback_tail_s": 5.826170924003236, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 2, "total_wall_s": 35.38557998000033, "engine_s": 21.410158792969014, "fallback_tail_s": 5.752086730004521, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 2, "total_wall_s": 35.397286307998, "engine_s": 21.465692188990943, "fallback_tail_s": 5.753268472995842, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 2, "total_wall_s": 33.62527709799906, "engine_s": 19.942209803011792, "fallback_tail_s": 5.791962021998188, "n_escape_pairs": 0}
+{"arm": "cpu-d2-nofilter", "threads": 22, "repeat": 3, "total_wall_s": 35.34549216800224, "engine_s": 21.278683405005722, "fallback_tail_s": 5.870773465001548, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 3, "total_wall_s": 34.94812592400558, "engine_s": 21.346017295029014, "fallback_tail_s": 5.905986709003628, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 3, "total_wall_s": 34.03949941600149, "engine_s": 20.20250962398859, "fallback_tail_s": 5.999343735005823, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 3, "total_wall_s": 36.55635435199656, "engine_s": 22.02787882697885, "fallback_tail_s": 5.920085328994901, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 0, "total_wall_s": 100.8763406279977, "engine_s": 86.85563755698968, "fallback_tail_s": 5.806060495997372, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 1, "total_wall_s": 100.56951228900289, "engine_s": 86.08610351300013, "fallback_tail_s": 6.070690446002118, "n_escape_pairs": 0}
+[jobrunner] job exp-004-20261121-222047-5ps0 exit code 0 at 2026-11-22T06:37:41+00:00

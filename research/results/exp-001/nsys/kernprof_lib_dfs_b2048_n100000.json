@@ -1,0 +1,58 @@
+{
+ "mode": "lib",
+ "algo": "dfs",
+ "batch": 2048,
+ "n_mols": 100000,
+ "wall_s": 11.995692214986775,
+ "kernel_union_busy_s": 1.5162624040000452,
+ "kernel_sum_s": 1.6781405680000292,
+ "memcpy_union_busy_s": 0.2886912050002618,
+ "gpu_union_busy_s": 1.7716467230002424,
+ "n_kernels": 105361,
+ "top": [
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<128ul, 16ul>(nvMolKit::MoleculesD",
+   0.43177541499988586
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<128ul, 16ul, (nvMolKit::dfs",
+   0.42868385200007514
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<128ul, 16ul>(nvMolKit::Molec",
+   0.3502153140000742
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<128ul, 16ul>(nvMolKit::Mole",
+   0.277338765999955
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<128ul, 32ul, (nvMolKit::dfs",
+   0.06995518099999289
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<128ul, 32ul>(nvMolKit::Mole",
+   0.04526146199999191
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<128ul, 32ul>(nvMolKit::MoleculesD",
+   0.028993133000018063
+  ],
+  [
+   "nvMolKit::(anonymous namespace)::intersectPatternSlicesKernel(unsigned int const*, unsigne",
+   0.020292071999991734
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<128ul, 32ul>(nvMolKit::Molec",
+   0.015612546999993725
+  ],
+  [
+   "void cub::CUB_200802_SM_700_750_800_860_890_900_1000_1030_1200::DeviceSelectSweepKernel<cu",
+   0.008564992999996525
+  ],
+  [
+   "void cub::CUB_200802_SM_700_750_800_860_890_900_1000_1030_1200::DeviceCompactInitKernel<cu",
+   0.0014478330000541203
+  ]
+ ]
+}

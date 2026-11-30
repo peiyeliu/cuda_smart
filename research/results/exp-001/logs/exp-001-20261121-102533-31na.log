@@ -1,0 +1,6 @@
+[jobrunner] job exp-001-20261121-102533-31na start 2026-11-21T18:25:33+00:00 gpus=[] cpus=2
+[jobrunner] code: be6baa3fc4464fa932d3a5040026ce17c99050a3 (uncommitted changes snapshotted, base 29c4de3567f3) run dir <job-runs>/exp-001-20261121-102533-31na
+[jobrunner] cmd: bash experiments/exp-001/run_r1r2_clean.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261121-102533-31na
+mode=R1 data=sub100k mols=100000 patterns=1155 procs=24
+[jobrunner] job exp-001-20261121-102533-31na exit code -15 at 2026-11-21T18:25:38+00:00

@@ -1,0 +1,28 @@
+{
+ "tag": "smoke_lib",
+ "n_mols": 20000,
+ "n_patterns": 1127,
+ "walls": [
+  2.812447065996821
+ ],
+ "median": 2.812447065996821,
+ "cv": null,
+ "build_s": 0.9651823043823242,
+ "stats": [
+  {
+   "n": 14,
+   "clk_med": 2141.0,
+   "clk_min": 525.0,
+   "temp_max": 47.1,
+   "power_med": 45.58,
+   "mem_max_mib": 12145.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 2.812447065996821,
+   "warmup": false
+  }
+ ]
+}

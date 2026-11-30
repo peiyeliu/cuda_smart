@@ -1,0 +1,19 @@
+inexact: 0 of 138
+## orig 1e3..1e6
+a0           budget 1e+03 warps  4 wall 1.12 kernel 0.79 esc 821 gpu-ans 0.998703 tail 0.27 cpu 4
+a0@128       budget 1e+06 warps  4 wall 0.97 kernel 0.94 esc 0 gpu-ans 0.998710 tail 0.00 cpu 10
+a0p          budget 1e+06 warps  4 wall 1.06 kernel 1.03 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+b2           budget 1e+06 warps  8 wall 0.45 kernel 0.39 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+b2g          budget 1e+06 warps 16 wall 0.49 kernel 0.46 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+b2nd         budget 1e+05 warps 16 wall 1.57 kernel 1.56 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+c2           budget 1e+05 warps  8 wall 0.42 kernel 0.36 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+d2           budget 1e+06 warps  8 wall 0.45 kernel 0.43 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+## ext 1e2..1e6
+a0           budget 3e+02 warps  4 wall 1.03 kernel 0.77 esc 5124 gpu-ans 0.998666 tail 0.24 cpu 5
+a0@128       budget 1e+06 warps  4 wall 0.97 kernel 0.94 esc 0 gpu-ans 0.998710 tail 0.00 cpu 10
+a0p          budget 1e+06 warps  4 wall 1.06 kernel 1.03 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+b2           budget 1e+06 warps  8 wall 0.45 kernel 0.39 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+b2g          budget 1e+06 warps 16 wall 0.49 kernel 0.46 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+b2nd         budget 1e+05 warps 16 wall 1.57 kernel 1.56 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+c2           budget 1e+05 warps  8 wall 0.42 kernel 0.36 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3
+d2           budget 1e+06 warps  8 wall 0.45 kernel 0.43 esc 0 gpu-ans 0.998710 tail 0.00 cpu 3

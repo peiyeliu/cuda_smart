@@ -1,0 +1,6 @@
+C    [A&#6]   RDKit=True  raw API=True  SubstructLibrary=False
+C    [A;#6]   RDKit=True  raw API=True  SubstructLibrary=False
+CCO  [A&#6]   RDKit=True  raw API=True  SubstructLibrary=False
+C    [#6]     RDKit=True  raw API=True  SubstructLibrary=True 
+C    [C]      RDKit=True  raw API=True  SubstructLibrary=True 
+C    [A]      RDKit=True  raw API=True  SubstructLibrary=True

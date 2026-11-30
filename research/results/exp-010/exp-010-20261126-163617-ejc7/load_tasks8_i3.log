@@ -1,0 +1,4 @@
+2026-11-26 16:50:00 |  16:50:00 up  4:40,  1 user,  load average: 4.20, 7.95, 12.23
+cuda_smart   job exp-010-20261126-163617-ejc7 [running] exit=- code=8fd2cc4d2f+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261126-163617-ejc7.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+

@@ -1,0 +1,4 @@
+C          [#35;C]   RDKit=False nvMolKit=True 
+CCO        [#7;C]    RDKit=False nvMolKit=True 
+c1ccccc1   [s;c]     RDKit=False nvMolKit=True 
+c1ccccc1   [#34&c]   RDKit=False nvMolKit=True

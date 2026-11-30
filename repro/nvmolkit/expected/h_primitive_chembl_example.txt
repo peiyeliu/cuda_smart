@@ -1,0 +1,8 @@
+molecule           SMARTS         RDKit  nvMolKit  atom0: GetNumImplicitHs / GetTotalNumHs()
+[CH](F)(Cl)Br      [C;h1]         True   False    0 / 1   <-- MISMATCH
+[C@H](F)(Cl)Br     [C;h1]         True   False    0 / 1   <-- MISMATCH
+C(F)(Cl)Br         [C;h1]         True   True     1 / 1   
+[CH](F)(Cl)Br      [C;H1]         True   True     0 / 1   
+[SeH2]             [Se;h2]        True   False    0 / 2   <-- MISMATCH
+[SeH2]             [Se;H2]        True   True     0 / 2   
+O=C[C@H](Br)CBr    [C;h1][Br]     True   False    0 / 0   <-- MISMATCH

@@ -1,0 +1,12 @@
+[jobrunner] job exp-005-20261122-185622-y6n6 start 2026-11-23T02:56:24+00:00 gpus=[0] cpus=4
+[jobrunner] code: 1f15bd8a35f7ea8d38ac562443f0a142f0684315 (uncommitted changes snapshotted, base 4dca80a928c3) run dir <job-runs>/exp-005-20261122-185622-y6n6
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-005/debug_er360.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-185622-y6n6
+GT hits for pattern 360: 337
+b2 300 n hits 336 missing vs GT (not escaped): [] extra: [] escaped: [25667, 35059, 91385, 99776] n_escapes_total 6
+b2 1000000 n hits 337 missing vs GT (not escaped): [] extra: [] escaped: [] n_escapes_total 0
+a0 1000 n hits 337 missing vs GT (not escaped): [] extra: [] escaped: [] n_escapes_total 0
+d2 1000 n hits 337 missing vs GT (not escaped): [] extra: [] escaped: [] n_escapes_total 0
+c2 300 n hits 336 missing vs GT (not escaped): [] extra: [] escaped: [25667, 35059, 91385, 99776] n_escapes_total 6
+c2 1000000 n hits 337 missing vs GT (not escaped): [] extra: [] escaped: [] n_escapes_total 0
+[jobrunner] job exp-005-20261122-185622-y6n6 exit code 0 at 2026-11-23T02:56:50+00:00

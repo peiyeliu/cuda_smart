@@ -1,0 +1,52 @@
+{
+ "env": {
+  "nvmolkit": "0.8.0",
+  "nvmolkit_path": "<conda>/envs/cs_nvmain/lib/python3.14/site-packages/nvmolkit/__init__.py",
+  "rdkit": "2026.03.6",
+  "python": "3.14.10"
+ },
+ "n_answered": 618,
+ "n_patterns": 619,
+ "rejected": {
+  "390": "SMARTS chirality query (@/@@) is not supported"
+ },
+ "configs": {
+  "raw_dfs_b4096": {
+   "n_mols": 114901,
+   "nv_hits": 6598871,
+   "gt_hits": 6594221,
+   "FP": 14900,
+   "FN": 10250,
+   "per_pattern": {
+    "83:FP": 3263,
+    "222:FP": 2590,
+    "431:FP": 2560,
+    "542:FP": 3263,
+    "615:FP": 3224,
+    "255:FN": 224,
+    "273:FN": 6864,
+    "312:FN": 2927,
+    "543:FN": 235
+   }
+  },
+  "lib_dfs_b4096": {
+   "n_mols": 114901,
+   "nv_hits": 6596808,
+   "gt_hits": 6594221,
+   "FP": 14900,
+   "FN": 12313,
+   "per_pattern": {
+    "83:FP": 3263,
+    "222:FP": 2590,
+    "431:FP": 2560,
+    "542:FP": 3263,
+    "615:FP": 3224,
+    "255:FN": 224,
+    "273:FN": 6864,
+    "312:FN": 2927,
+    "543:FN": 235,
+    "573:FN": 2063
+   }
+  }
+ }
+}

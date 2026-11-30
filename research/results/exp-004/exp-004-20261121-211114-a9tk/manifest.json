@@ -1,0 +1,48 @@
+{
+  "id": "exp-004-20261121-211114-a9tk",
+  "exp": "exp-004",
+  "owner": "<worker-1>",
+  "status": "queued",
+  "cmd": [
+    "nice",
+    "-n",
+    "10",
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-004/cpu_pipeline.py",
+    "--packed",
+    "data/chembl36/packed256",
+    "--label",
+    "full_F1",
+    "--reps",
+    "1+0",
+    "--arms",
+    "cpu-d2:16,cpu-c2:16,cpu-b2:16,cpu-d2-nofilter:16,cpu-a:16",
+    "--out",
+    "research/results/exp-004/cpu_F1",
+    "--tag",
+    "F1"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "gpus": 0,
+  "cpus": 22,
+  "gpu_share": false,
+  "mem_gb": 24.0,
+  "created": "2026-11-22T05:11:14+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-211114-a9tk.log",
+  "provenance": {
+    "commit": "b237cfe3c76bc97e1927dd07af69f8f63b32f8a6",
+    "base_commit": "3a7d892042a3530aa960a61bdc13b09bfeae153b",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-211114-a9tk",
+    "excluded_large_files": [],
+    "changes": "10 files changed, 502 insertions(+)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/exp-004-20261121-211006-wj9j/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261121-211006-wj9j.log"
+    ]
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-211114-a9tk   # or: jobrunner job checkout exp-004-20261121-211114-a9tk <dir>"
+}

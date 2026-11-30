@@ -1,0 +1,67 @@
+{
+  "id": "exp-003-20261121-162119-7ecb",
+  "exp": "exp-003",
+  "owner": "<worker-1>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "nice",
+    "-n",
+    "19",
+    "<conda>/envs/cuda_smart/bin/python",
+    "experiments/exp-002/validate_pack.py",
+    "--dir",
+    "data/chembl36/packed256",
+    "--procs",
+    "6",
+    "--json",
+    "research/results/exp-003/x1_validation_packed256.json"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-003-20261121-162119-7ecb",
+  "gpus": 0,
+  "cpus": 6,
+  "gpu_share": false,
+  "mem_gb": 10.0,
+  "gpu_ids": [],
+  "created": "2026-11-22T00:23:02+00:00",
+  "started": "2026-11-22T00:23:19+00:00",
+  "ended": "2026-11-22T00:38:10+00:00",
+  "log": "<repo>/research/results/exp-003/logs/exp-003-20261121-162119-7ecb.log",
+  "provenance": {
+    "commit": "b78f7a361fd8dfa691cb56d74c7adc9ba6d2c105",
+    "base_commit": "1d99705ff8c663ef4c2b00fc5f586915b249134c",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-003-20261121-162119-7ecb",
+    "excluded_large_files": [],
+    "changes": "22 files changed, 1339 insertions(+), 5 deletions(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "experiments/exp-002/validate_pack.py",
+      "experiments/exp-003/t_pipeline.py",
+      "paper/main.tex",
+      "research/results/exp-003/exp-003-20261121-161314-j0xt/manifest.json",
+      "research/results/exp-003/exp-003-20261121-161430-w1sd/manifest.json",
+      "research/results/exp-003/exp-003-20261121-161704-jnd3/manifest.json",
+      "research/results/exp-003/exp-003-20261121-161936-t9tc/manifest.json",
+      "research/results/exp-003/logs/exp-003-20261121-161314-j0xt.log",
+      "research/results/exp-003/logs/exp-003-20261121-161430-w1sd.log",
+      "research/results/exp-003/logs/exp-003-20261121-161704-jnd3.log",
+      "research/results/exp-003/logs/exp-003-20261121-161936-t9tc.log",
+      "research/results/exp-003/seed1_stats/e7_predicates.csv",
+      "research/results/exp-003/seed1_stats/e7_stats.json",
+      "research/results/exp-003/test_v2_40.json"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-003-20261121-162119-7ecb   # or: jobrunner job checkout exp-003-20261121-162119-7ecb <dir>"
+}

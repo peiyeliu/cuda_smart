@@ -1,0 +1,20 @@
+# CI (CPU only). GPU and baseline tests are skipped by marker (pyproject addopts: -m "not gpu and not slow and not baseline").
+# Not run on GitHub by the project (nothing was pushed); the same steps were run locally in a fresh conda env (release/RELEASE_CHECK.md).
+name: ci
+on: [push, pull_request]
+jobs:
+  cpu:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          environment-file: environment-cpu.yml
+          activate-environment: cuda-smarts-cpu
+          miniforge-version: latest
+      - name: Build and install (no CUDA)
+        shell: bash -el {0}
+        run: pip install . --no-deps --no-build-isolation -v
+      - name: CPU tests (against the installed package, not the source tree)
+        shell: bash -el {0}
+        run: python -m pytest tests/cpu -q -o pythonpath= -p no:cacheprovider

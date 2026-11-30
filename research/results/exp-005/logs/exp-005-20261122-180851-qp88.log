@@ -1,0 +1,7 @@
+[jobrunner] job exp-005-20261122-180851-qp88 start 2026-11-23T02:08:52+00:00 gpus=[] cpus=20
+[jobrunner] code: 25b97589fa1bf18562465da4fe1c2f8e03c31db5 (uncommitted changes snapshotted, base 6d29191205a3) run dir <job-runs>/exp-005-20261122-180851-qp88
+[jobrunner] cmd: nice -n 10 <conda>/envs/cuda_smart/bin/python experiments/exp-005/er_baseline.py --mode R3 --procs 20 --reps 1+0 --tag gt_R3 --save-gt data/er/gt/R3_er.npz
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-180851-qp88
+{"exp": "exp-005", "step": "E1", "mode": "R3", "procs": 20, "n_mols": 114901, "n_patterns": 619, "unparsable_patterns": 0, "wall_s": 14.763316864002263, "hits": 6597667, "repeat": 0, "warmup": true, "tag": "gt_R3", "commit": "25b97589fa1bf18562465da4fe1c2f8e03c31db5", "loadavg": 3.9443359375, "ts": 1795399748.5980675}
+[jobrunner] job exp-005-20261122-180851-qp88 exit code 0 at 2026-11-23T02:09:10+00:00
+[jobrunner] 1 file(s) written inside the run dir were moved to <repo>/research/results/exp-005/exp-005-20261122-180851-qp88/worktree-outputs

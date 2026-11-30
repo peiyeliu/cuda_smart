@@ -1,0 +1,14 @@
+[jobrunner] job exp-005-20261122-190241-4tit start 2026-11-23T03:24:36+00:00 gpus=[0] cpus=4
+[jobrunner] code: 4fc1df31573e7d015cfaa41d903c8e325e45f9fd (uncommitted changes snapshotted, base 5c65d4a06a30) run dir <job-runs>/exp-005-20261122-190241-4tit
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-005/er_nv_minimise.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-190241-4tit
+83 *-!:[a]:*:[a]-!:* -> Cn1cnc2c1c(=O)[nH]c(=O)n2C True
+222 *-!:[a]:*:*:[a]-!:* -> [CH]n1ccc(=O)[nH]c1=O True
+255 [C;D3;R;$([C]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=; -> [CH]1[CH]CO[C@H](Nc2ccccc2)[CH]1 True
+273 [c;X3;R;!$([c]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC= -> [CH](Nc1c2ccccc2[nH+]c2ccccc12)c1ccccc1 True
+312 [c;X3;R;$([c]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=; -> c1ccc(N2CCNCC2)[nH+]c1.c1ccccc1 True
+431 *-!:aaaa-!:* -> [CH]n1ccc(=O)[nH]c1=O True
+542 *-!:aaa-!:* -> Cn1cnc2c1c(=O)[nH]c(=O)n2C True
+543 [C;D3;R;$([C]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=; -> [CH]1[CH]CO[C@H](Nc2ccccc2)[CH]1 True
+615 *-!:aa-!:* -> Cn1nc2cnccn2c1=O.c1ccccc1.c1ccccc1 True
+[jobrunner] job exp-005-20261122-190241-4tit exit code 0 at 2026-11-23T03:24:51+00:00

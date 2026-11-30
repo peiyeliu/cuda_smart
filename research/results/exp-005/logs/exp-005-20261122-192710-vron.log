@@ -1,0 +1,32 @@
+[jobrunner] job exp-005-20261122-192710-vron start 2026-11-23T03:27:12+00:00 gpus=[] cpus=22
+[jobrunner] code: 269cb1395fb84ce25a8719578f3c698c2958d991 (uncommitted changes snapshotted, base 8267ed9c1a68) run dir <job-runs>/exp-005-20261122-192710-vron
+[jobrunner] cmd: bash experiments/exp-005/run_leaf_bound.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-192710-vron
+{"arm": "cpu-b2", "threads": 22, "repeat": 0, "total_wall_s": 2.101971672003856, "engine_s": 1.1666455329977907, "fallback_tail_s": 0.6612181020027492, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 0, "total_wall_s": 3.6765074290015036, "engine_s": 2.784718963011983, "fallback_tail_s": 0.647059430993977, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 0, "total_wall_s": 10.602161361995968, "engine_s": 9.740053311019437, "fallback_tail_s": 0.627953671006253, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 1, "total_wall_s": 3.4111180619947845, "engine_s": 2.592582456985838, "fallback_tail_s": 0.5963873729924671, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 1, "total_wall_s": 10.32389876700472, "engine_s": 9.505358216993045, "fallback_tail_s": 0.5856907289999072, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 1, "total_wall_s": 1.9548837229958735, "engine_s": 1.121502676003729, "fallback_tail_s": 0.6112668340065284, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 2, "total_wall_s": 11.217618730996037, "engine_s": 10.372805002029054, "fallback_tail_s": 0.5755133839993505, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 2, "total_wall_s": 1.9494102110038511, "engine_s": 1.1760086649883306, "fallback_tail_s": 0.5303568090021145, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 2, "total_wall_s": 3.6106102299963823, "engine_s": 2.7744625649938826, "fallback_tail_s": 0.5715194139920641, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 3, "total_wall_s": 2.0669739049917553, "engine_s": 1.2124009630060755, "fallback_tail_s": 0.5866274489962962, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 3, "total_wall_s": 3.6438867400138406, "engine_s": 2.8013013349846005, "fallback_tail_s": 0.58092750000651, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 3, "total_wall_s": 11.097790211002575, "engine_s": 10.300459025995224, "fallback_tail_s": 0.5280675760004669, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 4, "total_wall_s": 3.7007344419980654, "engine_s": 2.8574581559514627, "fallback_tail_s": 0.5703314709971892, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 4, "total_wall_s": 11.03176577600243, "engine_s": 10.18600309699832, "fallback_tail_s": 0.5835845349938609, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 4, "total_wall_s": 1.9625345249951351, "engine_s": 1.1870022989896825, "fallback_tail_s": 0.5270837040006882, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 5, "total_wall_s": 11.196257023999351, "engine_s": 10.37066357198637, "fallback_tail_s": 0.5563618250016589, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 5, "total_wall_s": 2.0240405310032656, "engine_s": 1.1939561910112388, "fallback_tail_s": 0.5580892849975498, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 5, "total_wall_s": 3.6640085189865204, "engine_s": 2.8429965429822914, "fallback_tail_s": 0.5552991629956523, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 0, "total_wall_s": 35.15943056999822, "engine_s": 21.43667889801145, "fallback_tail_s": 5.595612585006165, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 0, "total_wall_s": 70.89236305799568, "engine_s": 56.904005497010075, "fallback_tail_s": 5.65955451199261, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 0, "total_wall_s": 219.63238756600185, "engine_s": 206.1554679369583, "fallback_tail_s": 5.559570208002697, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 1, "total_wall_s": 70.38422406101017, "engine_s": 56.92817165600718, "fallback_tail_s": 5.665144347003661, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 1, "total_wall_s": 219.79813874300453, "engine_s": 206.21250048094953, "fallback_tail_s": 5.658946638999623, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 1, "total_wall_s": 34.8576790720108, "engine_s": 21.110569397031213, "fallback_tail_s": 5.659752406005282, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup-leaf", "threads": 22, "repeat": 2, "total_wall_s": 220.58546422299696, "engine_s": 206.71252108005865, "fallback_tail_s": 5.5982584779994795, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 2, "total_wall_s": 33.90641741199943, "engine_s": 20.9741266000201, "fallback_tail_s": 5.63666306999221, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 2, "total_wall_s": 70.8584672230063, "engine_s": 56.89983445497637, "fallback_tail_s": 5.581070390006062, "n_escape_pairs": 0}
+[jobrunner] job exp-005-20261122-192710-vron exit code 0 at 2026-11-23T03:45:36+00:00

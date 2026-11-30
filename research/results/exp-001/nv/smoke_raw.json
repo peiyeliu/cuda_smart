@@ -1,0 +1,43 @@
+{
+ "tag": "smoke_raw",
+ "n_mols": 2000,
+ "n_patterns": 1127,
+ "walls": [
+  2.6171701139974175
+ ],
+ "median": 2.6171701139974175,
+ "cv": null,
+ "build_s": null,
+ "stats": [
+  {
+   "n": 12,
+   "clk_med": 225.0,
+   "clk_min": 180.0,
+   "temp_max": 51.9,
+   "power_med": 19.95,
+   "mem_max_mib": 4539.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 2.654775323004287,
+   "warmup": true
+  },
+  {
+   "n": 13,
+   "clk_med": 225.0,
+   "clk_min": 180.0,
+   "temp_max": 47.4,
+   "power_med": 22.95,
+   "mem_max_mib": 4539.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 2.6171701139974175,
+   "warmup": false
+  }
+ ]
+}

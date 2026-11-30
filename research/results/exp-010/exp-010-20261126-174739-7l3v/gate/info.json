@@ -1,0 +1,354 @@
+{
+ "w1a": {
+  "rule_sets": null,
+  "patterns": 2458,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {
+   "1395": "bond stereo",
+   "1529": "bond stereo"
+  },
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 2458,
+    "rdkit_patterns": 28,
+    "sub_catalogs": 3,
+    "compile_s": 4.648603655001352,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818,
+     1395,
+     1527,
+     1529
+    ]
+   },
+   "CE-d2": {
+    "backend": "cpu",
+    "patterns": 2458,
+    "rdkit_patterns": 28,
+    "sub_catalogs": 0,
+    "compile_s": 3.8640634500006854,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818,
+     1395,
+     1527,
+     1529
+    ]
+   },
+   "CE-c2": {
+    "backend": "cpu",
+    "patterns": 2458,
+    "rdkit_patterns": 28,
+    "sub_catalogs": 0,
+    "compile_s": 3.744832739997946,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818,
+     1395,
+     1527,
+     1529
+    ]
+   }
+  },
+  "default_vs_batched": {
+   "n": 300,
+   "differences": 0
+  }
+ },
+ "w1b": {
+  "rule_sets": [
+   "BMS",
+   "Dundee",
+   "Glaxo",
+   "Inpharmatica",
+   "LINT",
+   "MLSMR",
+   "PAINS",
+   "SureChEMBL"
+  ],
+  "patterns": 1251,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 1251,
+    "rdkit_patterns": 25,
+    "sub_catalogs": 1,
+    "compile_s": 2.696409488999052,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818
+    ]
+   },
+   "CE-d2": {
+    "backend": "cpu",
+    "patterns": 1251,
+    "rdkit_patterns": 25,
+    "sub_catalogs": 0,
+    "compile_s": 2.7065136109995365,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818
+    ]
+   },
+   "CE-c2": {
+    "backend": "cpu",
+    "patterns": 1251,
+    "rdkit_patterns": 25,
+    "sub_catalogs": 0,
+    "compile_s": 2.842075438999018,
+    "rdkit_pattern_ids": [
+     535,
+     607,
+     645,
+     653,
+     660,
+     663,
+     668,
+     671,
+     673,
+     678,
+     684,
+     696,
+     726,
+     741,
+     749,
+     753,
+     755,
+     756,
+     759,
+     788,
+     790,
+     802,
+     813,
+     817,
+     818
+    ]
+   }
+  }
+ },
+ "w1b_default": {
+  "rule_sets": [
+   "Inpharmatica"
+  ],
+  "patterns": 91,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 91,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.0672706580007798,
+    "rdkit_pattern_ids": []
+   },
+   "CE-d2": {
+    "backend": "cpu",
+    "patterns": 91,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 0,
+    "compile_s": 0.032609491998300655,
+    "rdkit_pattern_ids": []
+   },
+   "CE-c2": {
+    "backend": "cpu",
+    "patterns": 91,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 0,
+    "compile_s": 0.031004219999886118,
+    "rdkit_pattern_ids": []
+   }
+  }
+ },
+ "w2": {
+  "rule_sets": null,
+  "patterns": 4860,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 4860,
+    "rdkit_patterns": 2,
+    "sub_catalogs": 4,
+    "compile_s": 13.357250695000403,
+    "rdkit_pattern_ids": [
+     1715,
+     1880
+    ]
+   },
+   "CE-d2": {
+    "backend": "cpu",
+    "patterns": 4860,
+    "rdkit_patterns": 2,
+    "sub_catalogs": 0,
+    "compile_s": 10.23281742999825,
+    "rdkit_pattern_ids": [
+     1715,
+     1880
+    ]
+   },
+   "CE-c2": {
+    "backend": "cpu",
+    "patterns": 4860,
+    "rdkit_patterns": 2,
+    "sub_catalogs": 0,
+    "compile_s": 10.381466930997703,
+    "rdkit_pattern_ids": [
+     1715,
+     1880
+    ]
+   }
+  }
+ },
+ "nc": {
+  "rule_sets": null,
+  "patterns": 85,
+  "rdkit": "2026.03.6",
+  "compiler_rejected": {},
+  "arms": {
+   "G": {
+    "backend": "cuda",
+    "patterns": 85,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 1,
+    "compile_s": 0.06620268199912971,
+    "rdkit_pattern_ids": []
+   },
+   "CE-d2": {
+    "backend": "cpu",
+    "patterns": 85,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 0,
+    "compile_s": 0.0327857740012405,
+    "rdkit_pattern_ids": []
+   },
+   "CE-c2": {
+    "backend": "cpu",
+    "patterns": 85,
+    "rdkit_patterns": 0,
+    "sub_catalogs": 0,
+    "compile_s": 0.03208218099825899,
+    "rdkit_pattern_ids": []
+   }
+  }
+ }
+}

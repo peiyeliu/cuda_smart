@@ -1,0 +1,80 @@
+
+NOTICE: Existing SQLite export found: <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite
+        It is assumed file was previously exported from: <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [<repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/nvtx_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Style,Range
+16.9,42696278949,2228,19163500.4,15174753.5,1000833,241977699,17365873.3,PushPop,:SubstructLibrary GPU search
+13.5,34212582650,2228,15355737.3,13028492.5,975043,241216906,14048681.8,PushPop,:getSubstructMatches T=99411 Q=1 batch=2048 prep=1 workers=1 gpus=1
+11.6,29381425050,2228,13187354.2,10833774.0,786596,194440753,12478989.7,PushPop,:runPipelinedHasSubstructMatch
+11.3,28457503864,2228,12772667.8,10469384.5,639910,190625483,12189747.2,PushPop,:GPU0 coordinator (pipeline)
+9.3,23482610521,2228,10539771.3,8298088.0,345923,189627566,11212248.7,PushPop,:runnerWorkerPipeline 0 GPU0
+7.1,17829281236,2228,8002370.4,5228052.5,249772,189935827,10948370.5,PushPop,:CPU: Preprocess micro-batches
+6.8,17137602315,2228,7691922.0,4934777.0,129421,189346009,10917723.4,PushPop,:Preprocess thread 0
+4.6,11519982644,2254,5110906.2,2483079.5,12815,105248004,7741708.7,PushPop,:SubstructLibrary RDKit matching
+4.5,11247546177,2228,5048270.3,2170166.0,153104,73595186,7210513.3,PushPop,:CPU: Join GPU coordinators (pipeline)
+2.4,6144998668,45766,134270.0,76986.5,617,23688312,454720.3,PushPop,:Wait for D2H copy
+2.4,6016742889,45766,131467.5,73990.0,15415,55146415,545602.4,PushPop,:GPU launch prepared batch
+1.9,4765890075,45766,104136.0,55013.0,10062,55125830,537600.5,PushPop,:uploadAndLaunchMiniBatch
+1.2,3126043257,2254,1386887.0,537990.0,119438,38156784,2774587.5,PushPop,:SubstructLibrary fingerprint screen
+1.1,2798076189,17640,158621.1,91598.0,33145,41316527,454856.1,PushPop,:Multi-stream recursive pipeline
+0.8,1941455772,28126,69027.1,26439.0,9778,55125278,580836.8,PushPop,:Non-recursive path
+0.6,1561140512,17640,88500.0,47947.5,11412,17636936,283348.4,PushPop,:launchRecursivePaintKernels (recursiveStream)
+0.6,1551254384,17640,87939.6,47548.5,11247,17636037,283244.8,PushPop,:launchRecursivePaintKernels
+0.5,1372891812,17640,77828.3,40744.5,9241,17629228,279077.9,PushPop,:Process recursive depth level 0
+0.5,1204681248,45766,26322.6,12169.0,4760,2373614,44900.0,PushPop,:initiateCountsOnlyCopyToHost
+0.5,1140342977,2228,511823.6,141432.5,33536,33525283,1478015.6,PushPop,:Copy queries to device
+0.2,596563383,18620,32038.8,14737.5,5445,17606876,258182.8,PushPop,:Process sub-batch 0
+0.2,457073919,8,57134239.9,57162018.5,57008490,57188529,70448.9,PushPop,:Preprocess direct write
+0.2,435786250,17640,24704.4,15530.5,851,923722,30673.2,PushPop,:Match depth-2 pairs (postRecursionStream)
+0.2,407696485,17640,23112.0,14286.0,68,922423,29729.3,PushPop,:launchLabelAndMatch depth=2
+0.2,380147663,45766,8306.3,177.0,70,55041023,435365.7,PushPop,:MiniBatchResultsDevice::allocateMiniBatch
+0.1,258669658,14602,17714.7,8399.0,5539,695932,26504.3,PushPop,:Process sub-batch 1
+0.1,248564852,45766,5431.2,3950.0,355,527337,10096.7,PushPop,:prepareRecursiveMiniBatchOnCPU
+0.1,215475600,17640,12215.2,7610.0,3976,561383,20259.1,PushPop,:prepareMiniBatchOnCPU
+0.1,206513319,45766,4512.4,3432.0,131,526288,8656.5,PushPop,:CPU: precomputePipelineSchedule
+0.1,176569385,45766,3858.1,2743.0,412,506251,7616.7,PushPop,:Accumulate mini-batch
+0.1,153620904,45766,3356.7,2405.0,228,311180,6122.9,PushPop,:accumulateMiniBatchResultsBoolean
+0.1,150585671,17640,8536.6,3131.0,1573,682279,19557.4,PushPop,:Process recursive depth level 1
+0.1,141159204,2228,63356.9,45017.5,27603,616352,56916.3,PushPop,:CPU: Launch GPU coordinators (pipeline)
+0.1,139255186,2228,62502.3,2322.5,1254,41611935,888193.3,PushPop,:Build LeafSubpatterns
+0.0,122548073,7350,16673.2,8232.0,5431,537350,23033.6,PushPop,:Process sub-batch 2
+0.0,118931832,1,118931832.0,118931832.0,118931832,118931832,0.0,PushPop,:buildTargetBatchParallelInto
+0.0,107277739,2254,47594.4,19133.0,9831,566435,66091.0,PushPop,CCCL:cub::DeviceSelect::If
+0.0,96576706,2228,43346.8,216.0,94,38792189,825169.8,PushPop,:LeafSubpatterns::syncToDevice
+0.0,86687528,5390,16083.0,8192.0,5438,524750,19575.8,PushPop,:Process sub-batch 3
+0.0,68644232,1,68644232.0,68644232.0,68644232,68644232,0.0,PushPop,:mergeBatch
+0.0,65300844,4116,15865.1,8084.0,5407,550294,18859.5,PushPop,:Process sub-batch 4
+0.0,54123005,3332,16243.4,8129.5,5477,293057,18867.1,PushPop,:Process sub-batch 5
+0.0,39140463,2228,17567.5,908.5,453,2818215,72815.6,PushPop,:LeafSubpatterns::buildAllPatterns
+0.0,38411532,2228,17240.4,13362.5,4030,409756,19598.5,PushPop,:Build host query data structures
+0.0,37903529,36260,1045.3,771.0,479,432908,4112.0,PushPop,:Wait: postRecursionStream waits for depth event
+0.0,37027324,3374,10974.3,8847.5,336,406153,16853.2,PushPop,:addQueryToBatch
+0.0,36686785,2228,16466.2,12781.0,3760,408482,19283.6,PushPop,:buildQueryBatchParallel
+0.0,35640119,17640,2020.4,1338.0,524,310247,5258.4,PushPop,:Wait: recursiveStream waits for alloc
+0.0,34931426,17640,1980.2,1328.0,789,434192,7635.2,PushPop,:Match depth-1 pairs (postRecursionStream)
+0.0,27585620,1568,17592.9,8305.5,5462,261164,21306.6,PushPop,:Process sub-batch 6
+0.0,23443818,980,23922.3,15354.0,9024,295565,28881.8,PushPop,:Match depth-3 pairs (postRecursionStream)
+0.0,21578843,980,22019.2,14264.0,8239,281431,25912.3,PushPop,:launchLabelAndMatch depth=3
+0.0,15088751,17640,855.4,548.0,221,333202,5375.8,PushPop,:Match depth-0 pairs (executorStream)
+0.0,13793103,784,17593.2,8388.5,5551,206268,19441.4,PushPop,:Process sub-batch 7
+0.0,5808543,980,5927.1,2910.0,1633,203317,13834.7,PushPop,:Process recursive depth level 2
+0.0,5154792,17640,292.2,172.0,70,288916,3802.7,PushPop,:launchLabelAndMatch depth=0
+0.0,3829474,17640,217.1,123.0,67,264919,2407.0,PushPop,:launchLabelAndMatch depth=1
+0.0,3552022,196,18122.6,7537.0,5530,514633,44061.2,PushPop,:Process sub-batch 20
+0.0,2942187,196,15011.2,7517.0,5507,306869,25129.1,PushPop,:Process sub-batch 19
+0.0,2836696,196,14472.9,7578.5,5497,139475,17076.8,PushPop,:Process sub-batch 17
+0.0,2791057,196,14240.1,7691.5,5494,150013,17815.6,PushPop,:Process sub-batch 9
+0.0,2771608,196,14140.9,7560.5,5442,197507,18678.7,PushPop,:Process sub-batch 16
+0.0,2745275,196,14006.5,7556.0,5502,176701,17520.2,PushPop,:Process sub-batch 10
+0.0,2728510,196,13921.0,7559.5,5583,229180,20946.0,PushPop,:Process sub-batch 18
+0.0,2723200,196,13893.9,7718.5,5562,200427,18553.5,PushPop,:Process sub-batch 11
+0.0,2708307,196,13817.9,7560.0,5420,109262,16070.6,PushPop,:Process sub-batch 15
+0.0,2669674,196,13620.8,7610.0,5522,88628,13719.2,PushPop,:Process sub-batch 14
+0.0,2635466,196,13446.3,7664.5,5518,157411,15096.9,PushPop,:Process sub-batch 13
+0.0,2606189,196,13296.9,7577.0,5540,118207,14606.7,PushPop,:Process sub-batch 12
+0.0,2443432,196,12466.5,7668.5,5552,75472,11091.5,PushPop,:Process sub-batch 8
+0.0,974671,2228,437.5,331.0,168,20762,783.5,PushPop,:Prepare search context
+0.0,864647,2228,388.1,271.0,135,35860,1286.5,PushPop,:Build device query data structures
+

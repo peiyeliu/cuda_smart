@@ -1,0 +1,6 @@
+downloading https://raw.githubusercontent.com/antonio-decaro/SIGMo/b470d3c0c79c8f5f6e9f88284ea5cbdfba435643/data/query.smarts
+downloading https://raw.githubusercontent.com/antonio-decaro/SIGMo/b470d3c0c79c8f5f6e9f88284ea5cbdfba435643/data/data.smarts
+molecules 114901, patterns 619 (compiled 616, via RDKit 3); K=347 predicate bits, R=174 environments; parse+compile 7.6 s
+cpu-d2: engine 0.47 s (24 threads), RDKit fallback 6.40 s (0 escaped pairs, 3 unsupported patterns); total hits 6597667
+RDKit ground truth: 17.6 s (24 processes); hits 6597667
+FP 0  FN 0  | expected hits 6597667: OK

@@ -1,0 +1,893 @@
+{
+ "env": {
+  "nvmolkit": "0.7.0",
+  "nvmolkit_path": "<conda>/envs/cuda_smart/lib/python3.14/site-packages/nvmolkit/__init__.py",
+  "rdkit": "2026.03.6",
+  "python": "3.14.10"
+ },
+ "tally": {
+  "original:disagree": 44,
+  "minimal:disagree": 27,
+  "minimal:agree": 17
+ },
+ "cases": [
+  {
+   "batch": 49,
+   "pid": 49563,
+   "kind": "original",
+   "smarts": "[#35;C]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 49,
+   "pid": 49563,
+   "kind": "minimal",
+   "smarts": "[#35;C]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 20,
+   "pid": 20735,
+   "kind": "original",
+   "smarts": "[#7;h2&C]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 20,
+   "pid": 20735,
+   "kind": "minimal",
+   "smarts": "[#7;C]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 49,
+   "pid": 49439,
+   "kind": "original",
+   "smarts": "[*&P&O]:,-[*]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 49,
+   "pid": 49439,
+   "kind": "minimal",
+   "smarts": "[*&P&O]:,-[*]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 11,
+   "pid": 11428,
+   "kind": "original",
+   "smarts": "[N;C]-;!@[x0;H0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 11,
+   "pid": 11428,
+   "kind": "minimal",
+   "smarts": "[N;C]-;!@[x0;H0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 26,
+   "pid": 26192,
+   "kind": "original",
+   "smarts": "[#34&c]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 26,
+   "pid": 26192,
+   "kind": "minimal",
+   "smarts": "[#34&c]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 97,
+   "pid": 97480,
+   "kind": "original",
+   "smarts": "[a;s;c]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 97,
+   "pid": 97480,
+   "kind": "minimal",
+   "smarts": "[s;c]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 90,
+   "pid": 90251,
+   "kind": "original",
+   "smarts": "[Sic;H]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 90,
+   "pid": 90251,
+   "kind": "minimal",
+   "smarts": "[Sic]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 34,
+   "pid": 34855,
+   "kind": "original",
+   "smarts": "[!H0]!@[n;c]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 34,
+   "pid": 34855,
+   "kind": "minimal",
+   "smarts": "[!H0]!@[n;c]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 98,
+   "pid": 98775,
+   "kind": "original",
+   "smarts": "[D513,R1]=[!D0,v]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 98,
+   "pid": 98775,
+   "kind": "minimal",
+   "smarts": "[D513,R1]=[!D0,v]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 3,
+   "pid": 3216,
+   "kind": "original",
+   "smarts": "[H1;h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 3,
+   "pid": 3216,
+   "kind": "minimal",
+   "smarts": "[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 10,
+   "pid": 10725,
+   "kind": "original",
+   "smarts": "[H1&!h]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 10,
+   "pid": 10725,
+   "kind": "minimal",
+   "smarts": "[!h]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 13,
+   "pid": 13238,
+   "kind": "original",
+   "smarts": "[!h&H1]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 13,
+   "pid": 13238,
+   "kind": "minimal",
+   "smarts": "[!h]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 25,
+   "pid": 25288,
+   "kind": "original",
+   "smarts": "[H!h]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 25,
+   "pid": 25288,
+   "kind": "minimal",
+   "smarts": "[H!h]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 25,
+   "pid": 25990,
+   "kind": "original",
+   "smarts": "[h,H1;h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 25,
+   "pid": 25990,
+   "kind": "minimal",
+   "smarts": "[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 26,
+   "pid": 26574,
+   "kind": "original",
+   "smarts": "[H&!h]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 26,
+   "pid": 26574,
+   "kind": "minimal",
+   "smarts": "[!h]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 36,
+   "pid": 36563,
+   "kind": "original",
+   "smarts": "[h0;H1&!h2]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 36,
+   "pid": 36563,
+   "kind": "minimal",
+   "smarts": "[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 42,
+   "pid": 42543,
+   "kind": "original",
+   "smarts": "[H&h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 42,
+   "pid": 42543,
+   "kind": "minimal",
+   "smarts": "[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 57,
+   "pid": 57968,
+   "kind": "original",
+   "smarts": "[h0;H]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 57,
+   "pid": 57968,
+   "kind": "minimal",
+   "smarts": "[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 90,
+   "pid": 90896,
+   "kind": "original",
+   "smarts": "[H1&h0;!$([h2])]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 90,
+   "pid": 90896,
+   "kind": "minimal",
+   "smarts": "[H1&h0;!$([h2])]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 92,
+   "pid": 92729,
+   "kind": "original",
+   "smarts": "[h0;H&H1]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 92,
+   "pid": 92729,
+   "kind": "minimal",
+   "smarts": "[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 97,
+   "pid": 97390,
+   "kind": "original",
+   "smarts": "[!H]=[hh2]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 97,
+   "pid": 97390,
+   "kind": "minimal",
+   "smarts": "[!H]=[hh2]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 54,
+   "pid": 54395,
+   "kind": "original",
+   "smarts": "[r8;h1]~[H1,z6!D0]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 54,
+   "pid": 54395,
+   "kind": "minimal",
+   "smarts": "[r8;h1]~[H1,z6!D0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 63,
+   "pid": 63179,
+   "kind": "original",
+   "smarts": "[h&!$([!v0&18H](#[!a;!$([*&-2](:[R6]~[r8])=;@[F;h0&!H1])]=,#[X6;h1&H2])-;!@[h1,h0])]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 63,
+   "pid": 63179,
+   "kind": "minimal",
+   "smarts": "[h&!$([!v0&18H](#[!a;!$([*&-2](:[R6]~[r8])=;@[F;h0&!H1])]=,#[X6;h1&H2])-;!@[h1,h0])]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 0,
+   "pid": 273,
+   "kind": "original",
+   "smarts": "N(!@n)-,=[h]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 0,
+   "pid": 273,
+   "kind": "minimal",
+   "smarts": "N(!@n)-,=[h]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 4,
+   "pid": 4032,
+   "kind": "original",
+   "smarts": "a-;@[h1&!R6](@[#7])~O",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 4,
+   "pid": 4032,
+   "kind": "minimal",
+   "smarts": "a-;@[h1&!R6](@[#7])~O",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 7,
+   "pid": 7137,
+   "kind": "original",
+   "smarts": "[H3&*]-,=[h&$([r])]-C",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 7,
+   "pid": 7137,
+   "kind": "minimal",
+   "smarts": "[H3&*]-,=[h&$([r])]-C",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 91,
+   "pid": 91183,
+   "kind": "original",
+   "smarts": "[!h,x6]-[!H3;!+0&h]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 91,
+   "pid": 91183,
+   "kind": "minimal",
+   "smarts": "[!h,x6]-[!H3;!+0&h]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 17,
+   "pid": 17398,
+   "kind": "original",
+   "smarts": "[D&h3]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 17,
+   "pid": 17398,
+   "kind": "minimal",
+   "smarts": "[h3]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 64,
+   "pid": 64566,
+   "kind": "original",
+   "smarts": "[H3&!h0!a]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 64,
+   "pid": 64566,
+   "kind": "minimal",
+   "smarts": "[!h0!a]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 30,
+   "pid": 30842,
+   "kind": "original",
+   "smarts": "[r6&h1]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 30,
+   "pid": 30842,
+   "kind": "minimal",
+   "smarts": "[r6&h1]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 26,
+   "pid": 26817,
+   "kind": "original",
+   "smarts": "[#5,a](-[h2]):c",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 26,
+   "pid": 26817,
+   "kind": "minimal",
+   "smarts": "[#5,a](-[h2]):c",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 56,
+   "pid": 56290,
+   "kind": "original",
+   "smarts": "[a,h2&!X]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 56,
+   "pid": 56290,
+   "kind": "minimal",
+   "smarts": "[h2]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 1,
+   "pid": 1307,
+   "kind": "original",
+   "smarts": "[+1h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 1,
+   "pid": 1307,
+   "kind": "minimal",
+   "smarts": "[+1h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 27,
+   "pid": 27821,
+   "kind": "original",
+   "smarts": "S:,-[h1]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 27,
+   "pid": 27821,
+   "kind": "minimal",
+   "smarts": "S:,-[h1]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 82,
+   "pid": 82511,
+   "kind": "original",
+   "smarts": "*!@[h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 82,
+   "pid": 82511,
+   "kind": "minimal",
+   "smarts": "*!@[h0]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 63,
+   "pid": 63430,
+   "kind": "original",
+   "smarts": "[^3;h1,!h2]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 63,
+   "pid": 63430,
+   "kind": "minimal",
+   "smarts": "[!h2]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 50,
+   "pid": 50915,
+   "kind": "original",
+   "smarts": "[!h]([h1,A2H])!@[x0,H4;#35]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 50,
+   "pid": 50915,
+   "kind": "minimal",
+   "smarts": "[!h]([h1,A2H])!@[x0,H4;#35]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 67,
+   "pid": 67013,
+   "kind": "original",
+   "smarts": "[a&h]~[#7]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 67,
+   "pid": 67013,
+   "kind": "minimal",
+   "smarts": "[a&h]~[#7]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 60,
+   "pid": 60419,
+   "kind": "original",
+   "smarts": "[h1]:,-[v&!H3&!n]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 60,
+   "pid": 60419,
+   "kind": "minimal",
+   "smarts": "[h1]:,-[v&!H3&!n]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 73,
+   "pid": 73041,
+   "kind": "original",
+   "smarts": "COS(=O)O[*h;H1]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 73,
+   "pid": 73041,
+   "kind": "minimal",
+   "smarts": "COS(=O)O[*h;H1]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 85,
+   "pid": 85413,
+   "kind": "original",
+   "smarts": "[H&h;a]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 85,
+   "pid": 85413,
+   "kind": "minimal",
+   "smarts": "[h;a]",
+   "nv": false,
+   "rdkit": true,
+   "status": "disagree"
+  },
+  {
+   "batch": 50,
+   "pid": 50403,
+   "kind": "original",
+   "smarts": "[!o!H3](-[h2]-;!@[!R6,!h3;h0])(!:*)=[D]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 50,
+   "pid": 50403,
+   "kind": "minimal",
+   "smarts": "[!o!H3](-[h2]-;!@[!R6,!h3;h0])(!:*)=[D]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 93,
+   "pid": 93879,
+   "kind": "original",
+   "smarts": "[h0]-[x6,h]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 93,
+   "pid": 93879,
+   "kind": "minimal",
+   "smarts": "[h0]-[x6,h]",
+   "nv": false,
+   "rdkit": false,
+   "status": "agree"
+  },
+  {
+   "batch": 81,
+   "pid": 81946,
+   "kind": "original",
+   "smarts": "S!:[!H;h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  },
+  {
+   "batch": 81,
+   "pid": 81946,
+   "kind": "minimal",
+   "smarts": "S!:[!H;h0]",
+   "nv": true,
+   "rdkit": false,
+   "status": "disagree"
+  }
+ ],
+ "scripts": [
+  {
+   "script": "research/results/exp-004/upstream/fuzz/repro_A_element_conjunction.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nC          [#35;C]   RDKit=False nvMolKit=True \nCCO        [#7;C]    RDKit=False nvMolKit=True \nc1ccccc1   [s;c]     RDKit=False nvMolKit=True \nc1ccccc1   [#34&c]   RDKit=False nvMolKit=True \n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-004/upstream/fuzz/repro_B_h_primitive_bracket_hydrogens.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\n[CH](F)(Cl)Br    [C;h1]    RDKit=True  nvMolKit=False <-- MISMATCH\n[15OH2]          [h2]      RDKit=True  nvMolKit=False <-- MISMATCH\n[15OH2]          [h0]      RDKit=False nvMolKit=True  <-- MISMATCH\n[15OH2]          [!h]      RDKit=False nvMolKit=True  <-- MISMATCH\n[11CH3]O         [h3]      RDKit=True  nvMolKit=False <-- MISMATCH\n[11CH3]O         [h0]      RDKit=False nvMolKit=True  <-- MISMATCH\nC(F)(Cl)Br       [C;h1]    RDKit=True  nvMolKit=True  \n[CH](F)(Cl)Br    [C;H1]    RDKit=True  nvMolKit=True  \n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-004/upstream/fuzz/repro_C_numeric_wraparound.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nCCO       [D257]   RDKit=False nvMolKit=True \nCCO       [D258]   RDKit=False nvMolKit=True \nCCO       [D513]   RDKit=False nvMolKit=True \nCCO       [D256]   RDKit=False nvMolKit=False\nc1ccccc1  [R257]   RDKit=False nvMolKit=True \nCCO       [H257]   RDKit=False nvMolKit=True \n[Na+]     [+257]   RDKit=False nvMolKit=True \nCCO       [#262]   RDKit=False nvMolKit=True \n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-004/upstream/fuzz/repro_D_library_prescreen.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nC    [A&#6]   RDKit=True  raw API=True  SubstructLibrary=False\nC    [A;#6]   RDKit=True  raw API=True  SubstructLibrary=False\nCCO  [A&#6]   RDKit=True  raw API=True  SubstructLibrary=False\nC    [#6]     RDKit=True  raw API=True  SubstructLibrary=True \nC    [C]      RDKit=True  raw API=True  SubstructLibrary=True \nC    [A]      RDKit=True  raw API=True  SubstructLibrary=True \n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-004/upstream/repro_h_primitive.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nmolecule           SMARTS         RDKit  nvMolKit  atom0: GetNumImplicitHs / GetTotalNumHs()\n[CH](F)(Cl)Br      [C;h1]         True   False    0 / 1   <-- MISMATCH\n[C@H](F)(Cl)Br     [C;h1]         True   False    0 / 1   <-- MISMATCH\nC(F)(Cl)Br         [C;h1]         True   True     1 / 1   \n[CH](F)(Cl)Br      [C;H1]         True   True     0 / 1   \n[SeH2]             [Se;h2]        True   False    0 / 2   <-- MISMATCH\n[SeH2]             [Se;H2]        True   True     0 / 2   \nO=C[C@H](Br)CBr    [C;h1][Br]     True   False    0 / 0   <-- MISMATCH\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_083.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: False\nnvMolKit hasSubstructMatch (raw API): True\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_222.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: False\nnvMolKit hasSubstructMatch (raw API): True\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_255.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: True\nnvMolKit hasSubstructMatch (raw API): False\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_273.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: True\nnvMolKit hasSubstructMatch (raw API): False\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_312.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: True\nnvMolKit hasSubstructMatch (raw API): False\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_431.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: False\nnvMolKit hasSubstructMatch (raw API): True\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_542.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: False\nnvMolKit hasSubstructMatch (raw API): True\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_543.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: True\nnvMolKit hasSubstructMatch (raw API): False\n",
+   "stderr": ""
+  },
+  {
+   "script": "research/results/exp-005/upstream/er_repro_615.py",
+   "rc": 0,
+   "stdout": "rdkit 2026.03.6 nvmolkit 0.7.0\nRDKit HasSubstructMatch: False\nnvMolKit hasSubstructMatch (raw API): True\n",
+   "stderr": ""
+  }
+ ]
+}

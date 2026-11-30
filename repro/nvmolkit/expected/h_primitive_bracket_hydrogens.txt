@@ -1,0 +1,8 @@
+[CH](F)(Cl)Br    [C;h1]    RDKit=True  nvMolKit=False <-- MISMATCH
+[15OH2]          [h2]      RDKit=True  nvMolKit=False <-- MISMATCH
+[15OH2]          [h0]      RDKit=False nvMolKit=True  <-- MISMATCH
+[15OH2]          [!h]      RDKit=False nvMolKit=True  <-- MISMATCH
+[11CH3]O         [h3]      RDKit=True  nvMolKit=False <-- MISMATCH
+[11CH3]O         [h0]      RDKit=False nvMolKit=True  <-- MISMATCH
+C(F)(Cl)Br       [C;h1]    RDKit=True  nvMolKit=True  
+[CH](F)(Cl)Br    [C;H1]    RDKit=True  nvMolKit=True

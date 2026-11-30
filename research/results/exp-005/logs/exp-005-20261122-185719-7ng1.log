@@ -1,0 +1,10 @@
+[jobrunner] job exp-005-20261122-185719-7ng1 start 2026-11-23T02:57:21+00:00 gpus=[0] cpus=16
+[jobrunner] code: e8b78b54a97586c37033f7126652776e1a38ba26 (uncommitted changes snapshotted, base 35aa8d90c4fa) run dir <job-runs>/exp-005-20261122-185719-7ng1
+[jobrunner] cmd: bash experiments/exp-005/run_er_rerun.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-185719-7ng1
+[jobrunner gpu 18:58:21] 0, 0 %, 1101 MiB, 24463 MiB, 37.30
+[jobrunner gpu 18:59:21] 0, 0 %, 1101 MiB, 24463 MiB, 36.20
+[jobrunner gpu 19:00:22] 0, 0 %, 1101 MiB, 24463 MiB, 35.70
+[jobrunner gpu 19:01:22] 0, 100 %, 1101 MiB, 24463 MiB, 51.70
+24
+[jobrunner] job exp-005-20261122-185719-7ng1 exit code 0 at 2026-11-23T03:01:28+00:00

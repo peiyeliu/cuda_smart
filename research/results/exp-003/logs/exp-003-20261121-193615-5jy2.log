@@ -1,0 +1,31 @@
+[jobrunner] job exp-003-20261121-193615-5jy2 start 2026-11-22T03:36:16+00:00 gpus=[0] cpus=16
+[jobrunner] code: 630919191dbd8b9fd6a3120cfaff0ce634156d31 (uncommitted changes snapshotted, base 9de7d5498ee9) run dir <job-runs>/exp-003-20261121-193615-5jy2
+[jobrunner] cmd: bash experiments/exp-003/run_t8.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-193615-5jy2
+{"data": "100k", "arm": "a0", "repeat": 0, "pack_wall_s": 4.1030051708221436, "match_total_wall_s": 2.2872739899976295, "e2e_s": 6.545048975822283}
+{"data": "100k", "arm": "d2", "repeat": 0, "pack_wall_s": 4.1030051708221436, "match_total_wall_s": 0.8544921480024641, "e2e_s": 5.039788335823687}
+{"data": "100k", "arm": "a0", "repeat": 1, "pack_wall_s": 3.7365972995758057, "match_total_wall_s": 1.6975033029993938, "e2e_s": 5.5308231175731635}
+{"data": "100k", "arm": "d2", "repeat": 1, "pack_wall_s": 3.7365972995758057, "match_total_wall_s": 1.0004697580006905, "e2e_s": 4.82709800057637}
+{"data": "100k", "arm": "a0", "repeat": 2, "pack_wall_s": 3.700437068939209, "match_total_wall_s": 1.6421727390006708, "e2e_s": 5.431665044940019}
+{"data": "100k", "arm": "d2", "repeat": 2, "pack_wall_s": 3.700437068939209, "match_total_wall_s": 0.8373159209986625, "e2e_s": 4.636592235940043}
+{"data": "100k", "arm": "a0", "repeat": 3, "pack_wall_s": 3.305377960205078, "match_total_wall_s": 1.585079639997275, "e2e_s": 4.972213015204034}
+{"data": "100k", "arm": "d2", "repeat": 3, "pack_wall_s": 3.305377960205078, "match_total_wall_s": 0.8795247239977471, "e2e_s": 4.272363287203916}
+[jobrunner gpu 19:37:16] 0, 0 %, 475 MiB, 24463 MiB, 45.40
+[jobrunner gpu 19:38:16] 0, 0 %, 475 MiB, 24463 MiB, 44.70
+{"data": "full", "arm": "a0", "repeat": 0, "pack_wall_s": 91.78132748603821, "match_total_wall_s": 26.23268148400166, "e2e_s": 119.48592041103984}
+[jobrunner gpu 19:39:16] 0, 100 %, 1906 MiB, 24463 MiB, 50.40
+{"data": "full", "arm": "d2", "repeat": 0, "pack_wall_s": 91.78132748603821, "match_total_wall_s": 13.96059807000347, "e2e_s": 107.21876049903949}
+[jobrunner gpu 19:40:16] 0, 0 %, 475 MiB, 24463 MiB, 45.10
+[jobrunner gpu 19:41:16] 0, 95 %, 1412 MiB, 24463 MiB, 51.20
+{"data": "full", "arm": "a0", "repeat": 1, "pack_wall_s": 98.09433317184448, "match_total_wall_s": 26.152737945001718, "e2e_s": 127.63474020584545}
+{"data": "full", "arm": "d2", "repeat": 1, "pack_wall_s": 98.09433317184448, "match_total_wall_s": 14.162189720002061, "e2e_s": 114.57227026184773}
+[jobrunner gpu 19:42:16] 0, 0 %, 475 MiB, 24463 MiB, 46.20
+[jobrunner gpu 19:43:17] 0, 0 %, 475 MiB, 24463 MiB, 44.80
+{"data": "full", "arm": "a0", "repeat": 2, "pack_wall_s": 94.2538628578186, "match_total_wall_s": 26.311978841000382, "e2e_s": 123.22569684882183}
+{"data": "full", "arm": "d2", "repeat": 2, "pack_wall_s": 94.2538628578186, "match_total_wall_s": 13.858321722997061, "e2e_s": 109.64342647581725}
+[jobrunner gpu 19:44:17] 0, 0 %, 475 MiB, 24463 MiB, 47.50
+[jobrunner gpu 19:45:17] 0, 0 %, 475 MiB, 24463 MiB, 45.20
+{"data": "full", "arm": "a0", "repeat": 3, "pack_wall_s": 94.36874675750732, "match_total_wall_s": 26.42231484199874, "e2e_s": 122.69576930950643}
+[jobrunner gpu 19:46:17] 0, 0 %, 475 MiB, 24463 MiB, 46.70
+{"data": "full", "arm": "d2", "repeat": 3, "pack_wall_s": 94.36874675750732, "match_total_wall_s": 14.073050971001067, "e2e_s": 110.82329624650811}
+[jobrunner] job exp-003-20261121-193615-5jy2 exit code 0 at 2026-11-22T03:46:34+00:00

@@ -1,0 +1,9 @@
+[jobrunner] job exp-004-20261121-211557-axmm start 2026-11-22T05:15:58+00:00 gpus=[] cpus=12
+[jobrunner] code: 20113f47bdfeecada1aa7385934fdaa8687593c8 (uncommitted changes snapshotted, base e0e736610b76) run dir <job-runs>/exp-004-20261121-211557-axmm
+[jobrunner] cmd: nice -n 10 <conda>/envs/cuda_smart/bin/python experiments/exp-004/e4_make.py 12
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-211557-axmm
+variant 0 {'reparse_failures_kept_original': 0}
+variant 1 {'reparse_failures_kept_original': 0}
+variant 2 {'reparse_failures_kept_original': 0}
+variant 3 {'reparse_failures_kept_original': 0}
+[jobrunner] job exp-004-20261121-211557-axmm exit code 0 at 2026-11-22T05:23:09+00:00

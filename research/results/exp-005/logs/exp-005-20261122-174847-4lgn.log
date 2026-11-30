@@ -1,0 +1,18 @@
+[jobrunner] job exp-005-20261122-174847-4lgn start 2026-11-23T01:48:48+00:00 gpus=[0] cpus=4
+[jobrunner] code: d975cd935728c2c0cf8a55aa9433cb120e6c48d3 (uncommitted changes snapshotted, base 0c34a952caa5) run dir <job-runs>/exp-005-20261122-174847-4lgn
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-005/debug_nd758.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-174847-4lgn
+chunk_000_W1.cspk n 245896 W 1 b2 hits758 3 nd hits758 0 missed-not-escaped 3
+chunk_001_W1.cspk n 242524 W 1 b2 hits758 3 nd hits758 0 missed-not-escaped 3
+chunk_002_W1.cspk n 242442 W 1 b2 hits758 5 nd hits758 0 missed-not-escaped 5
+chunk_003_W1.cspk n 236836 W 1 b2 hits758 1 nd hits758 0 missed-not-escaped 1
+chunk_004_W1.cspk n 247523 W 1 b2 hits758 4 nd hits758 0 missed-not-escaped 4
+chunk_005_W1.cspk n 243021 W 1 b2 hits758 1 nd hits758 0 missed-not-escaped 1
+chunk_006_W1.cspk n 248455 W 1 b2 hits758 2 nd hits758 0 missed-not-escaped 2
+[jobrunner gpu 17:49:48] 0, 100 %, 1821 MiB, 24463 MiB, 44.90
+chunk_008_W1.cspk n 241668 W 1 b2 hits758 2 nd hits758 0 missed-not-escaped 2
+chunk_009_W1.cspk n 245494 W 1 b2 hits758 1 nd hits758 0 missed-not-escaped 1
+chunk_010_W1.cspk n 244103 W 1 b2 hits758 5 nd hits758 0 missed-not-escaped 5
+chunk_011_W1.cspk n 100747 W 1 b2 hits758 1 nd hits758 0 missed-not-escaped 1
+done [('chunk_000_W1.cspk', [16805, 61430, 248666], [20, 16, 46]), ('chunk_001_W1.cspk', [268873, 283190, 398605], [29, 31, 46]), ('chunk_002_W1.cspk', [710306, 720866, 730463, 732034, 732035], [27, 14, 14, 14, 15]), ('chunk_003_W1.cspk', [761205], [20]), ('chunk_004_W1.cspk', [1056797, 1131722, 1246696, 1247744], [25, 25, 22, 17])]
+[jobrunner] job exp-005-20261122-174847-4lgn exit code 0 at 2026-11-23T01:50:02+00:00

@@ -1,0 +1,18 @@
+[jobrunner] job exp-005-20261122-173427-ly7g start 2026-11-23T01:39:04+00:00 gpus=[0] cpus=16
+[jobrunner] code: 2843ea369ea08d0de3c4d66ab397056feb448cf4 (uncommitted changes snapshotted, base 02ce8ac6d29f) run dir <job-runs>/exp-005-20261122-173427-ly7g
+[jobrunner] cmd: taskset -c 0-15 <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --packed data/chembl36/packed256 --label S1_gate_full --reps 0+1 --perm cost --coo --blobs data/chembl36/blobs --t4 b2g:300:8,b2nd:300:8,b2:300:8 --out research/results/exp-005/S1
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-173427-ly7g
+disk->host load_s 2.7005983330018353
+[jobrunner gpu 17:40:04] 0, 0 %, 3017 MiB, 24463 MiB, 38.60
+[jobrunner gpu 17:41:04] 0, 0 %, 3017 MiB, 24463 MiB, 36.10
+[jobrunner gpu 17:42:04] 0, 0 %, 3017 MiB, 24463 MiB, 35.20
+{"kernel_ms": 9512.391656637192, "n_escapes": 118426, "total_wall_s": 11.04679674601357, "fallback_tail_s": 0.708230928008561, "mode": "pipeline_b2g", "budget": 300, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner gpu 17:43:05] 0, 0 %, 3081 MiB, 24463 MiB, 41.20
+[jobrunner gpu 17:44:05] 0, 0 %, 3081 MiB, 24463 MiB, 36.30
+[jobrunner gpu 17:45:05] 0, 0 %, 3081 MiB, 24463 MiB, 34.90
+{"kernel_ms": 41329.585330963135, "n_escapes": 118335, "total_wall_s": 41.84017866599606, "fallback_tail_s": 0.617037103002076, "mode": "pipeline_b2nd", "budget": 300, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301537, "FP": 0, "FN": 28, "disagreement_rate": 8.491811770500295e-09, "rule_of_three_upper_95": null}}
+[jobrunner gpu 17:46:05] 0, 0 %, 3081 MiB, 24463 MiB, 37.30
+[jobrunner gpu 17:47:05] 0, 0 %, 3081 MiB, 24463 MiB, 35.20
+[jobrunner gpu 17:48:05] 0, 0 %, 3081 MiB, 24463 MiB, 34.50
+{"kernel_ms": 7564.594964504242, "n_escapes": 118426, "total_wall_s": 9.092279725999106, "fallback_tail_s": 0.7863619530107826, "mode": "pipeline_b2", "budget": 300, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3297294000, "gt_hits": 18301565, "tool_hits": 18301565, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.098369754107459e-10}}
+[jobrunner] job exp-005-20261122-173427-ly7g exit code 0 at 2026-11-23T01:48:18+00:00

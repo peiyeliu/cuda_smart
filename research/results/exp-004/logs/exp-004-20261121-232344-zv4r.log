@@ -1,0 +1,35 @@
+[jobrunner] job exp-004-20261121-232344-zv4r start 2026-11-22T07:29:25+00:00 gpus=[] cpus=20
+[jobrunner] code: 24a719ac49bbbd677ce80c0a3402a4ec8411b6f5 (uncommitted changes snapshotted, base 4bc34e3b2293) run dir <job-runs>/exp-004-20261121-232344-zv4r
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-004/fuzz_run.py --batches 6:100 --gt-procs 20 --threads 20 --arms cpu-d2,cpu-c2
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-232344-zv4r
+{"batch": 6, "n_supported": 997, "gt_pairs": 5196312, "t_gt": 30.84154987335205, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 7, "n_supported": 1000, "gt_pairs": 4508422, "t_gt": 27.51454520225525, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 8, "n_supported": 999, "gt_pairs": 4806318, "t_gt": 33.20077323913574, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 9, "n_supported": 1000, "gt_pairs": 4972001, "t_gt": 29.567049026489258, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 10, "n_supported": 997, "gt_pairs": 4687426, "t_gt": 26.98316478729248, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 11, "n_supported": 999, "gt_pairs": 4164982, "t_gt": 35.98854470252991, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 8]}
+{"batch": 12, "n_supported": 999, "gt_pairs": 4416729, "t_gt": 34.21653938293457, "cpu-d2": [0, 0, 464], "cpu-c2": [0, 0, 64]}
+{"batch": 13, "n_supported": 999, "gt_pairs": 2673567, "t_gt": 28.756524324417114, "cpu-d2": [0, 0, 8], "cpu-c2": [0, 0, 1]}
+{"batch": 14, "n_supported": 999, "gt_pairs": 4301871, "t_gt": 30.68750548362732, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 15, "n_supported": 1000, "gt_pairs": 3947187, "t_gt": 29.55873394012451, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 16, "n_supported": 997, "gt_pairs": 5594103, "t_gt": 28.510809183120728, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 17, "n_supported": 999, "gt_pairs": 4389716, "t_gt": 29.22203040122986, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 18, "n_supported": 997, "gt_pairs": 3961089, "t_gt": 29.155153274536133, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 19, "n_supported": 997, "gt_pairs": 5169576, "t_gt": 27.699113845825195, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 4810]}
+{"batch": 20, "n_supported": 998, "gt_pairs": 4853148, "t_gt": 50.840306758880615, "cpu-d2": [0, 0, 4278], "cpu-c2": [0, 0, 387]}
+{"batch": 21, "n_supported": 1000, "gt_pairs": 3561853, "t_gt": 29.099453687667847, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 22, "n_supported": 998, "gt_pairs": 3771574, "t_gt": 28.06055974960327, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 23, "n_supported": 998, "gt_pairs": 4907774, "t_gt": 30.390477180480957, "cpu-d2": [0, 0, 3399], "cpu-c2": [0, 0, 283]}
+{"batch": 24, "n_supported": 998, "gt_pairs": 5100778, "t_gt": 28.70300793647766, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 25, "n_supported": 997, "gt_pairs": 5236323, "t_gt": 43.35326266288757, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 26, "n_supported": 997, "gt_pairs": 3978599, "t_gt": 30.085690021514893, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 27, "n_supported": 995, "gt_pairs": 5232332, "t_gt": 94.30738663673401, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 28, "n_supported": 999, "gt_pairs": 4272713, "t_gt": 28.31809401512146, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 29, "n_supported": 999, "gt_pairs": 3955362, "t_gt": 32.665329933166504, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 30, "n_supported": 995, "gt_pairs": 4690372, "t_gt": 30.7056086063385, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 31, "n_supported": 999, "gt_pairs": 4898487, "t_gt": 27.431618213653564, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+{"batch": 32, "n_supported": 997, "gt_pairs": 3966334, "t_gt": 50.295605182647705, "cpu-d2": [0, 0, 98], "cpu-c2": [0, 0, 8]}
+{"batch": 33, "n_supported": 1000, "gt_pairs": 4521005, "t_gt": 30.877742767333984, "cpu-d2": [0, 0, 231], "cpu-c2": [0, 0, 22]}
+{"batch": 34, "n_supported": 1000, "gt_pairs": 4167870, "t_gt": 31.230602502822876, "cpu-d2": [0, 0, 0], "cpu-c2": [0, 0, 0]}
+[jobrunner] job exp-004-20261121-232344-zv4r exit code -15 at 2026-11-22T08:01:16+00:00
+[jobrunner] 29 file(s) written inside the run dir were moved to <repo>/research/results/exp-004/exp-004-20261121-232344-zv4r/worktree-outputs

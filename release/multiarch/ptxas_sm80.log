@@ -1,0 +1,681 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z12compact_hitsPKjiiiPjPtPii' for 'sm_80'
+ptxas info    : Function properties for _Z12compact_hitsPKjiiiPjPtPii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers, 404 bytes cmem[0]
+ptxas info    : Compile time = 7.452 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3168 bytes stack frame, 40 bytes spill stores, 56 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 3168 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 48.471 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3168 bytes stack frame, 40 bytes spill stores, 56 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 3168 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 52.190 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi4ELi2EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi4ELi2EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3168 bytes stack frame, 40 bytes spill stores, 56 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 3168 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 50.925 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi4ELi1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi4ELi1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3168 bytes stack frame, 24 bytes spill stores, 40 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 3168 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 50.813 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1120 bytes stack frame, 34 bytes spill stores, 44 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1120 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 61.961 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi4ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi4ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1152 bytes stack frame, 62 bytes spill stores, 96 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1152 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 62.991 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1120 bytes stack frame, 34 bytes spill stores, 44 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 1120 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 63.323 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 1 barriers, 1088 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 59.763 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi4ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi4ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1152 bytes stack frame, 56 bytes spill stores, 88 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1152 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 67.151 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 24 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 1104 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 76.864 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi4ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi4ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 63.574 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi4ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi4ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 61.954 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi4ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi4ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 63 registers, used 1 barriers, 1088 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 63.391 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi4ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi4ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 3744 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 59.260 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi4ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi4ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 3744 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 54.746 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi4ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi4ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 1 barriers, 3744 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 56.992 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi4ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi4ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2368 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2368 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 58.619 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi4ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi4ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2368 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2368 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 58.443 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi4ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi4ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2368 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2368 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 59.996 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi4ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi4ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2368 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 63 registers, used 1 barriers, 2368 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 60.129 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi4ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi4ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2368 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 63 registers, used 1 barriers, 2368 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 61.381 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi4ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi4ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2368 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2368 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 65.451 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi8ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi8ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 57.592 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi16ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi16ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 57.153 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi4ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi4ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 58.242 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi8ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi8ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 8 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 52.296 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi16ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi16ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 8 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 53.860 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi4ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi4ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 8 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 52.386 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi4ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi4ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 1 barriers, 3744 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 64.224 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi4ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi4ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 1 barriers, 3744 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 64.689 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi4ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi4ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    3744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 62 registers, used 1 barriers, 3744 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 63.621 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi4ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi4ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 63 registers, used 1 barriers, 1088 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 51.499 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi4ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi4ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 63 registers, used 1 barriers, 1088 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 52.169 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi4ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi4ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 12 bytes spill stores, 24 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 56.534 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi4ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi4ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 55.917 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi4ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi4ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 60.346 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi4ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi4ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1088 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1088 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 55.232 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 8 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 54.326 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 8 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 55.698 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi4ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi4ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1104 bytes stack frame, 8 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1104 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 54.241 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1584 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 1584 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 34.076 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1616 bytes stack frame, 24 bytes spill stores, 40 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1616 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 34.021 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi2ELi2EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi2ELi2EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1584 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 1584 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 33.392 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi2ELi1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi2ELi1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1584 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 1 barriers, 1584 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 33.018 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 560 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 40.142 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi2ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi2ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 560 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 42.179 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 560 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 43.683 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 560 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 48.772 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi2ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi2ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 560 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 50.742 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 560 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 44.290 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi2ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi2ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 55.945 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi2ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi2ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 560 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 46.820 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi2ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi2ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 82.745 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi2ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi2ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2176 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 2176 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 64.807 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi2ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi2ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2176 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 2176 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 62.959 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi2ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi2ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2176 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 2176 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 71.076 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi2ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi2ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1312 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 47 registers, used 1 barriers, 1312 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 48.353 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi2ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi2ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1312 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 1 barriers, 1312 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 67.869 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi2ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi2ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1312 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1312 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 77.094 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi2ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi2ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1312 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 47 registers, used 1 barriers, 1312 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 54.811 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi2ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi2ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1312 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 1 barriers, 1312 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 46.022 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi2ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi2ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1312 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1312 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 73.894 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi8ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi8ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 75.822 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi16ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi16ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 560 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 74.422 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi4ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi4ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 82.441 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi8ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi8ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 49.460 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi16ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi16ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 35.377 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi4ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi4ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 35.048 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi2ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi2ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2192 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 2192 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 52.665 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi2ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi2ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2176 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 1 barriers, 2176 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 48.873 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi2ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi2ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2192 bytes stack frame, 8 bytes spill stores, 8 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 2192 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 49.629 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi2ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi2ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 36.425 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi2ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi2ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 45.039 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi2ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi2ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 65.161 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi2ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi2ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 44.919 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi2ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi2ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 36.039 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi2ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi2ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 37.132 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 47 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 39.269 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 42.156 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi2ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi2ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    560 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 47 registers, used 1 barriers, 560 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 61.210 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    800 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 1 barriers, 800 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 41.140 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    800 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 1 barriers, 800 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 31.216 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi1ELi2EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi1ELi2EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    800 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 1 barriers, 800 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 26.700 ms
+ptxas info    : Compiling entry function '_Z12match_kernelILi1ELi1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z12match_kernelILi1ELi1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    800 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 1 barriers, 800 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 27.589 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 288 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 33.321 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi1ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi1ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    304 bytes stack frame, 16 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 304 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 34.185 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_a0ILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_a0ILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 288 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 34.441 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    320 bytes stack frame, 28 bytes spill stores, 36 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 320 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 41.647 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi1ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi1ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    320 bytes stack frame, 28 bytes spill stores, 36 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 320 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 44.076 ms
+ptxas info    : Compiling entry function '_Z16match_kernel_a0pILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z16match_kernel_a0pILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 288 bytes cumulative stack size, 788 bytes cmem[0]
+ptxas info    : Compile time = 70.451 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi1ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi1ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    304 bytes stack frame, 20 bytes spill stores, 40 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 304 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 76.820 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi1ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi1ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    304 bytes stack frame, 20 bytes spill stores, 40 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 304 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 54.502 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi1ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi1ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    304 bytes stack frame, 20 bytes spill stores, 40 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 304 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 38.464 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi1ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi1ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1376 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1376 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 35.348 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi1ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi1ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1376 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1376 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 57.113 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi1ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi1ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1376 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1376 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 51.529 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi1ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi1ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 768 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 39.188 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi1ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi1ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 768 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 35.230 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi1ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi1ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 768 bytes cumulative stack size, 496 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 42.361 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi1ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi1ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 768 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 63.402 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi1ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi1ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 768 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 58.806 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_d2ILi1ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_d2ILi1ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    768 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 768 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 45.849 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi8ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi8ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 288 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 34.209 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi16ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi16ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 288 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 55.060 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi4ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi4ELb1ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 288 bytes cumulative stack size, 2064 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 61.074 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi8ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi8ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 41.506 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi16ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi16ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 40.203 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi4ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi4ELb0ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 53.226 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi1ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi1ELi8ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1392 bytes stack frame, 24 bytes spill stores, 36 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1392 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 72.388 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi1ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi1ELi16ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1392 bytes stack frame, 20 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1392 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 82.875 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_dILi1ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_dILi1ELi4ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1392 bytes stack frame, 24 bytes spill stores, 36 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1392 bytes cumulative stack size, 2544 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 87.210 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi1ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi1ELi8ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 54.416 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi1ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi1ELi16ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 38.734 ms
+ptxas info    : Compiling entry function '_Z14match_kernel_bILi1ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z14match_kernel_bILi1ELi4ELb0EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 32.377 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi1ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi1ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 31.849 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi1ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi1ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 34.694 ms
+ptxas info    : Compiling entry function '_Z17match_kernel_b2slILi1ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z17match_kernel_b2slILi1ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 41.846 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi8ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 36.741 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi16ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 39.263 ms
+ptxas info    : Compiling entry function '_Z15match_kernel_b2ILi1ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z15match_kernel_b2ILi1ELi4ELb0ELb1EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 1 barriers, 288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 40.233 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi16ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi16ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    4288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 178 registers, used 1 barriers, 4288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 249.023 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi16ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi16ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    4368 bytes stack frame, 112 bytes spill stores, 120 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 4368 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 235.498 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi16ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi16ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    4288 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 166 registers, used 1 barriers, 4288 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 224.760 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi8ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi8ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2176 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers, 2176 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 84.997 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi8ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi8ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2176 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 103 registers, used 1 barriers, 2176 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 89.617 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi8ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi8ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    2192 bytes stack frame, 20 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 96 registers, used 1 barriers, 2192 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 95.139 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi4ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1120 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1120 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 51.922 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi4ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi4ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1120 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1120 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 50.288 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi4ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    1120 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 1120 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 58.888 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi2ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    592 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 592 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 37.224 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi2ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi2ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    592 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 57 registers, used 1 barriers, 592 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 53.062 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi2ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    592 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 592 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 56.578 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi1ELi8EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    320 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 320 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 32.941 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi1ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi1ELi16EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    320 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 1 barriers, 320 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 28.477 ms
+ptxas info    : Compiling entry function '_Z18match_kernel_b2bigILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii' for 'sm_80'
+ptxas info    : Function properties for _Z18match_kernel_b2bigILi1ELi4EEv10DevCatalogiPKiPKhPKyPjixP4int2Pii
+    320 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 320 bytes cumulative stack size, 16 bytes smem, 788 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 29.116 ms

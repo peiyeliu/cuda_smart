@@ -1,0 +1,57 @@
+[jobrunner] job exp-005-20261122-180932-uxqi start 2026-11-23T02:09:34+00:00 gpus=[0] cpus=22
+[jobrunner] code: 046963d2efd87eeddb22d03737cd0b24fc6da0b8 (uncommitted changes snapshotted, base 8253bf4ebabc) run dir <job-runs>/exp-005-20261122-180932-uxqi
+[jobrunner] cmd: bash experiments/exp-005/run_t2.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-180932-uxqi
+[jobrunner gpu 18:10:34] 0, 99 %, 1423 MiB, 24463 MiB, 47.90
+64
+[jobrunner gpu 18:11:35] 0, 100 %, 2835 MiB, 24463 MiB, 52.10
+[jobrunner gpu 18:12:35] 0, 0 %, 2839 MiB, 24463 MiB, 38.50
+[jobrunner gpu 18:13:35] 0, 0 %, 2839 MiB, 24463 MiB, 36.90
+[jobrunner gpu 18:14:35] 0, 100 %, 2981 MiB, 24463 MiB, 47.40
+[jobrunner gpu 18:15:35] 0, 0 %, 3017 MiB, 24463 MiB, 37.80
+[jobrunner gpu 18:16:35] 0, 0 %, 3017 MiB, 24463 MiB, 36.40
+[jobrunner gpu 18:17:35] 0, 100 %, 3017 MiB, 24463 MiB, 46.50
+[jobrunner gpu 18:18:35] 0, 0 %, 3017 MiB, 24463 MiB, 37.10
+[jobrunner gpu 18:19:35] 0, 0 %, 3017 MiB, 24463 MiB, 36.10
+[jobrunner gpu 18:20:36] 0, 0 %, 3017 MiB, 24463 MiB, 39.00
+[jobrunner gpu 18:21:36] 0, 0 %, 3017 MiB, 24463 MiB, 36.30
+[jobrunner gpu 18:22:36] 0, 0 %, 3017 MiB, 24463 MiB, 35.60
+[jobrunner gpu 18:23:36] 0, 0 %, 3019 MiB, 24463 MiB, 37.60
+[jobrunner gpu 18:24:36] 0, 0 %, 3019 MiB, 24463 MiB, 35.80
+[jobrunner gpu 18:25:36] 0, 0 %, 3019 MiB, 24463 MiB, 35.00
+[jobrunner gpu 18:26:36] 0, 0 %, 3085 MiB, 24463 MiB, 39.90
+[jobrunner gpu 18:27:36] 0, 0 %, 3085 MiB, 24463 MiB, 36.00
+[jobrunner gpu 18:28:37] 0, 0 %, 3085 MiB, 24463 MiB, 34.90
+[jobrunner gpu 18:29:37] 0, 0 %, 3085 MiB, 24463 MiB, 36.80
+[jobrunner gpu 18:30:37] 0, 0 %, 3085 MiB, 24463 MiB, 35.00
+[jobrunner gpu 18:31:37] 0, 0 %, 3085 MiB, 24463 MiB, 34.50
+[jobrunner gpu 18:32:37] 0, 0 %, 3241 MiB, 24463 MiB, 36.30
+[jobrunner gpu 18:33:37] 0, 0 %, 3241 MiB, 24463 MiB, 35.00
+[jobrunner gpu 18:34:37] 0, 98 %, 3241 MiB, 24463 MiB, 47.50
+[jobrunner gpu 18:35:37] 0, 100 %, 3241 MiB, 24463 MiB, 49.80
+[jobrunner gpu 18:36:38] 0, 100 %, 3241 MiB, 24463 MiB, 49.10
+[jobrunner gpu 18:37:38] 0, 100 %, 3241 MiB, 24463 MiB, 52.40
+[jobrunner gpu 18:38:38] 0, 100 %, 3241 MiB, 24463 MiB, 51.60
+[jobrunner gpu 18:39:38] 0, 98 %, 3241 MiB, 24463 MiB, 53.00
+[jobrunner gpu 18:40:38] 0, 57 %, 3241 MiB, 24463 MiB, 50.00
+[jobrunner gpu 18:41:38] 0, 99 %, 3241 MiB, 24463 MiB, 51.80
+[jobrunner gpu 18:42:38] 0, 95 %, 3241 MiB, 24463 MiB, 53.70
+[jobrunner gpu 18:43:38] 0, 100 %, 3241 MiB, 24463 MiB, 53.10
+[jobrunner gpu 18:44:38] 0, 100 %, 3241 MiB, 24463 MiB, 51.80
+[jobrunner gpu 18:45:38] 0, 100 %, 3241 MiB, 24463 MiB, 53.40
+[jobrunner gpu 18:46:38] 0, 100 %, 3241 MiB, 24463 MiB, 53.10
+[jobrunner gpu 18:47:38] 0, 100 %, 3241 MiB, 24463 MiB, 52.50
+[jobrunner gpu 18:48:38] 0, 100 %, 3241 MiB, 24463 MiB, 53.70
+48
+[jobrunner gpu 18:49:39] 0, 0 %, 1101 MiB, 24463 MiB, 44.70
+[jobrunner gpu 18:50:39] 0, 0 %, 1101 MiB, 24463 MiB, 39.10
+[jobrunner gpu 18:51:39] 0, 0 %, 1101 MiB, 24463 MiB, 37.80
+[jobrunner gpu 18:52:39] 0, 0 %, 1101 MiB, 24463 MiB, 36.70
+24
+median 1.3685808560112491 cv 0.013166875649819327
+[jobrunner gpu 18:53:39] 0, 21 %, 1019 MiB, 24463 MiB, 45.00
+median 3.8322275999962585 cv 0.02927805139735827
+[jobrunner gpu 18:54:39] 0, 0 %, 570 MiB, 24463 MiB, 45.60
+{"exp": "exp-005", "step": "E1", "mode": "R3", "procs": 22, "n_mols": 114901, "n_patterns": 619, "unparsable_patterns": 0, "wall_s": 15.668238108002697, "hits": 6597667, "repeat": 3, "warmup": false, "tag": "t2_session", "commit": "046963d2efd87eeddb22d03737cd0b24fc6da0b8", "loadavg": 17.00439453125, "ts": 1795402515.877516}
+[jobrunner] job exp-005-20261122-180932-uxqi exit code 0 at 2026-11-23T02:55:16+00:00
+[jobrunner] 2 file(s) written inside the run dir were moved to <repo>/research/results/exp-005/exp-005-20261122-180932-uxqi/worktree-outputs

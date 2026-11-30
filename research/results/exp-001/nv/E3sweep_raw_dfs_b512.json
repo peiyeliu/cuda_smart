@@ -1,0 +1,107 @@
+{
+ "tag": "E3sweep_raw_dfs_b512",
+ "n_mols": 100000,
+ "n_patterns": 1127,
+ "walls": [
+  54.05265657699783,
+  48.77753070399922,
+  55.34011242300039,
+  52.51262310799939,
+  49.99010137300502
+ ],
+ "median": 52.51262310799939,
+ "cv": 0.05249982773987586,
+ "build_s": null,
+ "stats": [
+  {
+   "n": 217,
+   "clk_med": 2550.0,
+   "clk_min": 172.0,
+   "temp_max": 52.8,
+   "power_med": 54.85,
+   "mem_max_mib": 2930.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 44.94815512400237,
+   "warmup": true
+  },
+  {
+   "n": 257,
+   "clk_med": 2640.0,
+   "clk_min": 180.0,
+   "temp_max": 57.5,
+   "power_med": 54.91,
+   "mem_max_mib": 2930.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 1,
+   "wall_s": 54.05265657699783,
+   "warmup": false
+  },
+  {
+   "n": 232,
+   "clk_med": 2583.5,
+   "clk_min": 180.0,
+   "temp_max": 59.0,
+   "power_med": 54.864999999999995,
+   "mem_max_mib": 3089.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 2,
+   "wall_s": 48.77753070399922,
+   "warmup": false
+  },
+  {
+   "n": 263,
+   "clk_med": 2670.0,
+   "clk_min": 180.0,
+   "temp_max": 58.0,
+   "power_med": 54.9,
+   "mem_max_mib": 3059.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 3,
+   "wall_s": 55.34011242300039,
+   "warmup": false
+  },
+  {
+   "n": 251,
+   "clk_med": 2685.0,
+   "clk_min": 180.0,
+   "temp_max": 56.4,
+   "power_med": 54.91,
+   "mem_max_mib": 3091.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 4,
+   "wall_s": 52.51262310799939,
+   "warmup": false
+  },
+  {
+   "n": 239,
+   "clk_med": 2662.0,
+   "clk_min": 180.0,
+   "temp_max": 59.2,
+   "power_med": 54.9,
+   "mem_max_mib": 3059.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 5,
+   "wall_s": 49.99010137300502,
+   "warmup": false
+  }
+ ]
+}

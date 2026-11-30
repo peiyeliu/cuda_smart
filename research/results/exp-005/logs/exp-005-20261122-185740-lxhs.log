@@ -1,0 +1,49 @@
+[jobrunner] job exp-005-20261122-185740-lxhs start 2026-11-23T03:01:32+00:00 gpus=[] cpus=22
+[jobrunner] code: 185220dcd2c4e35b7959b43bfc881474a34e9608 (uncommitted changes snapshotted, base ea362bafa26d) run dir <job-runs>/exp-005-20261122-185740-lxhs
+[jobrunner] cmd: bash experiments/exp-005/run_cpu_window.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-185740-lxhs
+{"exp": "exp-005", "step": "E1", "mode": "R1", "procs": 1, "n_mols": 114901, "n_patterns": 619, "unparsable_patterns": 0, "wall_s": 198.2610262800008, "hits": 6597667, "repeat": 0, "warmup": true, "tag": "cpu_window", "commit": "185220dcd2c4e35b7959b43bfc881474a34e9608", "loadavg": 1.14453125, "ts": 1795403095.58607}
+{"exp": "exp-005", "step": "E1", "mode": "R1", "procs": 1, "n_mols": 114901, "n_patterns": 619, "unparsable_patterns": 0, "wall_s": 162.9672187870019, "hits": 6597667, "repeat": 1, "warmup": false, "tag": "cpu_window", "commit": "185220dcd2c4e35b7959b43bfc881474a34e9608", "loadavg": 1.09521484375, "ts": 1795403262.617043}
+{"arm": "cpu-c2", "threads": 22, "repeat": 0, "total_wall_s": 1.0392344640131341, "engine_s": 0.39601082500303164, "fallback_tail_s": 0.35791120000067167, "n_escape_pairs": 0, "exactness": {"n_pairs": 71123719, "gt_hits": 6597667, "tool_hits": 6597667, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 4.2180021548085805e-08}}
+{"arm": "cpu-d2", "threads": 22, "repeat": 0, "total_wall_s": 1.0257780469983118, "engine_s": 0.4983552299963776, "fallback_tail_s": 0.29664630600018427, "n_escape_pairs": 0, "exactness": {"n_pairs": 71123719, "gt_hits": 6597667, "tool_hits": 6597667, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 4.2180021548085805e-08}}
+{"arm": "cpu-d2", "threads": 22, "repeat": 1, "total_wall_s": 1.0039158559957286, "engine_s": 0.5128887989994837, "fallback_tail_s": 0.2749876940069953, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 1, "total_wall_s": 0.8081570920039667, "engine_s": 0.3374320599978091, "fallback_tail_s": 0.2576358700025594, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 2, "total_wall_s": 0.8325344500044594, "engine_s": 0.355364681003266, "fallback_tail_s": 0.24981619299796876, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 2, "total_wall_s": 0.9802548990119249, "engine_s": 0.4661708639905555, "fallback_tail_s": 0.2824534530082019, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 3, "total_wall_s": 0.9926504869945347, "engine_s": 0.4660545020014979, "fallback_tail_s": 0.303016181991552, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 3, "total_wall_s": 0.8916855120041873, "engine_s": 0.37147045800520573, "fallback_tail_s": 0.2745549459941685, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 4, "total_wall_s": 0.890628581008059, "engine_s": 0.374129243005882, "fallback_tail_s": 0.26500993099762127, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 4, "total_wall_s": 0.9961601250106469, "engine_s": 0.47874508300446905, "fallback_tail_s": 0.2702145549992565, "n_escape_pairs": 0}
+{"arm": "cpu-d2", "threads": 22, "repeat": 5, "total_wall_s": 1.0549586629931582, "engine_s": 0.47704099499969743, "fallback_tail_s": 0.3034171049948782, "n_escape_pairs": 0}
+{"arm": "cpu-c2", "threads": 22, "repeat": 5, "total_wall_s": 0.8706110079947393, "engine_s": 0.37291224900400266, "fallback_tail_s": 0.2653218060004292, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 0, "total_wall_s": 4.911807133001275, "engine_s": 4.034799396948074, "fallback_tail_s": 0.6277855499938596, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 0, "total_wall_s": 2.10158532600326, "engine_s": 1.2121461479982827, "fallback_tail_s": 0.6366556480061263, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 0, "total_wall_s": 3.5029365759983193, "engine_s": 2.6417875080078375, "fallback_tail_s": 0.6230320829927223, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 1, "total_wall_s": 1.9125616800010903, "engine_s": 1.120569064078154, "fallback_tail_s": 0.5601260669936892, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 1, "total_wall_s": 3.3073442229942884, "engine_s": 2.465410022967262, "fallback_tail_s": 0.6032970200030832, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 1, "total_wall_s": 4.545562302999315, "engine_s": 3.744842314030393, "fallback_tail_s": 0.5692945430055261, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 2, "total_wall_s": 3.46289441800036, "engine_s": 2.654039615081274, "fallback_tail_s": 0.5792313759884564, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 2, "total_wall_s": 4.538163581004483, "engine_s": 3.7320429669780424, "fallback_tail_s": 0.5682230410020566, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 2, "total_wall_s": 2.0011127140023746, "engine_s": 1.1739508950558957, "fallback_tail_s": 0.5727700209972681, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 3, "total_wall_s": 4.58959142700769, "engine_s": 3.8115409879828803, "fallback_tail_s": 0.5455587379983626, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 3, "total_wall_s": 1.9108038190024672, "engine_s": 1.1295352229644777, "fallback_tail_s": 0.5445798889995785, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 3, "total_wall_s": 3.4062703139934456, "engine_s": 2.6033901780319866, "fallback_tail_s": 0.5733890419942327, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 4, "total_wall_s": 1.9774213850032538, "engine_s": 1.156122390035307, "fallback_tail_s": 0.5730981399974553, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 4, "total_wall_s": 3.5458469739969587, "engine_s": 2.7658615380496485, "fallback_tail_s": 0.5261078240000643, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 4, "total_wall_s": 4.829762030989514, "engine_s": 4.043716869986383, "fallback_tail_s": 0.5329224079905543, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 5, "total_wall_s": 3.553898310987279, "engine_s": 2.7368180050543742, "fallback_tail_s": 0.5629957009950886, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 5, "total_wall_s": 4.872302899995702, "engine_s": 4.044920019063284, "fallback_tail_s": 0.5739359110011719, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 5, "total_wall_s": 1.9890843120083446, "engine_s": 1.1828549170022598, "fallback_tail_s": 0.559321295004338, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 0, "total_wall_s": 96.79754891700577, "engine_s": 83.38597089498944, "fallback_tail_s": 5.676915832009399, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 0, "total_wall_s": 34.649564042993006, "engine_s": 21.334442880994175, "fallback_tail_s": 5.683848850996583, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 0, "total_wall_s": 70.7864520019939, "engine_s": 57.19345539402275, "fallback_tail_s": 5.587759396992624, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 1, "total_wall_s": 34.211656254003174, "engine_s": 20.998894535034196, "fallback_tail_s": 5.657087300001876, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 1, "total_wall_s": 70.75537037699542, "engine_s": 56.98039510898525, "fallback_tail_s": 5.590248515989515, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 1, "total_wall_s": 96.91559418999532, "engine_s": 82.82089151901891, "fallback_tail_s": 5.653693526997813, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 2, "total_wall_s": 70.6729155159992, "engine_s": 57.071699780004565, "fallback_tail_s": 5.5891389140015235, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 2, "total_wall_s": 96.53477426199242, "engine_s": 83.0090749009396, "fallback_tail_s": 5.76823407599295, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 2, "total_wall_s": 34.17951520899078, "engine_s": 21.26363579496683, "fallback_tail_s": 5.922493516991381, "n_escape_pairs": 0}
+{"arm": "cpu-a", "threads": 22, "repeat": 3, "total_wall_s": 97.83385169701069, "engine_s": 84.0035566950537, "fallback_tail_s": 5.689620770004694, "n_escape_pairs": 0}
+{"arm": "cpu-b2", "threads": 22, "repeat": 3, "total_wall_s": 34.445567410992226, "engine_s": 20.971070106999832, "fallback_tail_s": 5.677668528995127, "n_escape_pairs": 0}
+{"arm": "cpu-b2-nodedup", "threads": 22, "repeat": 3, "total_wall_s": 70.74448356499488, "engine_s": 57.27635342400754, "fallback_tail_s": 5.699710881002829, "n_escape_pairs": 0}
+[jobrunner] job exp-005-20261122-185740-lxhs exit code 0 at 2026-11-23T03:24:31+00:00

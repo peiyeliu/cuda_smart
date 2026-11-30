@@ -1,0 +1,11 @@
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: cuda-smarts
+  Building wheel for cuda-smarts (pyproject.toml): started
+  Building wheel for cuda-smarts (pyproject.toml): finished with status 'done'
+  Created wheel for cuda-smarts: filename=cuda_smarts-0.1.0-cp314-cp314-linux_x86_64.whl size=5479665 sha256=b095db066e2d0fc097625e3cf944dca623fa8c2330405fdde3fc6ec8596838fc
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8tbt05f9/wheels/4a/66/2d/6719502ce458758a0009608985ae0dad14d620ca1c180abb29
+Successfully built cuda-smarts
+Installing collected packages: cuda-smarts
+Successfully installed cuda-smarts-0.1.0

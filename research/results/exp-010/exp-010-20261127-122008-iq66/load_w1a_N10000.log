@@ -1,0 +1,7 @@
+2026-11-27 15:01:23 |  15:01:23 up 1 day,  2:51,  1 user,  load average: 1.46, 2.96, 9.15
+cuda_smart   job exp-010-20261127-122007-bkcw [queued] exit=- code=fa59ae5c1d+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122007-bkcw.log
+cuda_smart   job exp-010-20261127-122008-iq66 [running] exit=- code=d8cfb1e128+dirty owner=<worker-2> gpus=[0] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122008-iq66.log
+cuda_smart   job exp-010-20261127-122009-6niq [queued] exit=- code=ae6421edfb+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-6niq.log
+cuda_smart   job exp-010-20261127-122009-imsm [queued] exit=- code=072f839788+dirty owner=<worker-2> gpus=[] log=<repo>/research/results/exp-010/logs/exp-010-20261127-122009-imsm.log
+resources: 1 GPU(s), 22 CPU cores, 28 GB RAM available
+

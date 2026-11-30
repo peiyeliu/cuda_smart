@@ -1,0 +1,22 @@
+{
+ "full.d2+grouped.wall_med": 0.7585811854654202,
+ "100k.d2+grouped.wall_med": 0.5671428581843987,
+ "full.d2+grouped.kernel_med": 0.7430041146705498,
+ "100k.d2+grouped.kernel_med": 0.8397790457836388,
+ "full.d2+naive.wall_med": 0.8809557649325764,
+ "100k.d2+naive.wall_med": 0.6729249977401833,
+ "full.d2+naive.kernel_med": 0.8789689378588734,
+ "100k.d2+naive.kernel_med": 0.9647130408541249,
+ "full.b2+grouped.wall_med": 0.9465158422068941,
+ "100k.b2+grouped.wall_med": 0.660071324576301,
+ "full.b2+grouped.kernel_med": 0.9538333810039974,
+ "100k.b2+grouped.kernel_med": 1.0518762162099615,
+ "full.b2+naive.wall_med": 1.0146043065268897,
+ "100k.b2+naive.wall_med": 0.7132068618137536,
+ "full.b2+naive.kernel_med": 0.976436849568678,
+ "100k.b2+naive.kernel_med": 1.0805195567029662,
+ "full.a0p+grouped.wall_med": 0.9953462680523127,
+ "100k.a0p+grouped.wall_med": 0.8824664913775963,
+ "full.a0p+grouped.kernel_med": 0.9830482463307864,
+ "100k.a0p+grouped.kernel_med": 0.9902226763390273
+}

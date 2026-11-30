@@ -1,0 +1,24 @@
+{
+ "note": "exp-008: exp-011 settings, threads = usable CPUs (cpu_allocation.txt)",
+ "tasks": 16,
+ "l_batch": 200,
+ "p_procs": {
+  "w1a": 22,
+  "w1b": 22,
+  "w1b_default": 22,
+  "w2": 22,
+  "nc": 22,
+  "u1155": 22
+ },
+ "native_tasks": 4,
+ "threads": 23,
+ "cpu_arms": {
+  "w1a": "cpu-c2",
+  "w1b": "cpu-c2",
+  "w1b_default": "cpu-c2",
+  "w2": "cpu-d2",
+  "nc": "cpu-c2",
+  "u1155": "cpu-c2",
+  "pains": "cpu-c2"
+ }
+}

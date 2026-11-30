@@ -1,0 +1,82 @@
+[jobrunner] job exp-003-20261121-183630-0h6q start 2026-11-22T02:36:31+00:00 gpus=[0] cpus=20
+[jobrunner] code: 7a368e5872ab1113040979ad022d46d805b02283 (uncommitted changes snapshotted, base 1dca7608cd49) run dir <job-runs>/exp-003-20261121-183630-0h6q
+[jobrunner] cmd: bash -c <conda>/envs/cuda_smart/bin/python experiments/exp-003/nv_rerun.py --mode lib --algo dfs --data sub100k --batch 4096 --repeats 5 --warmup 1 --tag T6_lib_dfs_100k && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --packed data/chembl36/packed256_100k --label seed0_100k_T6 --reps 1+5 --sub100k --t4 c2:300:8,d2:1000:8 --catalog experiments/exp-003/catalog/catalog_v2_1127.npz --pat-mask data/chembl36/gt/supported_ids.npy --perm cost --out research/results/exp-003/T6 && <conda>/envs/cuda_smart/bin/python experiments/exp-003/nv_rerun.py --mode lib --algo dfs --data full --batch 4096 --repeats 5 --warmup 1 --tag T6_lib_dfs_full && <conda>/envs/cuda_smart/bin/python experiments/exp-003/t_pipeline.py --packed data/chembl36/packed256 --label full_T6 --reps 1+5 --t4 c2:300:8,d2:1000:8 --catalog experiments/exp-003/catalog/catalog_v2_1127.npz --pat-mask data/chembl36/gt/supported_ids.npy --perm cost --out research/results/exp-003/T6
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-183630-0h6q
+T6_lib_dfs_100k: 100000 mols, 1127 patterns, load 5.9s
+lib build 2.5s maxConcurrent=6
+rep 0 wall 5.37s clk_med 1222.0 min 277.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 19264.0
+rep 1 wall 5.10s clk_med 1335.0 min 225.0 thr ['0x0000000000000004'] mem 19264.0
+rep 2 wall 5.16s clk_med 1395.0 min 570.0 thr ['0x0000000000000004'] mem 19264.0
+rep 3 wall 5.15s clk_med 1297.0 min 225.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 19264.0
+rep 4 wall 5.10s clk_med 1282.0 min 225.0 thr ['0x0000000000000004', '0x0000000000000400'] mem 19264.0
+rep 5 wall 5.16s clk_med 1173.5 min 225.0 thr ['0x0000000000000004'] mem 19264.0
+[jobrunner gpu 18:37:31] 0, 0 %, 1184 MiB, 24463 MiB, 43.80
+median 5.1480995430029 cv 0.0062832237204794895
+disk->host load_s 0.1862504529999569
+{"kernel_ms": 1349.85795378685, "n_escapes": 866, "total_wall_s": 1.482102975001908, "fallback_tail_s": 0.014891370999976061, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 112700000, "gt_hits": 629839, "tool_hits": 629839, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.6619343389529725e-08}}
+{"kernel_ms": 476.59884905815125, "n_escapes": 0, "total_wall_s": 0.6228224400001636, "fallback_tail_s": 2.181899981223978e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 112700000, "gt_hits": 629839, "tool_hits": 629839, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 2.6619343389529725e-08}}
+{"kernel_ms": 466.32909083366394, "n_escapes": 0, "total_wall_s": 0.6061745929982862, "fallback_tail_s": 2.0855997718172148e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 374.51696133613586, "n_escapes": 866, "total_wall_s": 0.5252546050032834, "fallback_tail_s": 2.690500332391821e-05, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 1}
+{"kernel_ms": 340.1337616443634, "n_escapes": 866, "total_wall_s": 0.4701358300007996, "fallback_tail_s": 0.007870024997828295, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 2}
+{"kernel_ms": 500.67062425613403, "n_escapes": 0, "total_wall_s": 0.6280180339999788, "fallback_tail_s": 2.3346998204942793e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 488.6470401287079, "n_escapes": 0, "total_wall_s": 0.6064864489999309, "fallback_tail_s": 2.2211999748833477e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+{"kernel_ms": 368.16422414779663, "n_escapes": 866, "total_wall_s": 0.5158717550002621, "fallback_tail_s": 2.9881997761549428e-05, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 3}
+{"kernel_ms": 354.5505907535553, "n_escapes": 866, "total_wall_s": 0.5152674880009727, "fallback_tail_s": 0.027042212001106236, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 4}
+{"kernel_ms": 493.53814458847046, "n_escapes": 0, "total_wall_s": 0.6228506209990883, "fallback_tail_s": 2.4458997359033674e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 4}
+{"kernel_ms": 501.1713271141052, "n_escapes": 0, "total_wall_s": 0.6251827890009736, "fallback_tail_s": 2.4275002942886204e-05, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 5}
+{"kernel_ms": 358.49599862098694, "n_escapes": 866, "total_wall_s": 0.5097153179995075, "fallback_tail_s": 0.0037147900002310053, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 5}
+[jobrunner gpu 18:38:31] 0, 0 %, 1408 MiB, 24463 MiB, 45.00
+rep 0 mols 250000 match_wall 10.31s build 5.5s clk_med 225.0 min 180.0 mem 19712.0
+[jobrunner gpu 18:39:31] 0, 0 %, 1408 MiB, 24463 MiB, 43.20
+[jobrunner gpu 18:40:31] 0, 0 %, 1344 MiB, 24463 MiB, 42.70
+[jobrunner gpu 18:41:31] 0, 61 %, 19968 MiB, 24463 MiB, 48.40
+[jobrunner gpu 18:42:31] 0, 0 %, 1376 MiB, 24463 MiB, 43.70
+[jobrunner gpu 18:43:31] 0, 49 %, 15392 MiB, 24463 MiB, 46.20
+rep 1 mols 2854800 match_wall 133.26s build 58.0s clk_med 225.0 min 172.0 mem 20032.0
+[jobrunner gpu 18:44:31] 0, 0 %, 1376 MiB, 24463 MiB, 43.10
+[jobrunner gpu 18:45:31] 0, 0 %, 1472 MiB, 24463 MiB, 44.60
+[jobrunner gpu 18:46:31] 0, 0 %, 1376 MiB, 24463 MiB, 42.00
+[jobrunner gpu 18:47:32] 0, 0 %, 19968 MiB, 24463 MiB, 47.50
+[jobrunner gpu 18:48:32] 0, 0 %, 1440 MiB, 24463 MiB, 43.90
+rep 2 mols 2854800 match_wall 138.21s build 57.1s clk_med 225.0 min 172.0 mem 19968.0
+[jobrunner gpu 18:49:32] 0, 46 %, 15904 MiB, 24463 MiB, 48.00
+[jobrunner gpu 18:50:32] 0, 5 %, 19808 MiB, 24463 MiB, 45.00
+[jobrunner gpu 18:51:32] 0, 24 %, 19904 MiB, 24463 MiB, 45.70
+[jobrunner gpu 18:52:32] 0, 0 %, 1376 MiB, 24463 MiB, 42.10
+[jobrunner gpu 18:53:32] 0, 76 %, 15872 MiB, 24463 MiB, 43.60
+rep 3 mols 2854800 match_wall 138.72s build 55.9s clk_med 225.0 min 172.0 mem 20000.0
+[jobrunner gpu 18:54:32] 0, 0 %, 1344 MiB, 24463 MiB, 42.30
+[jobrunner gpu 18:55:32] 0, 0 %, 1312 MiB, 24463 MiB, 42.40
+[jobrunner gpu 18:56:32] 0, 36 %, 15712 MiB, 24463 MiB, 45.30
+[jobrunner gpu 18:57:32] 0, 0 %, 1376 MiB, 24463 MiB, 43.50
+[jobrunner gpu 18:58:32] 0, 0 %, 1440 MiB, 24463 MiB, 41.90
+rep 4 mols 2854800 match_wall 134.03s build 56.7s clk_med 225.0 min 172.0 mem 20000.0
+[jobrunner gpu 18:59:32] 0, 34 %, 13088 MiB, 24463 MiB, 47.50
+[jobrunner gpu 19:00:33] 0, 0 %, 1344 MiB, 24463 MiB, 42.90
+[jobrunner gpu 19:01:33] 0, 0 %, 1376 MiB, 24463 MiB, 42.10
+[jobrunner gpu 19:02:33] 0, 61 %, 15520 MiB, 24463 MiB, 48.10
+[jobrunner gpu 19:03:33] 0, 67 %, 19904 MiB, 24463 MiB, 48.00
+rep 5 mols 2854800 match_wall 137.04s build 56.4s clk_med 210.0 min 172.0 mem 19968.0
+median 137.04069792200244 cv 0.018132911587999553
+[jobrunner gpu 19:04:33] 0, 0 %, 475 MiB, 24463 MiB, 41.30
+disk->host load_s 5.308564885999658
+[jobrunner gpu 19:05:33] 0, 0 %, 742 MiB, 24463 MiB, 39.10
+[jobrunner gpu 19:06:33] 0, 0 %, 742 MiB, 24463 MiB, 37.40
+{"kernel_ms": 9534.756101608276, "n_escapes": 21242, "total_wall_s": 10.454425866999372, "fallback_tail_s": 0.00029037999775027856, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3217359600, "gt_hits": 17997871, "tool_hits": 17997871, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.324416207625657e-10}}
+[jobrunner gpu 19:07:33] 0, 0 %, 898 MiB, 24463 MiB, 40.00
+[jobrunner gpu 19:08:33] 0, 0 %, 898 MiB, 24463 MiB, 37.20
+[jobrunner gpu 19:09:33] 0, 0 %, 898 MiB, 24463 MiB, 36.30
+{"kernel_ms": 10083.659821510315, "n_escapes": 9016, "total_wall_s": 11.284884844000771, "fallback_tail_s": 0.00025724399893078953, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 0, "exactness": {"n_pairs": 3217359600, "gt_hits": 17997871, "tool_hits": 17997871, "FP": 0, "FN": 0, "disagreement_rate": 0.0, "rule_of_three_upper_95": 9.324416207625657e-10}}
+{"kernel_ms": 8253.101535320282, "n_escapes": 9016, "total_wall_s": 9.374788847002492, "fallback_tail_s": 0.00024417800159426406, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 1}
+{"kernel_ms": 8795.282779693604, "n_escapes": 21242, "total_wall_s": 9.620485555002233, "fallback_tail_s": 0.00033675200029392727, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 1}
+{"kernel_ms": 8710.633125305176, "n_escapes": 21242, "total_wall_s": 9.678446587000508, "fallback_tail_s": 0.00030593200062867254, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 2}
+[jobrunner gpu 19:10:33] 0, 91 %, 1890 MiB, 24463 MiB, 50.00
+{"kernel_ms": 11207.853342056274, "n_escapes": 9016, "total_wall_s": 12.331079726998723, "fallback_tail_s": 0.000326504999975441, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 2}
+{"kernel_ms": 11255.454563617706, "n_escapes": 9016, "total_wall_s": 11.920319737000682, "fallback_tail_s": 0.00027502800003276207, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 3}
+{"kernel_ms": 8821.76818561554, "n_escapes": 21242, "total_wall_s": 9.655666178001411, "fallback_tail_s": 0.00033608300145715475, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 3}
+{"kernel_ms": 8951.964276313782, "n_escapes": 21242, "total_wall_s": 10.019865116999426, "fallback_tail_s": 0.0003036519992747344, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 4}
+{"kernel_ms": 11286.33874130249, "n_escapes": 9016, "total_wall_s": 12.148651487997995, "fallback_tail_s": 0.00025433100017835386, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 4}
+{"kernel_ms": 11296.050395965576, "n_escapes": 9016, "total_wall_s": 12.202773236000212, "fallback_tail_s": 0.00032384899895987473, "mode": "pipeline_d2", "budget": 1000, "warps": 8, "repeat": 5}
+[jobrunner gpu 19:11:33] 0, 83 %, 1392 MiB, 24463 MiB, 53.10
+{"kernel_ms": 8935.106526374817, "n_escapes": 21242, "total_wall_s": 9.870488322998426, "fallback_tail_s": 0.00033931500001926906, "mode": "pipeline_c2", "budget": 300, "warps": 8, "repeat": 5}
+[jobrunner] job exp-003-20261121-183630-0h6q exit code 0 at 2026-11-22T03:11:43+00:00

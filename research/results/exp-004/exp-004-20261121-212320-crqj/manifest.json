@@ -1,0 +1,61 @@
+{
+  "id": "exp-004-20261121-212320-crqj",
+  "exp": "exp-004",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "-c",
+    "bash experiments/exp-004/e4_run.sh && <conda>/envs/cuda_smart/bin/python experiments/exp-004/e4_compare.py"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261121-212320-crqj",
+  "gpus": 1,
+  "cpus": 20,
+  "gpu_share": false,
+  "mem_gb": 16.0,
+  "gpu_ids": [
+    0
+  ],
+  "created": "2026-11-22T05:23:20+00:00",
+  "started": "2026-11-22T06:52:08+00:00",
+  "ended": "2026-11-22T06:57:50+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261121-212320-crqj.log",
+  "provenance": {
+    "commit": "7343758a6abd32b89ca400f37d8be43835f24474",
+    "base_commit": "fa85b255b348caec4f4f28fe8494b8e6421f0c66",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261121-212320-crqj",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "19 files changed, 860 insertions(+)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/cpu_F1/runs.jsonl",
+      "research/results/exp-004/exp-004-20261121-211006-wj9j/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211114-a9tk/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211557-axmm/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211728-l51l/manifest.json",
+      "research/results/exp-004/exp-004-20261121-211904-uf7j/manifest.json",
+      "research/results/exp-004/exp-004-20261121-212126-q1xf/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261121-211006-wj9j.log",
+      "research/results/exp-004/logs/exp-004-20261121-211557-axmm.log",
+      "research/results/exp-004/logs/exp-004-20261121-212126-q1xf.log"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261121-212320-crqj   # or: jobrunner job checkout exp-004-20261121-212320-crqj <dir>"
+}

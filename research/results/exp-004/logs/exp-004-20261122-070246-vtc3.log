@@ -1,0 +1,203 @@
+[jobrunner] job exp-004-20261122-070246-vtc3 start 2026-11-22T15:02:48+00:00 gpus=[0] cpus=6
+[jobrunner] code: f2f638dc69e86ed6159ebc3c3d13da2a93bd1767 (uncommitted changes snapshotted, base ebb55e910be3) run dir <job-runs>/exp-004-20261122-070246-vtc3
+[jobrunner] cmd: taskset -c 0-15 <conda>/envs/cuda_smart/bin/python experiments/exp-004/fuzz_gpu.py --batches 0:100 --arms nv --nv-api raw --out research/results/exp-004/fuzz_gpu_raw
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-070246-vtc3
+[jobrunner gpu 07:03:48] 0, 0 %, 470 MiB, 24463 MiB, 38.40
+[jobrunner gpu 07:04:48] 0, 0 %, 1321 MiB, 24463 MiB, 40.30
+{"batch": 0, "nv": [19112, 43589]}
+[jobrunner gpu 07:05:49] 0, 0 %, 1321 MiB, 24463 MiB, 40.80
+{"batch": 1, "nv": [6828, 48269]}
+[jobrunner gpu 07:06:49] 0, 0 %, 1321 MiB, 24463 MiB, 40.90
+{"batch": 2, "nv": [7229, 41407]}
+[jobrunner gpu 07:07:49] 0, 0 %, 1321 MiB, 24463 MiB, 40.90
+{"batch": 3, "nv": [43192, 8912]}
+[jobrunner gpu 07:08:49] 0, 0 %, 1321 MiB, 24463 MiB, 41.10
+{"batch": 4, "nv": [6285, 27151]}
+[jobrunner gpu 07:09:49] 0, 0 %, 1321 MiB, 24463 MiB, 41.90
+{"batch": 5, "nv": [13702, 22686]}
+[jobrunner gpu 07:10:49] 0, 0 %, 1321 MiB, 24463 MiB, 42.40
+{"batch": 6, "nv": [36175, 12646]}
+[jobrunner gpu 07:11:49] 0, 0 %, 1321 MiB, 24463 MiB, 42.10
+{"batch": 7, "nv": [27116, 60085]}
+[jobrunner gpu 07:12:49] 0, 0 %, 1321 MiB, 24463 MiB, 43.20
+{"batch": 8, "nv": [6372, 1313]}
+[jobrunner gpu 07:13:49] 0, 0 %, 1321 MiB, 24463 MiB, 43.70
+{"batch": 9, "nv": [10445, 44796]}
+[jobrunner gpu 07:14:50] 0, 0 %, 1321 MiB, 24463 MiB, 43.70
+{"batch": 10, "nv": [73875, 52282]}
+[jobrunner gpu 07:15:50] 0, 0 %, 1321 MiB, 24463 MiB, 43.20
+{"batch": 11, "nv": [75064, 64474]}
+[jobrunner gpu 07:16:50] 0, 0 %, 1321 MiB, 24463 MiB, 43.40
+{"batch": 12, "nv": [6843, 19929]}
+[jobrunner gpu 07:17:50] 0, 0 %, 1321 MiB, 24463 MiB, 43.30
+{"batch": 13, "nv": [66354, 6120]}
+[jobrunner gpu 07:18:50] 0, 0 %, 1321 MiB, 24463 MiB, 43.40
+{"batch": 14, "nv": [82388, 10149]}
+[jobrunner gpu 07:19:50] 0, 0 %, 1321 MiB, 24463 MiB, 42.90
+{"batch": 15, "nv": [44824, 66897]}
+[jobrunner gpu 07:20:50] 0, 0 %, 1321 MiB, 24463 MiB, 42.80
+{"batch": 16, "nv": [10615, 1114]}
+[jobrunner gpu 07:21:50] 0, 0 %, 1321 MiB, 24463 MiB, 42.40
+{"batch": 17, "nv": [11416, 24628]}
+[jobrunner gpu 07:22:50] 0, 0 %, 1321 MiB, 24463 MiB, 42.70
+{"batch": 18, "nv": [39269, 12411]}
+[jobrunner gpu 07:23:50] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 19, "nv": [8130, 56064]}
+[jobrunner gpu 07:24:51] 0, 0 %, 1321 MiB, 24463 MiB, 42.10
+{"batch": 20, "nv": [90837, 7166]}
+[jobrunner gpu 07:25:51] 0, 0 %, 1321 MiB, 24463 MiB, 41.60
+{"batch": 21, "nv": [5403, 34509]}
+[jobrunner gpu 07:26:51] 0, 0 %, 1321 MiB, 24463 MiB, 41.80
+{"batch": 22, "nv": [1061, 16952]}
+[jobrunner gpu 07:27:51] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 23, "nv": [326, 34487]}
+[jobrunner gpu 07:28:51] 0, 0 %, 1321 MiB, 24463 MiB, 41.90
+{"batch": 24, "nv": [19042, 76038]}
+[jobrunner gpu 07:29:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 25, "nv": [92791, 11918]}
+[jobrunner gpu 07:30:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.30
+{"batch": 26, "nv": [102201, 26043]}
+[jobrunner gpu 07:31:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 27, "nv": [2005, 49805]}
+[jobrunner gpu 07:32:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.60
+{"batch": 28, "nv": [9691, 27335]}
+[jobrunner gpu 07:33:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 29, "nv": [2133, 35739]}
+[jobrunner gpu 07:34:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 30, "nv": [54859, 42404]}
+[jobrunner gpu 07:35:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.40
+{"batch": 31, "nv": [2624, 13900]}
+[jobrunner gpu 07:36:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.20
+{"batch": 32, "nv": [7165, 23057]}
+{"batch": 33, "nv": [27524, 30475]}
+[jobrunner gpu 07:37:52] 0, 14 %, 1321 MiB, 24463 MiB, 43.60
+{"batch": 34, "nv": [51538, 39171]}
+[jobrunner gpu 07:38:52] 0, 17 %, 1321 MiB, 24463 MiB, 45.10
+{"batch": 35, "nv": [3106, 65610]}
+[jobrunner gpu 07:39:52] 0, 18 %, 1417 MiB, 24463 MiB, 43.90
+{"batch": 36, "nv": [55786, 38561]}
+[jobrunner gpu 07:40:52] 0, 28 %, 1417 MiB, 24463 MiB, 41.90
+{"batch": 37, "nv": [10619, 41576]}
+[jobrunner gpu 07:41:52] 0, 28 %, 1321 MiB, 24463 MiB, 43.50
+{"batch": 38, "nv": [34187, 37546]}
+[jobrunner gpu 07:42:52] 0, 18 %, 1321 MiB, 24463 MiB, 44.00
+{"batch": 39, "nv": [20460, 34365]}
+[jobrunner gpu 07:43:52] 0, 29 %, 1321 MiB, 24463 MiB, 45.40
+{"batch": 40, "nv": [19923, 22006]}
+[jobrunner gpu 07:44:52] 0, 0 %, 1321 MiB, 24463 MiB, 45.40
+{"batch": 41, "nv": [5291, 70529]}
+[jobrunner gpu 07:45:52] 0, 0 %, 1321 MiB, 24463 MiB, 43.60
+{"batch": 42, "nv": [58270, 27046]}
+[jobrunner gpu 07:46:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.90
+{"batch": 43, "nv": [0, 29506]}
+[jobrunner gpu 07:47:52] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 44, "nv": [1109, 26691]}
+[jobrunner gpu 07:48:53] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 45, "nv": [5966, 42638]}
+[jobrunner gpu 07:49:53] 0, 0 %, 1321 MiB, 24463 MiB, 41.70
+{"batch": 46, "nv": [1039, 57867]}
+[jobrunner gpu 07:50:53] 0, 0 %, 1321 MiB, 24463 MiB, 41.60
+{"batch": 47, "nv": [11970, 43597]}
+{"batch": 48, "nv": [51387, 36822]}
+[jobrunner gpu 07:51:53] 0, 27 %, 1321 MiB, 24463 MiB, 42.40
+[jobrunner gpu 07:52:53] 0, 0 %, 1321 MiB, 24463 MiB, 40.60
+{"batch": 49, "nv": [171773, 40949]}
+{"batch": 50, "nv": [53874, 18892]}
+[jobrunner gpu 07:53:53] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 51, "nv": [11644, 22848]}
+[jobrunner gpu 07:54:53] 0, 11 %, 1321 MiB, 24463 MiB, 44.20
+{"batch": 52, "nv": [11025, 35008]}
+[jobrunner gpu 07:55:53] 0, 16 %, 1417 MiB, 24463 MiB, 45.00
+{"batch": 53, "nv": [5765, 21321]}
+[jobrunner gpu 07:56:53] 0, 91 %, 10249 MiB, 24463 MiB, 49.80
+{"batch": 54, "nv": [9336, 47320]}
+[jobrunner gpu 07:57:53] 0, 74 %, 9673 MiB, 24463 MiB, 48.80
+{"batch": 55, "nv": [33006, 35830]}
+[jobrunner gpu 07:58:53] 0, 90 %, 10185 MiB, 24463 MiB, 46.40
+{"batch": 56, "nv": [55889, 21785]}
+[jobrunner gpu 07:59:53] 0, 0 %, 1321 MiB, 24463 MiB, 44.30
+{"batch": 57, "nv": [54897, 10241]}
+[jobrunner gpu 08:00:53] 0, 0 %, 1321 MiB, 24463 MiB, 44.00
+{"batch": 58, "nv": [1261, 38236]}
+[jobrunner gpu 08:01:53] 0, 0 %, 1321 MiB, 24463 MiB, 43.50
+{"batch": 59, "nv": [12741, 27103]}
+[jobrunner gpu 08:02:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 60, "nv": [24555, 14877]}
+[jobrunner gpu 08:03:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 61, "nv": [95482, 18106]}
+[jobrunner gpu 08:04:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.90
+{"batch": 62, "nv": [14458, 19072]}
+[jobrunner gpu 08:05:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.20
+{"batch": 63, "nv": [9951, 17641]}
+[jobrunner gpu 08:06:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.60
+{"batch": 64, "nv": [7461, 36464]}
+[jobrunner gpu 08:07:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.50
+{"batch": 65, "nv": [4348, 64831]}
+[jobrunner gpu 08:08:54] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 66, "nv": [11977, 24430]}
+[jobrunner gpu 08:09:54] 0, 0 %, 1321 MiB, 24463 MiB, 41.60
+{"batch": 67, "nv": [443, 35647]}
+[jobrunner gpu 08:10:54] 0, 0 %, 1321 MiB, 24463 MiB, 41.40
+{"batch": 68, "nv": [9495, 18769]}
+[jobrunner gpu 08:11:55] 0, 0 %, 1321 MiB, 24463 MiB, 40.90
+{"batch": 69, "nv": [271, 62394]}
+[jobrunner gpu 08:12:55] 0, 0 %, 1321 MiB, 24463 MiB, 41.00
+{"batch": 70, "nv": [3338, 72364]}
+[jobrunner gpu 08:13:55] 0, 0 %, 1321 MiB, 24463 MiB, 40.60
+{"batch": 71, "nv": [7646, 878]}
+[jobrunner gpu 08:14:55] 0, 0 %, 1321 MiB, 24463 MiB, 40.80
+{"batch": 72, "nv": [3555, 63478]}
+[jobrunner gpu 08:15:55] 0, 0 %, 1321 MiB, 24463 MiB, 40.90
+{"batch": 73, "nv": [11828, 73180]}
+{"batch": 74, "nv": [779, 30527]}
+[jobrunner gpu 08:16:55] 0, 0 %, 1321 MiB, 24463 MiB, 41.50
+{"batch": 75, "nv": [4807, 37182]}
+[jobrunner gpu 08:17:55] 0, 18 %, 1705 MiB, 24463 MiB, 45.30
+{"batch": 76, "nv": [7369, 20994]}
+[jobrunner gpu 08:18:55] 0, 30 %, 1321 MiB, 24463 MiB, 47.10
+{"batch": 77, "nv": [13566, 32319]}
+[jobrunner gpu 08:19:55] 0, 62 %, 10537 MiB, 24463 MiB, 49.30
+{"batch": 78, "nv": [2072, 14236]}
+[jobrunner gpu 08:20:55] 0, 0 %, 1321 MiB, 24463 MiB, 45.00
+{"batch": 79, "nv": [14536, 40350]}
+[jobrunner gpu 08:21:56] 0, 0 %, 1321 MiB, 24463 MiB, 44.90
+{"batch": 80, "nv": [9863, 54733]}
+[jobrunner gpu 08:22:56] 0, 0 %, 1321 MiB, 24463 MiB, 43.90
+{"batch": 81, "nv": [10749, 9449]}
+[jobrunner gpu 08:23:56] 0, 0 %, 1321 MiB, 24463 MiB, 43.00
+{"batch": 82, "nv": [55601, 32362]}
+[jobrunner gpu 08:24:56] 0, 0 %, 1321 MiB, 24463 MiB, 43.20
+{"batch": 83, "nv": [15557, 31583]}
+[jobrunner gpu 08:25:56] 0, 0 %, 1321 MiB, 24463 MiB, 43.70
+{"batch": 84, "nv": [13351, 34089]}
+[jobrunner gpu 08:26:56] 0, 0 %, 1321 MiB, 24463 MiB, 43.80
+{"batch": 85, "nv": [23633, 8469]}
+[jobrunner gpu 08:27:57] 0, 0 %, 1321 MiB, 24463 MiB, 46.40
+{"batch": 86, "nv": [8430, 79313]}
+[jobrunner gpu 08:28:57] 0, 0 %, 1321 MiB, 24463 MiB, 44.20
+{"batch": 87, "nv": [13065, 44566]}
+[jobrunner gpu 08:29:57] 0, 0 %, 1321 MiB, 24463 MiB, 44.90
+{"batch": 88, "nv": [41004, 44114]}
+[jobrunner gpu 08:30:57] 0, 0 %, 1321 MiB, 24463 MiB, 43.00
+{"batch": 89, "nv": [14969, 50420]}
+[jobrunner gpu 08:31:57] 0, 0 %, 1321 MiB, 24463 MiB, 42.90
+{"batch": 90, "nv": [101697, 99300]}
+[jobrunner gpu 08:32:57] 0, 0 %, 1321 MiB, 24463 MiB, 42.60
+{"batch": 91, "nv": [15099, 20410]}
+[jobrunner gpu 08:33:57] 0, 0 %, 1321 MiB, 24463 MiB, 41.60
+{"batch": 92, "nv": [58652, 20000]}
+[jobrunner gpu 08:34:57] 0, 0 %, 1321 MiB, 24463 MiB, 41.70
+{"batch": 93, "nv": [52142, 36643]}
+[jobrunner gpu 08:35:57] 0, 0 %, 1321 MiB, 24463 MiB, 41.50
+{"batch": 94, "nv": [35260, 11345]}
+[jobrunner gpu 08:36:57] 0, 0 %, 1321 MiB, 24463 MiB, 41.20
+{"batch": 95, "nv": [46000, 35621]}
+[jobrunner gpu 08:37:57] 0, 0 %, 1321 MiB, 24463 MiB, 41.60
+{"batch": 96, "nv": [772, 7248]}
+[jobrunner gpu 08:38:58] 0, 0 %, 1321 MiB, 24463 MiB, 41.10
+{"batch": 97, "nv": [125669, 35037]}
+[jobrunner gpu 08:39:58] 0, 0 %, 1321 MiB, 24463 MiB, 41.80
+{"batch": 98, "nv": [77141, 21197]}
+[jobrunner gpu 08:40:58] 0, 0 %, 1321 MiB, 24463 MiB, 42.00
+{"batch": 99, "nv": [13636, 37755]}
+[jobrunner] job exp-004-20261122-070246-vtc3 exit code 0 at 2026-11-22T16:41:03+00:00

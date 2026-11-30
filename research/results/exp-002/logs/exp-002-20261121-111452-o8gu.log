@@ -1,0 +1,17 @@
+[jobrunner] job exp-002-20261121-111452-o8gu start 2026-11-21T20:33:58+00:00 gpus=[] cpus=4
+[jobrunner] code: 222cac12a1107e57da1e12f1d028cb09792e4a13 (uncommitted changes snapshotted, base 3569a9defc4c) run dir <job-runs>/exp-002-20261121-111452-o8gu
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-002/pack_all.py --procs 4 --out data/chembl36/packed
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-002/exp-002-20261121-111452-o8gu
+0 {1: 245896, 2: 2860} 1244 22s
+1 {1: 488420, 2: 8941} 2639 44s
+2 {1: 730862, 2: 14645} 4493 67s
+3 {1: 967698, 2: 25000} 7302 92s
+4 {1: 1215221, 2: 26793} 7986 113s
+5 {1: 1458242, 2: 32317} 9441 136s
+6 {1: 1706697, 2: 33785} 9518 160s
+7 {1: 1954505, 2: 35432} 10063 183s
+8 {1: 2196173, 2: 42043} 11784 206s
+9 {1: 2441667, 2: 45570} 12763 228s
+10 {1: 2685770, 2: 49380} 14850 252s
+11 {1: 2786517, 2: 52390} 15893 263s
+[jobrunner] job exp-002-20261121-111452-o8gu exit code 0 at 2026-11-21T20:38:21+00:00

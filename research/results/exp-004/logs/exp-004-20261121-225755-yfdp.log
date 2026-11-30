@@ -1,0 +1,31 @@
+[jobrunner] job exp-004-20261121-225755-yfdp start 2026-11-22T06:57:55+00:00 gpus=[] cpus=18
+[jobrunner] code: 93c3c4c64e86735c66e82b75cee2c6f3a5a06c19 (uncommitted changes snapshotted, base 5825317679f6) run dir <job-runs>/exp-004-20261121-225755-yfdp
+[jobrunner] cmd: bash experiments/exp-004/run_f3.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-225755-yfdp
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+[jobrunner] job exp-004-20261121-225755-yfdp exit code 0 at 2026-11-22T07:01:15+00:00

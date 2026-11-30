@@ -1,0 +1,8 @@
+disk->host load_s 0.0819625520016416
+split catalog 'grouped': 1 parts
+GPU-unsupported (RDKit path): 0 patterns
+{"kernel_ms": 408.4203586578369, "n_escapes": 1565, "total_wall_s": 0.5336870109968004, "fallback_tail_s": 0.07933382000192069, "exactness": {"tool_hits": 499481, "gt_hits": 499481, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_a0p+grouped", "budget": 300, "warps": 8, "repeat": 0}
+{"kernel_ms": 99.67590618133545, "n_escapes": 6, "total_wall_s": 0.12893441400228767, "fallback_tail_s": 0.0005693749990314245, "exactness": {"tool_hits": 499481, "gt_hits": 499481, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_b2+grouped", "budget": 300, "warps": 8, "repeat": 0}
+{"kernel_ms": 96.58573150634766, "n_escapes": 6, "total_wall_s": 0.12172865000320598, "fallback_tail_s": 0.00047451600403292105, "exactness": {"tool_hits": 499481, "gt_hits": 499481, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_c2+grouped", "budget": 300, "warps": 8, "repeat": 0}
+{"kernel_ms": 137.49593830108643, "n_escapes": 0, "total_wall_s": 0.16880613999819616, "fallback_tail_s": 0.00019344400061527267, "exactness": {"tool_hits": 499481, "gt_hits": 499481, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_d2+grouped", "budget": 1000, "warps": 8, "repeat": 0}
+{"kernel_ms": 159.06259632110596, "n_escapes": 0, "total_wall_s": 0.18704893300309777, "fallback_tail_s": 0.00020045400015078485, "exactness": {"tool_hits": 499481, "gt_hits": 499481, "checksum_match": true, "FP": 0, "FN": 0}, "mode": "pipeline_d2_nofilter+grouped", "budget": 1000, "warps": 8, "repeat": 0}

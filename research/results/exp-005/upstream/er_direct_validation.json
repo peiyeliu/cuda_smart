@@ -1,0 +1,155 @@
+[
+ {
+  "pattern": 83,
+  "smarts": "*-!:[a]:*:[a]-!:*",
+  "example_molecules": [
+   27,
+   70,
+   84
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 14,
+  "raw_reparsed_vs_rdkit_disagree": 14,
+  "lib_stored_vs_rdkit_disagree": 14,
+  "lib_reparsed_vs_rdkit_disagree": 14
+ },
+ {
+  "pattern": 222,
+  "smarts": "*-!:[a]:*:*:[a]-!:*",
+  "example_molecules": [
+   92,
+   139,
+   206
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 9,
+  "raw_reparsed_vs_rdkit_disagree": 9,
+  "lib_stored_vs_rdkit_disagree": 9,
+  "lib_reparsed_vs_rdkit_disagree": 9
+ },
+ {
+  "pattern": 255,
+  "smarts": "[C;D3;R;$([C]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=;!@[N,O,S]);$(N([#6;!D1;R])[#6;!D1;R]!=,@[!D1])]",
+  "example_molecules": [
+   2108,
+   2436,
+   2556
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 4,
+  "raw_reparsed_vs_rdkit_disagree": 4,
+  "lib_stored_vs_rdkit_disagree": 4,
+  "lib_reparsed_vs_rdkit_disagree": 4
+ },
+ {
+  "pattern": 273,
+  "smarts": "[c;X3;R;!$([c]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=;!@[N,O,S]);$(N([#6;!D1])[#6;!D1;R]!=,@[!D1])]",
+  "example_molecules": [
+   0,
+   4,
+   20
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 31,
+  "raw_reparsed_vs_rdkit_disagree": 31,
+  "lib_stored_vs_rdkit_disagree": 31,
+  "lib_reparsed_vs_rdkit_disagree": 31
+ },
+ {
+  "pattern": 312,
+  "smarts": "[c;X3;R;$([c]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=;!@[N,O,S]);$(N([#6;!D1;R])[#6;!D1;R]!=,@[!D1])]",
+  "example_molecules": [
+   42,
+   114,
+   125
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 16,
+  "raw_reparsed_vs_rdkit_disagree": 16,
+  "lib_stored_vs_rdkit_disagree": 16,
+  "lib_reparsed_vs_rdkit_disagree": 16
+ },
+ {
+  "pattern": 431,
+  "smarts": "*-!:aaaa-!:*",
+  "example_molecules": [
+   92,
+   139,
+   206
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 8,
+  "raw_reparsed_vs_rdkit_disagree": 8,
+  "lib_stored_vs_rdkit_disagree": 8,
+  "lib_reparsed_vs_rdkit_disagree": 8
+ },
+ {
+  "pattern": 542,
+  "smarts": "*-!:aaa-!:*",
+  "example_molecules": [
+   27,
+   70,
+   84
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 18,
+  "raw_reparsed_vs_rdkit_disagree": 18,
+  "lib_stored_vs_rdkit_disagree": 18,
+  "lib_reparsed_vs_rdkit_disagree": 18
+ },
+ {
+  "pattern": 543,
+  "smarts": "[C;D3;R;$([C]@[N,n,S,s,O,o])]-;!@[N;X3;!D1;!$(NC=;!@[N,O,S]);$(N([#6;!D1])[#6;!D1;R]!=,@[!D1])]",
+  "example_molecules": [
+   2108,
+   2436,
+   2556
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 3,
+  "raw_reparsed_vs_rdkit_disagree": 3,
+  "lib_stored_vs_rdkit_disagree": 3,
+  "lib_reparsed_vs_rdkit_disagree": 3
+ },
+ {
+  "pattern": 615,
+  "smarts": "*-!:aa-!:*",
+  "example_molecules": [
+   31,
+   83,
+   92
+  ],
+  "n_checked": 403,
+  "rdkit_equals_gt": true,
+  "rdkit_stored_vs_reparsed_differ": 0,
+  "raw_stored_equals_campaign": true,
+  "raw_stored_vs_rdkit_disagree": 20,
+  "raw_reparsed_vs_rdkit_disagree": 20,
+  "lib_stored_vs_rdkit_disagree": 20,
+  "lib_reparsed_vs_rdkit_disagree": 20
+ }
+]

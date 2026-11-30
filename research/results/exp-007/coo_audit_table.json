@@ -1,0 +1,72 @@
+[
+ {
+  "config": "ChEMBL 100k x1155, packed256_100k --merge 100000 (H1/T2/A/rule7)",
+  "chunks": 3,
+  "mols": 99871,
+  "pairs": 638618,
+  "pairs_per_mol": 6.394428813168988,
+  "max_pairs_over_cap": 0.39288926067885543,
+  "chunks_relaunched": 0,
+  "pairs_in_relaunched_chunks": 0
+ },
+ {
+  "config": "ChEMBL 100k x1155, packed_100k (<=128-atom path) --merge 100000",
+  "chunks": 2,
+  "mols": 99414,
+  "pairs": 633152,
+  "pairs_per_mol": 6.368841410666506,
+  "max_pairs_over_cap": 0.39288926067885543,
+  "chunks_relaunched": 0,
+  "pairs_in_relaunched_chunks": 0
+ },
+ {
+  "config": "ChEMBL full x1155, packed256 chunks (H1/T2/A)",
+  "chunks": 36,
+  "mols": 2851501,
+  "pairs": 18249707,
+  "pairs_per_mol": 6.400035279664991,
+  "max_pairs_over_cap": 0.6887162517531557,
+  "chunks_relaunched": 0,
+  "pairs_in_relaunched_chunks": 0
+ },
+ {
+  "config": "ChEMBL full x1155, packed (<=128 path)",
+  "chunks": 24,
+  "mols": 2838907,
+  "pairs": 18094750,
+  "pairs_per_mol": 6.37384387723867,
+  "max_pairs_over_cap": 0.6887162517531557,
+  "chunks_relaunched": 0,
+  "pairs_in_relaunched_chunks": 0
+ },
+ {
+  "config": "ZINC-10M x1155 union, packed256 chunks (Zg)",
+  "chunks": 40,
+  "mols": 10000000,
+  "pairs": 51744860,
+  "pairs_per_mol": 5.174486,
+  "max_pairs_over_cap": 0.36721825,
+  "chunks_relaunched": 0,
+  "pairs_in_relaunched_chunks": 0
+ },
+ {
+  "config": "ZINC-10M x PAINS, packed256 chunks (Zg)",
+  "chunks": 40,
+  "mols": 10000000,
+  "pairs": 96258,
+  "pairs_per_mol": 0.0096258,
+  "max_pairs_over_cap": 0.00150275,
+  "chunks_relaunched": 0,
+  "pairs_in_relaunched_chunks": 0
+ },
+ {
+  "config": "E&R x619, one chunk (T2, ER_rerun)",
+  "chunks": 1,
+  "mols": 114901,
+  "pairs": 6597667,
+  "pairs_per_mol": 57.42044890819053,
+  "max_pairs_over_cap": 3.588778056761908,
+  "chunks_relaunched": 1,
+  "pairs_in_relaunched_chunks": 6597667
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "c2": {
+  "v1_vs_v0": {
+   "only_v0": 6,
+   "only_variant": 11
+  },
+  "v2_vs_v0": {
+   "only_v0": 6,
+   "only_variant": 11
+  },
+  "v3_vs_v0": {
+   "only_v0": 0,
+   "only_variant": 0
+  },
+  "v0_hits": 6411850,
+  "v0_vs_RDKit_GT": {
+   "FP": 0,
+   "FN": 0,
+   "gt_hits": 6411850
+  }
+ },
+ "d2": {
+  "v1_vs_v0": {
+   "only_v0": 6,
+   "only_variant": 11
+  },
+  "v2_vs_v0": {
+   "only_v0": 6,
+   "only_variant": 11
+  },
+  "v3_vs_v0": {
+   "only_v0": 0,
+   "only_variant": 0
+  },
+  "v0_hits": 6411850,
+  "v0_vs_RDKit_GT": {
+   "FP": 0,
+   "FN": 0,
+   "gt_hits": 6411850
+  }
+ }
+}

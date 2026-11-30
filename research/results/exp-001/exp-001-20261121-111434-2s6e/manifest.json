@@ -1,0 +1,53 @@
+{
+  "id": "exp-001-20261121-111434-2s6e",
+  "exp": "exp-001",
+  "owner": "<worker-1>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "experiments/exp-001/run_clean_then_r3.sh"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-001-20261121-111434-2s6e",
+  "gpus": 0,
+  "cpus": 22,
+  "gpu_share": false,
+  "mem_gb": 0,
+  "gpu_ids": [],
+  "created": "2026-11-21T19:14:34+00:00",
+  "started": "2026-11-21T19:14:35+00:00",
+  "ended": "2026-11-21T20:33:56+00:00",
+  "log": "<repo>/research/results/exp-001/logs/exp-001-20261121-111434-2s6e.log",
+  "provenance": {
+    "commit": "746dcc6f0a4fefcc7cf061ad95d3a0ce8e1b5d3c",
+    "base_commit": "ee101292cbd7d66e3d9b7c6c62ba1bef11a67a27",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-001-20261121-111434-2s6e",
+    "excluded_large_files": [],
+    "changes": "20 files changed, 2780 insertions(+), 3 deletions(-)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "experiments/exp-001/run_clean_then_r3.sh",
+      "paper/main.tex",
+      "research/results/exp-001/exp-001-20261121-102633-6daa/manifest.json",
+      "research/results/exp-001/exp-001-20261121-102739-chts/manifest.json",
+      "research/results/exp-001/logs/cpufreq_r1r2_clean.csv",
+      "research/results/exp-001/logs/exp-001-20261121-010535-k2rn.log",
+      "research/results/exp-001/logs/exp-001-20261121-102633-6daa.log",
+      "research/results/exp-001/runs.jsonl",
+      "tests/exp002/perf_tile.py"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-001-20261121-111434-2s6e   # or: jobrunner job checkout exp-001-20261121-111434-2s6e <dir>"
+}

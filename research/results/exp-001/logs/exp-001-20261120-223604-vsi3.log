@@ -1,0 +1,5 @@
+[jobrunner] job exp-001-20261120-223604-vsi3 start 2026-11-21T06:36:05+00:00 gpus=[0] cpus=8
+[jobrunner] code: 483dc887a2311cae2580b6106fe7b479e23428d5 (uncommitted changes snapshotted, base c8b7d3436156) run dir <job-runs>/exp-001-20261120-223604-vsi3
+[jobrunner] cmd: bash experiments/exp-001/e3_full.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261120-223604-vsi3
+[jobrunner] job exp-001-20261120-223604-vsi3 exit code -15 at 2026-11-21T06:37:02+00:00

@@ -1,0 +1,56 @@
+[build-system]
+requires = ["scikit-build-core>=0.10"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "cuda-smarts"
+version = "0.1.0"
+description = "Batched SMARTS substructure matching with CUDA acceleration and RDKit fallback."
+readme = "README.md"
+# tested: Python 3.13.18 and 3.14.10, NumPy 2.5.5, RDKit 2026.03.6, pytest 9.2.0 (the environments of the paper's experiments)
+requires-python = ">=3.13,<3.15"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Peiye Liu" }]
+keywords = ["cuda", "rdkit", "smarts", "cheminformatics", "substructure"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = ["numpy>=2.5,<2.6"]
+
+[project.optional-dependencies]
+rdkit = ["rdkit==2026.3.6"]
+dev = ["pytest>=9.2,<10", "ruff>=0.4"]
+bench = ["rich>=13"]
+
+[project.urls]
+Repository = "https://github.com/peiyeliu/cuda_smart"
+
+[tool.scikit-build]
+wheel.packages = ["python/cuda_smarts"]
+cmake.build-type = "Release"
+cmake.define.WITH_CUDA = {env = "WITH_CUDA", default = "OFF"}
+cmake.define.WITH_NATIVE_PACKER = {env = "WITH_NATIVE_PACKER", default = "OFF"}
+cmake.define.NATIVE_ARCH = {env = "NATIVE_ARCH", default = "OFF"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not gpu and not slow and not baseline'"
+markers = [
+  "gpu: needs a CUDA GPU and the CUDA library (WITH_CUDA=ON)",
+  "slow: long-running",
+  "baseline: needs nvMolKit 0.7.0",
+]
+pythonpath = ["python"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

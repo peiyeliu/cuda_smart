@@ -1,0 +1,7 @@
+[jobrunner] job exp-005-20261122-180713-4ydp start 2026-11-23T02:07:16+00:00 gpus=[] cpus=4
+[jobrunner] code: ce8e06084bfae08e14d5d5e5ed6dd1b0e89f1ded (uncommitted changes snapshotted, base 8ac72ec208be) run dir <job-runs>/exp-005-20261122-180713-4ydp
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python experiments/exp-005/e0_prepare.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-005/exp-005-20261122-180713-4ydp
+{"molecules_file": 114901, "parsed": 114901, "failed": 0, "fail_rate": 0.0, "heavy_mean": 23.89772064646957, "heavy_pcts": {"1": 11.0, "25": 20.0, "50": 23.0, "75": 27.0, "99": 41.0, "99.9": 50.0}, "heavy_max": 58, "n_gt64": 0, "n_gt128": 0, "n_gt256": 0, "queries_file": 619, "queries_parsed": 619, "queries_failed": 0, "query_atoms_mean": 5.520193861066236, "query_atoms_max": 27, "single_atom_queries": 0, "recursive_queries": 127, "pairs": 71123719, "compiled_supported": 616, "compiler_rejected": 3, "K": 347, "R": 174}
+[jobrunner] job exp-005-20261122-180713-4ydp exit code 0 at 2026-11-23T02:07:23+00:00
+[jobrunner] 2 file(s) written inside the run dir were moved to <repo>/research/results/exp-005/exp-005-20261122-180713-4ydp/worktree-outputs

@@ -1,0 +1,32 @@
+{
+ "molecules_file": 114901,
+ "parsed": 114901,
+ "failed": 0,
+ "fail_rate": 0.0,
+ "heavy_mean": 23.89772064646957,
+ "heavy_pcts": {
+  "1": 11.0,
+  "25": 20.0,
+  "50": 23.0,
+  "75": 27.0,
+  "99": 41.0,
+  "99.9": 50.0
+ },
+ "heavy_max": 58,
+ "n_gt64": 0,
+ "n_gt128": 0,
+ "n_gt256": 0,
+ "queries_file": 619,
+ "queries_parsed": 619,
+ "queries_failed": 0,
+ "query_atoms_mean": 5.520193861066236,
+ "query_atoms_max": 27,
+ "single_atom_queries": 0,
+ "recursive_queries": 127,
+ "pairs": 71123719,
+ "compiled_supported": 616,
+ "compiler_rejected": 3,
+ "K": 347,
+ "R": 174,
+ "rejected_reasons": {}
+}

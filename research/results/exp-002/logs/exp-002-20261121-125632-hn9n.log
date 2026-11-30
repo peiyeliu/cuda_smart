@@ -1,0 +1,9 @@
+[jobrunner] job exp-002-20261121-125632-hn9n start 2026-11-21T21:09:23+00:00 gpus=[] cpus=4
+[jobrunner] code: e181d278141982bbf1742cebafd333eb0dacc4af (uncommitted changes snapshotted, base 76bf0f010e99) run dir <job-runs>/exp-002-20261121-125632-hn9n
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-002/test_compile_ref.py 1000 4
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-002/exp-002-20261121-125632-hn9n
+supported 1155 / 1155 preds 552 recs 366 reasons {}
+mols 953 FP 0 FN 0 time 32s
+[]
+[]
+[jobrunner] job exp-002-20261121-125632-hn9n exit code 0 at 2026-11-21T21:10:27+00:00

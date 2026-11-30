@@ -1,0 +1,19 @@
+{
+ "v1": {
+  "only_orig": 0,
+  "only_variant": 0
+ },
+ "v2": {
+  "only_orig": 0,
+  "only_variant": 0
+ },
+ "v3": {
+  "only_orig": 0,
+  "only_variant": 0
+ },
+ "orig_vs_rdkit": {
+  "FP": 0,
+  "FN": 1
+ },
+ "hits_orig": 68757
+}

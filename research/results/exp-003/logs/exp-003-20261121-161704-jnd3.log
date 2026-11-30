@@ -1,0 +1,6 @@
+[jobrunner] job exp-003-20261121-161704-jnd3 start 2026-11-22T00:18:30+00:00 gpus=[] cpus=8
+[jobrunner] code: af1587076633152569c4b5bd5aa804975643c27e (uncommitted changes snapshotted, base a9f5c27b363b) run dir <job-runs>/exp-003-20261121-161704-jnd3
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-003/pack_all.py --procs 8 --out data/chembl36/packed256
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-161704-jnd3
+{1: 2786517, 2: 52390, 4: 12594} 3299 155.46938681602478
+[jobrunner] job exp-003-20261121-161704-jnd3 exit code 0 at 2026-11-22T00:21:05+00:00

@@ -1,0 +1,36 @@
+[jobrunner] job exp-006-20261128-061115-55nh start 2026-11-28T14:11:18+00:00 gpus=[0] cpus=22
+[jobrunner] code: fbc1cebd6af376c941f4970bd4b1920d669adc99 (uncommitted changes snapshotted, base a8c0b5a0f875) run dir <job-runs>/exp-006-20261128-061115-55nh
+[jobrunner] cmd: bash <scratch>/gpucheck.sh <scratch>
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-006/exp-006-20261128-061115-55nh
+1910550 [<worker-1>] release: exp-010 requirements list skfp's missing dependencies
+=== GPU/slow tests, installed package
+[jobrunner gpu 06:12:18] 0, 0 %, 1549 MiB, 24463 MiB, 36.10
+.....ss.....sss........sss..............................                 [100%]
+=========================== short test summary info ============================
+SKIPPED [2] tests/gpu/test_baselines.py:26: nvMolKit not installed
+SKIPPED [3] tests/gpu/test_er_slice.py:10: E&R data not downloaded
+SKIPPED [3] tests/gpu/test_exp010_limits.py:67: ChEMBL chunks not present
+48 passed, 8 skipped, 39 deselected in 61.76s (0:01:01)
+=== adapters_smoke.py (env_exp010; native libraries built from the clone into an empty cache)
+[jobrunner gpu 06:13:18] 0, 4 %, 852 MiB, 24463 MiB, 38.30
+[jobrunner gpu 06:14:18] 0, 0 %, 1287 MiB, 24463 MiB, 38.10
+w1a cpu N 1000 M 2458 diff 0 [] digest_equal True lib 41.4s ours 8.7s compile 5.2s rdkit_pat 28 sub 0 esc 0 rdkit_mols 1 relaunch 0 0
+w1a cuda N 1000 M 2458 diff 0 [] digest_equal True lib 41.4s ours 39.0s compile 5.5s rdkit_pat 28 sub 3 esc 2 rdkit_mols 1 relaunch 0 0
+w1b cpu N 1000 M 1251 diff 0 [] digest_equal True lib 1.7s ours 3.8s compile 2.3s rdkit_pat 25 sub 0 esc 0 rdkit_mols 1 relaunch 0 0
+w1b cpu warm diff 0 True
+w1b cuda N 1000 M 1251 diff 0 [] digest_equal True lib 1.7s ours 3.0s compile 2.4s rdkit_pat 25 sub 1 esc 2 rdkit_mols 1 relaunch 0 0
+w1b cuda warm diff 0 True
+w1b_default cpu N 1000 M 91 diff 0 [] digest_equal True lib 0.2s ours 0.4s compile 0.0s rdkit_pat 0 sub 0 esc 0 rdkit_mols 1 relaunch 0 0
+w1b_default cpu warm diff 0 True
+w1b_default cuda N 1000 M 91 diff 0 [] digest_equal True lib 0.2s ours 0.6s compile 0.1s rdkit_pat 0 sub 1 esc 0 rdkit_mols 1 relaunch 0 0
+w1b_default cuda warm diff 0 True
+w2 cpu N 1000 M 4860 diff 0 [] digest_equal True lib 4.8s ours 9.4s compile 8.8s rdkit_pat 2 sub 0 esc 0 rdkit_mols 0 relaunch 0 0
+w2 cuda N 1000 M 4860 diff 0 [] digest_equal True lib 4.8s ours 11.1s compile 9.7s rdkit_pat 2 sub 4 esc 0 rdkit_mols 0 relaunch 0 0
+nc cpu N 1000 M 85 diff 0 [] digest_equal True lib 0.2s ours 0.4s compile 0.0s rdkit_pat 0 sub 0 esc 0 rdkit_mols 0 relaunch 0 0
+nc cuda N 1000 M 85 diff 0 [] digest_equal True lib 0.2s ours 0.4s compile 0.1s rdkit_pat 0 sub 1 esc 0 rdkit_mols 0 relaunch 0 0
+SMOKE PASSED
+built:
+cache/cuda_smarts/libarm_a_090c42a2ad.so
+cache/cuda_smarts/libcpu_engine_2c5482d110.so
+GPUCHECK rc=0
+[jobrunner] job exp-006-20261128-061115-55nh exit code 0 at 2026-11-28T14:14:32+00:00

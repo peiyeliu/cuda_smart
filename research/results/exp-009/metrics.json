@@ -1,0 +1,18 @@
+{
+ "outcome": "no-go at G3",
+ "gates": {"G1": "pass", "G2": "pass", "G3": "fail", "G4": "not run"},
+ "g3_job": "exp-009-20261129-020946-6kxy",
+ "g3": {
+  "SE": {"queries": 183, "ran": 183, "superset_of_rdkit": 63, "equal_to_rdkit": 22, "with_gt_hits": 162, "rdkit_pairs": 1457475, "rdkit_pairs_found": 1454678, "sigmo_pairs": 9744861},
+  "PEB": {"queries": 8, "ran": 8, "superset_of_rdkit": 5, "equal_to_rdkit": 3, "with_gt_hits": 5, "rdkit_pairs": 1443, "rdkit_pairs_found": 1440, "sigmo_pairs": 27106}
+ },
+ "diagnostic_job": "exp-009-20261129-021334-1c6l",
+ "bond_agnostic_check_outside_job_runner": {
+  "102": {"rdkit": 245, "sigmo": 253, "rdkit_all_bonds_any": 253},
+  "352": {"rdkit": 185, "sigmo": 317, "rdkit_all_bonds_any": 335},
+  "354": {"rdkit": 148, "sigmo": 23670, "rdkit_all_bonds_any": 23753},
+  "421": {"rdkit": 633, "sigmo": 759, "rdkit_all_bonds_any": 761},
+  "508": {"rdkit": 232, "sigmo": 2107, "rdkit_all_bonds_any": 2114}
+ },
+ "hours_wall": 4.2
+}

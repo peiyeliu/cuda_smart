@@ -1,0 +1,2 @@
+RDKit HasSubstructMatch: True
+nvMolKit hasSubstructMatch (raw API): False

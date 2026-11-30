@@ -1,0 +1,133 @@
+[jobrunner] job exp-001-20261121-101951-lzbw start 2026-11-21T18:24:01+00:00 gpus=[0] cpus=8
+[jobrunner] code: e07b5bee59c7abaaeceebe8eb7dad4857292d5f9 (uncommitted changes snapshotted, base 253073841ef1) run dir <job-runs>/exp-001-20261121-101951-lzbw
+[jobrunner] cmd: bash experiments/exp-001/e5_kern.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-001/exp-001-20261121-101951-lzbw
+USDT:2026-11-21 10:24:16 1541903:1541903 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 10:24:28 1541903:1541903 SyncActivityProfilerHandler.cpp:46] profiler_stop
+n cuda events 188870
+{
+ "mode": "lib",
+ "algo": "dfs",
+ "batch": 2048,
+ "n_mols": 100000,
+ "wall_s": 11.995692214986775,
+ "kernel_union_busy_s": 1.5162624040000452,
+ "kernel_sum_s": 1.6781405680000292,
+ "memcpy_union_busy_s": 0.2886912050002618,
+ "gpu_union_busy_s": 1.7716467230002424,
+ "n_kernels": 105361,
+ "top": [
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<128ul, 16ul>(nvMolKit::MoleculesD",
+   0.43177541499988586
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<128ul, 16ul, (nvMolKit::dfs",
+   0.42868385200007514
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<128ul, 16ul>(nvMolKit::Molec",
+   0.3502153140000742
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<128ul, 16ul>(nvMolKit::Mole",
+   0.277338765999955
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<128ul, 32ul, (nvMolKit::dfs",
+   0.06995518099999289
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<128ul, 32ul>(nvMolKit::Mole",
+   0.04526146199999191
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<128ul, 32ul>(nvMolKit::MoleculesD",
+   0.028993133000018063
+  ],
+  [
+   "nvMolKit::(anonymous namespace)::intersectPatternSlicesKernel(unsigned int const*, unsigne",
+   0.020292071999991734
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<128ul, 32ul>(nvMolKit::Molec",
+   0.015612546999993725
+  ],
+  [
+   "void cub::CUB_200802_SM_700_750_800_860_890_900_1000_1030_1200::DeviceSelectSweepKernel<cu",
+   0.008564992999996525
+  ],
+  [
+   "void cub::CUB_200802_SM_700_750_800_860_890_900_1000_1030_1200::DeviceCompactInitKernel<cu",
+   0.0014478330000541203
+  ]
+ ]
+}
+[jobrunner gpu 10:25:01] 0, 80 %, 10566 MiB, 24463 MiB, 46.50
+USDT:2026-11-21 10:25:10 1549044:1549044 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-21 10:25:22 1549044:1549044 SyncActivityProfilerHandler.cpp:46] profiler_stop
+[jobrunner gpu 10:26:01] 0, 0 %, 612 MiB, 24463 MiB, 42.00
+n cuda events 566776
+{
+ "mode": "raw",
+ "algo": "dfs",
+ "batch": 4096,
+ "n_mols": 100000,
+ "wall_s": 11.751613330998225,
+ "kernel_union_busy_s": 4.2979767229999855,
+ "kernel_sum_s": 10.08587120000041,
+ "memcpy_union_busy_s": 0.5674795930001244,
+ "gpu_union_busy_s": 4.406837097000064,
+ "n_kernels": 333300,
+ "top": [
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<64ul, 32ul>(nvMolKit::MoleculesDe",
+   2.1493176880000155
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<64ul, 32ul, (nvMolKit::dfs:",
+   2.0664213489999175
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<32ul, 32ul>(nvMolKit::MoleculesDe",
+   1.4362978830000837
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<32ul, 32ul, (nvMolKit::dfs:",
+   1.0629524330001099
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<64ul, 32ul>(nvMolKit::Molec",
+   0.9818917810000118
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<64ul, 32ul>(nvMolKit::Molecu",
+   0.8911058460001613
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<32ul, 32ul>(nvMolKit::Molecu",
+   0.5525245690000659
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<32ul, 32ul>(nvMolKit::Molec",
+   0.4683877359999929
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsMatchKernelT<128ul, 32ul, (nvMolKit::dfs",
+   0.21272606499998903
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixKernelT<128ul, 32ul>(nvMolKit::MoleculesD",
+   0.13688250300003957
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::substructDfsPaintKernelT<128ul, 32ul>(nvMolKit::Mole",
+   0.07531962300000333
+  ],
+  [
+   "void nvMolKit::(anonymous namespace)::labelMatrixPaintKernelT<128ul, 32ul>(nvMolKit::Molec",
+   0.05204372400001931
+  ]
+ ]
+}
+[jobrunner] job exp-001-20261121-101951-lzbw exit code 0 at 2026-11-21T18:26:28+00:00

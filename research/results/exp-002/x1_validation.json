@@ -1,0 +1,24 @@
+{
+ "mols_checked": 2838907,
+ "atoms_checked": 85614620,
+ "mismatches": {
+  "Z": 0,
+  "degree": 0,
+  "total_degree": 0,
+  "total_H": 0,
+  "implicit_H": 0,
+  "h_atom": 0,
+  "charge": 0,
+  "total_valence": 0,
+  "flags": 0,
+  "ring_count": 0,
+  "min_ring": 0,
+  "ring_bonds": 0,
+  "hybrid": 0,
+  "hetero_nbrs": 0,
+  "aliph_hetero_nbrs": 0,
+  "isotope": 0,
+  "adj": 0
+ },
+ "ok": true
+}

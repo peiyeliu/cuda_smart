@@ -1,0 +1,30 @@
+
+NOTICE: Existing SQLite export found: <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite
+        It is assumed file was previously exported from: <repo>/data/chembl36/nsys/E5_lib_dfs_b2048.nsys-rep
+        Consider using --force-export=true if needed.
+
+Processing [<repo>/data/chembl36/nsys/E5_lib_dfs_b2048.sqlite] with [/opt/nvidia/nsight-systems/2025.1.3/host-linux-x64/reports/cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+29.3,6115582582,45766,133627.2,76452.0,411,23687586,454680.2,cudaEventSynchronize
+28.7,6004596200,52882,113547.1,9128.5,1821,23673797,599103.7,cudaMemcpyAsync_ptsz
+12.9,2691101617,214914,12521.8,6173.0,2392,23130795,55271.1,cudaLaunchKernel_ptsz
+12.4,2580231956,120173,21471.0,6705.0,1675,23222560,187732.5,cudaMemcpyAsync
+5.7,1182729563,6710,176263.7,56862.5,1320,13014284,721819.4,cudaStreamSynchronize_ptsz
+2.8,584203675,89180,6550.8,2773.0,1352,1209749,14408.0,cudaEventRecord_ptsz
+2.0,426672415,4611,92533.6,1233.0,349,24504434,915036.3,cudaMallocAsync_v11020
+1.9,400353184,45766,8747.8,3475.0,1405,1410056,20704.0,cudaEventRecord
+1.3,271260669,141,1923834.5,5288.0,494,13804802,3051413.4,cudaStreamSynchronize
+0.8,175722043,84,2091929.1,55369.0,1334,25490469,4782968.4,cudaHostAlloc
+0.8,161367821,2652,60847.6,2479.0,386,15336314,649959.5,cudaMallocAsync_ptsz_v11020
+0.5,108054860,106820,1011.6,581.0,314,666677,4282.6,cudaStreamWaitEvent_ptsz
+0.2,44090357,462,95433.7,761.0,228,742964,168525.2,cudaEventDestroy
+0.1,30070335,462,65087.3,302.0,167,8947283,505768.0,cudaEventCreateWithFlags
+0.1,28345306,84,337444.1,1514.5,378,10025812,1471401.0,cudaStreamCreateWithPriority
+0.1,24676632,84,293769.4,342851.0,3011,923514,226685.0,cudaFreeHost
+0.1,17630989,13846,1273.4,246.0,69,137309,3607.8,cudaFreeAsync_ptsz_v11020
+0.1,16520687,56,295012.3,3819.5,498,13054497,1751172.8,cudaStreamCreateWithFlags
+0.1,14131298,54468,259.4,76.0,67,339759,2120.6,cudaFreeAsync_v11020
+0.0,8743177,140,62451.3,4742.5,833,455344,111411.9,cudaStreamDestroy
+0.0,150409,1,150409.0,150409.0,150409,150409,0.0,cudaMemGetInfo
+0.0,3792,1,3792.0,3792.0,3792,3792,0.0,cuModuleGetLoadingMode
+

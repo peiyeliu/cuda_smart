@@ -1,0 +1,10 @@
+{
+ "n": 100000,
+ "reference_invalid": 0,
+ "differences": {
+  "medchem": 0,
+  "rdfilters": 0,
+  "skfp": 0,
+  "fr": 0
+ }
+}

@@ -1,0 +1,7 @@
+[jobrunner] job exp-004-20261122-104439-dqcc start 2026-11-22T18:44:40+00:00 gpus=[] cpus=1
+[jobrunner] code: 1422fc1d7693506bb9d0697bfa2daa942c075d96 (uncommitted changes snapshotted, base a4b78d6bf908) run dir <job-runs>/exp-004-20261122-104439-dqcc
+[jobrunner] cmd: taskset -c 5 <conda>/envs/cuda_smart/bin/python experiments/exp-004/fallback_pair_times.py
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261122-104439-dqcc
+{"n_molecules": 129, "pairs": 148995, "total_cpu_s": 2.3911540367116686, "perfect_16_workers_s": 0.1494471272944793, "longest_single_pair_s": 0.021685467989300378, "longest_molecule_s": 0.04407671601802576, "pairs_over_100ms": 0, "cpu_s_in_pairs_over_100ms": 0} 
+top pairs: [(0.022, 667, 458), (0.02, 667, 320), (0.017, 667, 299), (0.016, 667, 344), (0.016, 667, 274)]
+[jobrunner] job exp-004-20261122-104439-dqcc exit code 0 at 2026-11-22T18:44:43+00:00

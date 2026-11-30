@@ -1,0 +1,13 @@
+........................................................................ [ 50%]
+.......................................................................  [100%]
+=============================== warnings summary ===============================
+../../../../../../exp014/nvMolKit/nvmolkit/tests/test_substructure.py:1186
+  <home>/exp014/nvMolKit/nvmolkit/tests/test_substructure.py:1186: PytestUnknownMarkWarning: Unknown pytest.mark.long - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.long
+
+../../../../../../exp014/nvMolKit/nvmolkit/tests/test_substructure.py:1323
+  <home>/exp014/nvMolKit/nvmolkit/tests/test_substructure.py:1323: PytestUnknownMarkWarning: Unknown pytest.mark.long - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.long
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+143 passed, 2 warnings in 12.50s

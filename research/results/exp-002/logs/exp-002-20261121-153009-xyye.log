@@ -1,0 +1,15 @@
+[jobrunner] job exp-002-20261121-153009-xyye start 2026-11-21T23:31:39+00:00 gpus=[0] cpus=4
+[jobrunner] code: 2b938da3209c98dffcf9d30adac3b73e2ba28721 (uncommitted changes snapshotted, base d7806a9a5080) run dir <job-runs>/exp-002-20261121-153009-xyye
+[jobrunner] cmd: bash -c <conda>/envs/cuda_smart/bin/python experiments/exp-002/x4_tools.py ours && <conda>/envs/cuda_smart/bin/python experiments/exp-002/x4_tools.py nv
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-002/exp-002-20261121-153009-xyye
+ours variant 0 hits 69882 escapes 12 fallback mols 48
+ours variant 1 hits 69882 escapes 11 fallback mols 48
+ours variant 2 hits 69882 escapes 11 fallback mols 48
+ours variant 3 hits 69882 escapes 13 fallback mols 48
+{'v1': {'only_orig': 0, 'only_variant': 0}, 'v2': {'only_orig': 0, 'only_variant': 0}, 'v3': {'only_orig': 0, 'only_variant': 0}, 'orig_vs_rdkit': {'FP': 0, 'FN': 0}, 'hits_orig': 69882}
+nv variant 0 hits 68757
+nv variant 1 hits 68757
+nv variant 2 hits 68757
+nv variant 3 hits 68757
+{'v1': {'only_orig': 0, 'only_variant': 0}, 'v2': {'only_orig': 0, 'only_variant': 0}, 'v3': {'only_orig': 0, 'only_variant': 0}, 'orig_vs_rdkit': {'FP': 0, 'FN': 1}, 'hits_orig': 68757}
+[jobrunner] job exp-002-20261121-153009-xyye exit code 0 at 2026-11-21T23:32:06+00:00

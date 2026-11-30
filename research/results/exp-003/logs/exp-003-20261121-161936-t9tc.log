@@ -1,0 +1,7 @@
+[jobrunner] job exp-003-20261121-161936-t9tc start 2026-11-22T00:21:01+00:00 gpus=[] cpus=8
+[jobrunner] code: 2723183e71ea4e26f7bfe57d5b0c9060d5eddc70 (uncommitted changes snapshotted, base 1b037eeb7d56) run dir <job-runs>/exp-003-20261121-161936-t9tc
+[jobrunner] cmd: nice -n 19 <conda>/envs/cuda_smart/bin/python experiments/exp-003/test_v2.py 10000 8
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-161936-t9tc
+supported 1155 K 552 R 366 steps 10750 trie nodes 7638 shared 0.28948837209302325
+{"mols": 9995, "FP_FN": {"b": [0, 0], "c": [0, 0], "d": [0, 0], "dnf": [0, 0]}, "filter_false_rejections": 0, "filter_alive_fraction": 0.2432692536744563, "wall_s": 107.01196360588074, "bad": []}
+[jobrunner] job exp-003-20261121-161936-t9tc exit code 0 at 2026-11-22T00:23:02+00:00

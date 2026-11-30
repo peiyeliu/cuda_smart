@@ -1,0 +1,23 @@
+[jobrunner] job exp-004-20261121-222553-wp8k start 2026-11-22T06:25:54+00:00 gpus=[] cpus=4
+[jobrunner] code: b67ace186629b5a79de45da57ab066166c3410e4 (uncommitted changes snapshotted, base 75ae6b875109) run dir <job-runs>/exp-004-20261121-222553-wp8k
+[jobrunner] cmd: <conda>/envs/cuda_smart/bin/python data/zinc_sample.py run --procs 4
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-004/exp-004-20261121-222553-wp8k
+100/1721 files, 288M scanned this run, 1.99M kept, 1392s
+200/1721 files, 399M scanned this run, 2.76M kept, 1392s
+300/1721 files, 430M scanned this run, 2.98M kept, 1392s
+400/1721 files, 443M scanned this run, 3.07M kept, 1392s
+500/1721 files, 450M scanned this run, 3.11M kept, 1392s
+600/1721 files, 453M scanned this run, 3.14M kept, 1392s
+700/1721 files, 454M scanned this run, 3.14M kept, 1392s
+800/1721 files, 455M scanned this run, 3.15M kept, 1392s
+900/1721 files, 455M scanned this run, 3.15M kept, 1392s
+1000/1721 files, 455M scanned this run, 3.15M kept, 1392s
+1100/1721 files, 456M scanned this run, 3.15M kept, 1392s
+1200/1721 files, 456M scanned this run, 3.15M kept, 1392s
+1300/1721 files, 456M scanned this run, 3.15M kept, 1392s
+1400/1721 files, 456M scanned this run, 3.16M kept, 1392s
+1500/1721 files, 456M scanned this run, 3.16M kept, 1392s
+1600/1721 files, 456M scanned this run, 3.16M kept, 1392s
+1700/1721 files, 456M scanned this run, 3.16M kept, 1392s
+DONE 1721 455767723 3155302
+[jobrunner] job exp-004-20261121-222553-wp8k exit code 0 at 2026-11-22T06:49:05+00:00

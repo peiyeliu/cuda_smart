@@ -1,0 +1,26 @@
+{
+ "tag": "smoke_stream",
+ "n_patterns": 1127,
+ "walls": [],
+ "median": null,
+ "cv": null,
+ "stats": [
+  {
+   "n": 408,
+   "clk_med": 2565.0,
+   "clk_min": 180.0,
+   "temp_max": 56.5,
+   "power_med": 54.754999999999995,
+   "mem_max_mib": 3846.0,
+   "throttle_reasons": [
+    "0x0000000000000004",
+    "0x0000000000000400"
+   ],
+   "rep": 0,
+   "wall_s": 79.24706538199825,
+   "build_s": 0.0,
+   "n_mols": 250000,
+   "warmup": true
+  }
+ ]
+}

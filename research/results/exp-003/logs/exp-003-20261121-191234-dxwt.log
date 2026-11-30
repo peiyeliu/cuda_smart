@@ -1,0 +1,33 @@
+[jobrunner] job exp-003-20261121-191234-dxwt start 2026-11-22T03:30:50+00:00 gpus=[0] cpus=20
+[jobrunner] code: 7adcdd9526eef3d40e7ce2b9e48c7e1843d8b7e0 (uncommitted changes snapshotted, base d2a67435b6fe) run dir <job-runs>/exp-003-20261121-191234-dxwt
+[jobrunner] cmd: bash experiments/exp-003/run_t7.sh
+[jobrunner] outputs: $JOB_OUT=<repo>/research/results/exp-003/exp-003-20261121-191234-dxwt
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+[jobrunner gpu 19:31:50] 0, 16 %, 928 MiB, 24463 MiB, 47.00
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+8
+[jobrunner gpu 19:32:50] 0, 80 %, 946 MiB, 24463 MiB, 52.70
+8
+8
+8
+[jobrunner] job exp-003-20261121-191234-dxwt exit code 0 at 2026-11-22T03:33:12+00:00

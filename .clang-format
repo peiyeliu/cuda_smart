@@ -1,0 +1,8 @@
+# clang-format 19.1.7 (pip install clang-format==19.1.7):  clang-format -i csrc/cpu/*.cpp csrc/cuda/*.cu csrc/cuda/*.cuh
+BasedOnStyle: LLVM
+IndentWidth: 2
+ColumnLimit: 140
+PointerAlignment: Left
+SortIncludes: Never
+ReflowComments: false
+BreakStringLiterals: false

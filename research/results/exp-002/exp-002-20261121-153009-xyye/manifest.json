@@ -1,0 +1,49 @@
+{
+  "id": "exp-002-20261121-153009-xyye",
+  "exp": "exp-002",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "-c",
+    "<conda>/envs/cuda_smart/bin/python experiments/exp-002/x4_tools.py ours && <conda>/envs/cuda_smart/bin/python experiments/exp-002/x4_tools.py nv"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-002-20261121-153009-xyye",
+  "gpus": 1,
+  "cpus": 4,
+  "gpu_share": false,
+  "mem_gb": 12.0,
+  "gpu_ids": [
+    0
+  ],
+  "created": "2026-11-21T23:31:22+00:00",
+  "started": "2026-11-21T23:31:39+00:00",
+  "ended": "2026-11-21T23:32:06+00:00",
+  "log": "<repo>/research/results/exp-002/logs/exp-002-20261121-153009-xyye.log",
+  "provenance": {
+    "commit": "2b938da3209c98dffcf9d30adac3b73e2ba28721",
+    "base_commit": "d7806a9a508066005e52c79bad0831291acb7ca4",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-002-20261121-153009-xyye",
+    "excluded_large_files": [],
+    "changes": "10 files changed, 531 insertions(+)",
+    "changed_files": [
+      "data/nvmolkit_src_dl/nvMolKit",
+      "experiments/exp-002/x4_tools.py",
+      "paper/main.tex"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-002-20261121-153009-xyye   # or: jobrunner job checkout exp-002-20261121-153009-xyye <dir>"
+}

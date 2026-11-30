@@ -1,0 +1,54 @@
+{
+  "id": "exp-004-20261122-031145-tgad",
+  "exp": "exp-004",
+  "owner": "<worker-2>",
+  "status": "finished",
+  "exit_code": 0,
+  "cmd": [
+    "bash",
+    "experiments/exp-004/run_zg.sh"
+  ],
+  "cwd": "<repo>",
+  "isolated": true,
+  "run_dir": "<job-runs>/exp-004-20261122-031145-tgad",
+  "gpus": 1,
+  "cpus": 16,
+  "gpu_share": false,
+  "mem_gb": 20.0,
+  "gpu_ids": [
+    0
+  ],
+  "created": "2026-11-22T11:11:46+00:00",
+  "started": "2026-11-22T11:11:47+00:00",
+  "ended": "2026-11-22T12:26:51+00:00",
+  "log": "<repo>/research/results/exp-004/logs/exp-004-20261122-031145-tgad.log",
+  "provenance": {
+    "commit": "d8ce0f782a332161e6e0a52e132c43832f15777b",
+    "base_commit": "d8df2eefd0b640694da6d00198ae48184f1c3137",
+    "branch": "main",
+    "dirty": true,
+    "ref": "refs/jobrunner/jobs/exp-004-20261122-031145-tgad",
+    "excluded_large_files": [
+      "data/edge/chebi_3_stars.sdf.gz",
+      "data/edge/edge100k.pkl"
+    ],
+    "changes": "17 files changed, 636 insertions(+), 6 deletions(-)",
+    "changed_files": [
+      "data/edge/edge_stats.json",
+      "data/nvmolkit_src_dl/nvMolKit",
+      "research/results/exp-004/exp-004-20261122-025348-pq3o/manifest.json",
+      "research/results/exp-004/exp-004-20261122-031136-nfz9/manifest.json",
+      "research/results/exp-004/logs/exp-004-20261122-025348-pq3o.log",
+      "research/results/exp-004/logs/exp-004-20261122-031136-nfz9.log"
+    ]
+  },
+  "environment": {
+    "host": "<host>",
+    "kernel": "6.6.87.1-microsoft-standard-WSL2",
+    "gpus": [
+      "0, NVIDIA GeForce RTX 5090 Laptop GPU, 621.14, 24463 MiB"
+    ],
+    "cuda_driver_version": "13.5"
+  },
+  "reproduce": "jobrunner job rerun exp-004-20261122-031145-tgad   # or: jobrunner job checkout exp-004-20261122-031145-tgad <dir>"
+}
