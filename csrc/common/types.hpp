@@ -61,7 +61,8 @@ constexpr int kMaxSteps = 32;
 /// Recursive environments per pattern.
 constexpr int kMaxRec = 64;
 /// Kernel variants (bit set of LaunchParams::variant, chosen with cs_set_variant); 0 = the kernels of the paper's ladder.
-constexpr int kVariantT3 = 1; ///< exp-019 T3: the warps of a block fetch pattern positions from a shared counter (modes 0 and 10)
+constexpr int kVariantT3 =
+    1; ///< exp-019 T3: the warps of a block fetch pattern positions from a shared counter (modes 0 and 10)
 constexpr int kVariantMask = kVariantT3;
 
 /// Predicate bits one count-filter table holds (`s_cnt[]`).

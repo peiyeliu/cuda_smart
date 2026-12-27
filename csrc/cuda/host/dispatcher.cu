@@ -31,7 +31,8 @@ int hit_words(int M) { return 2 * ((M + 63) / 64); }
 void validate_launch(const CatalogStore& cat, const ChunkStore& ch, int mode, int warps) {
   const DevCatalog& d = cat.d;
   if ((cat.variant & kVariantMask) && mode != 10 && mode != 0)
-    fail("cuda_smarts: kernel variant T3 exists for modes 0 and 10 only, got mode " + std::to_string(mode));
+    fail("cuda_smarts: kernel variant T3 exists for modes 0 and 10 only, got mode " +
+         std::to_string(mode));
   // static per-block tables of the count-filter / trie kernels: s_cnt[kMaxCountFilterBits] and
   // s_hit/s_over/s_res[kTrieBitsetWords] (<= kMaxTriePatterns trie patterns)
   if ((mode == 3 || mode == 4 || mode == 6 || mode == 9) && d.K > kMaxCountFilterBits)

@@ -30,10 +30,10 @@ struct LaunchParams {
   int* esc_n = nullptr;
   int esc_cap = 0;
   int variant = 0; ///< bit 0: T3 (dynamic pattern fetch), see kVariantT3
-  int mode = 0;  ///< kernel mode, 0..kMaxMode (already validated)
-  int warps = 0; ///< warps per block (already validated for the mode)
-  int W = 0;     ///< words per molecule bit set (already validated for the mode)
-  int grid = 0;  ///< blocks of the shared-memory launches
+  int mode = 0;    ///< kernel mode, 0..kMaxMode (already validated)
+  int warps = 0;   ///< warps per block (already validated for the mode)
+  int W = 0;       ///< words per molecule bit set (already validated for the mode)
+  int grid = 0;    ///< blocks of the shared-memory launches
   ScratchAllocator alloc_scratch = nullptr;
   void* scratch = nullptr;       ///< out: global scratch of the persistent kernels
   std::size_t scratch_bytes = 0; ///< out: its size

@@ -136,7 +136,7 @@ __global__ void __launch_bounds__(NW * 32)
   u64(*s_pm)[kMaxSteps][W] = (u64(*)[kMaxSteps][W])(
       smem + SharedMemLayout::step_sets_offset(
                  W, NW)); // per-warp, per-pair predicate bitsets by step (no sharing across pairs)
-  __shared__ int s_next; // T3: next pattern position to fetch
+  __shared__ int s_next;  // T3: next pattern position to fetch
   for (int mol = blockIdx.x; mol < n_mols; mol += gridDim.x) {
     const int a_lo = atom_off[mol], n = atom_off[mol + 1] - a_lo;
     __syncthreads();
@@ -242,9 +242,14 @@ void launch_warp_kernels(LaunchParams& p) {
       const std::size_t envs =
           SharedMemLayout::region_offset(W) + NW * SharedMemLayout::env_bytes(W);
       if (p.mode == 10)
-        return launch_blocks(p, (p.variant & kVariantT3) ? match_kernel_a0p<W, NW, true> : match_kernel_a0p<W, NW, false>,
+        return launch_blocks(p,
+                             (p.variant & kVariantT3) ? match_kernel_a0p<W, NW, true>
+                                                      : match_kernel_a0p<W, NW, false>,
                              envs + SharedMemLayout::step_sets_bytes(W, NW), NW);
-      return launch_blocks(p, (p.variant & kVariantT3) ? match_kernel_a0<W, NW, true> : match_kernel_a0<W, NW, false>, envs, NW);
+      return launch_blocks(p,
+                           (p.variant & kVariantT3) ? match_kernel_a0<W, NW, true>
+                                                    : match_kernel_a0<W, NW, false>,
+                           envs, NW);
     });
   });
 }
