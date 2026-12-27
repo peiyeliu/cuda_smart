@@ -1,0 +1,2 @@
+load_samples=89 last90=89 bad_bit_samples=10 tmax=89C (last90 89C) sm_median=1980MHz max_dev=0.8% rows=11 exact=True flagged=3
+VERDICT: FAIL {'no_bits': False, 'tmax<=80': False, 'clock<=5%': True, 'exact': True, '0_flagged': False}

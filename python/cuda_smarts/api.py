@@ -4,7 +4,7 @@ Pipeline: worker processes build each molecule and pack it (packer="python", the
 inside the workers, or by the CUDA kernels in the parent process), or C++ threads do so (packer="native", stream_native.py). Everything the compiled path does not answer is answered by RDKit and counted in ``Matcher.stats``:
 patterns the compiler rejects (or over the engine's limits), molecules with more than 256 atoms (or an isotope > 255, or no atoms), and
 step-budget escapes."""
-import collections, json, math, os, time, multiprocessing as mp
+import collections, json, math, os, queue, threading, time, multiprocessing as mp
 import numpy as np
 from rdkit import Chem, rdBase
 
@@ -15,13 +15,18 @@ from .split import compile_split, pattern_bits, KMAX, NMAX, BMAX, MAXSTEPS
 
 BACKENDS = ("cpu", "cuda")
 CPU_STACK, GPU_STACK = 8, 32          # predicate evaluation stack depth of the C++ engine / the kernels (bit stack)
+GPU_ARMS = {"perpair0": 0, "perpair": 10, "sharedpred": 8, "countfilter": 9, "trie": 6, "trieonly": 7, "global": 11, "nodedup": 12}   # arm name -> kernel mode
+GPU_WARPS = (4, 8, 16)
 CPU_BUDGET, GPU_BUDGET = 100000, 1000  # DFS step budgets; exceeded -> RDKit (settings of the exp-004 / exp-007 runs)
 INLINE_MAX = 2000                     # inputs up to this size are processed in the calling process (no worker pool)
 TASK_MIN, TASK_MAX = 500, 20000
 PART_TARGET = 100000                  # molecules per packed part of a PackedCorpus
-CORPUS_VERSION = 1
+CORPUS_VERSION = 2          # 2: parts may have W = 8 or 16 (molecules of 257-1024 atoms); version 1 corpora still load
+CORPUS_VERSIONS_READ = (1, 2)
 STAT_KEYS = ("n_mols", "n_invalid", "rdkit_mols", "rdkit_pairs", "escaped_pairs", "gpu_launch_parts", "sub_catalog_passes", "relaunch_esc", "relaunch_coo",
-             "parse_s", "extra_s", "pack_s", "engine_s", "rdkit_s", "h2d_ms", "kernel_ms", "d2h_ms", "gpu_busy_s", "wait_s", "decode_s", "native_tasks")
+             "parse_s", "extra_s", "pack_s", "engine_s", "rdkit_s", "h2d_ms", "kernel_ms", "d2h_ms", "gpu_busy_s", "wait_s", "decode_s", "native_tasks",
+             "wall_s", "loop_s", "tail_s", "upload_s", "gpu_pairs", "gpu_answered_frac", "fallback_native", "fallback_threads", "fallback_mols",
+             "fallback_pairs", "fallback_cpu_s", "fallback_wall_s")
 PACKERS = ("native", "python")
 DEFAULT_PACKER = "python"             # CUDA_SMARTS_PACKER overrides it
 
@@ -100,9 +105,12 @@ class _Worker:
 
     def pack(self, mols):
         """(parts [(W, local ids, packed dict)], local ids that go to RDKit)"""
-        cls = np.array([-1 if m is None else (size_class(m) if m.GetNumAtoms() else 0) for m in mols], np.int8)
+        big = self.cfg.get("oversized") == "gpu"
+        cls = np.array([-1 if m is None else (size_class(m, big) if m.GetNumAtoms() else 0) for m in mols], np.int8)
+        if not big and self.cfg.get("max_atoms", 256) == 128:
+            cls[cls == 4] = 0                    # above max_atoms: RDKit unless oversized="gpu"
         parts = []
-        for W in (1, 2, 4):
+        for W in (1, 2, 4, 8, 16):
             s = np.nonzero(cls == W)[0]
             if len(s):
                 parts.append((W, s.astype(np.uint32), pack_mols([mols[i] for i in s], W)))
@@ -227,7 +235,7 @@ class PackedCorpus:
     @classmethod
     def load(cls, path):
         meta = json.load(open(os.path.join(path, "meta.json")))
-        if meta["version"] != CORPUS_VERSION:
+        if meta["version"] not in CORPUS_VERSIONS_READ:
             raise ValueError("unsupported corpus version %r" % meta["version"])
         if meta["rdkit"] != rdBase.rdkitVersion:
             raise ValueError("corpus was packed with RDKit %s, this is %s; pack it again" % (meta["rdkit"], rdBase.rdkitVersion))
@@ -267,20 +275,54 @@ class Matcher:
     extra_packed  optional (atom_off, atoms) -> one tuple per molecule, equal to extra_fn's: computed from the packed arrays on the native
                path, so that no Python Mol is needed
     delegate   native path: "native" (default) matches the RDKit share in C++ on the parsed molecules, "python" in the worker pool
-    trace      collect per-stage intervals (monotonic clock) in Matcher.trace """
+    trace      collect per-stage intervals (monotonic clock) in Matcher.trace
+    fallback   "native" (default, C++/OpenMP) or "python" (RDKit process pool): who answers the RDKit share and the escaped pairs (alias of delegate)
+    gpu_arm    CUDA backend only (also "perpair0": mode 0, the older per-pair kernel, for the suite): the kernel arm: "trie" (default, mode 6), "countfilter" (9), "sharedpred" (8), "perpair" (10), "trieonly" (7), and the controls
+               "global" (11: predicate matrix in global memory) and "nodedup" (12: no-dedup catalog). Patterns the arm cannot hold (perpair: more than 64
+               recursive environments) are answered by RDKit
+    oversized  CUDA backend: molecules of 257-1024 atoms (packed with W = 8 or 16): "rdkit" (default, answered by RDKit) or "gpu" (mode 13, global-memory
+               tile). max_atoms: 256 (default) or 128: molecules above it use mode 13 if oversized="gpu", else RDKit.
+    split      CUDA backend: how the catalog is cut into sub-catalogs: "greedy" (default, overlap-grouped), "input" (patterns in input order),
+               "none" (one catalog; perpair and perpair0 only). Matcher.split_info = {policy, n_groups, matrix_rows}
+    warps      warps per block of the GPU kernels: 4, 8 (default) or 16
+    kernel_variant  CUDA backend, arms perpair and perpair0: "final" (default; the warps of a block fetch pattern positions from a shared counter, exp-019 T3, same hits and
+               escapes) or "base" (the fixed stride of the paper's first version). Every other arm has one kernel version; the oversized mode 13 too """
     def __init__(self, patterns, backend="cpu", *, procs=None, mol_fn=None, invalid="raise", task_size=None, freq=None, cpu_arm="cpu-d2",
                  budget=None, esc_cap=1 << 20, coo_cap=None, extra_fn=None, packer=None, threads=None, engine_threads=None,
-                 mol_fn_native=False, extra_packed=None, delegate="native", trace=False):
+                 mol_fn_native=False, extra_packed=None, delegate="native", fallback=None, trace=False, gpu_arm="trie", warps=8, oversized="rdkit", max_atoms=256, split="greedy", kernel_variant="final"):
+        if kernel_variant not in ("final", "base"):
+            raise ValueError("kernel_variant must be 'final' or 'base', got %r" % (kernel_variant,))
         if backend not in BACKENDS:
             raise ValueError("backend must be one of %s, got %r" % (BACKENDS, backend))
         if invalid not in ("raise", "false"):
             raise ValueError("invalid must be 'raise' or 'false'")
         if cpu_arm not in ("cpu-d2", "cpu-c2"):
             raise ValueError("cpu_arm must be 'cpu-d2' or 'cpu-c2'")
+        if gpu_arm not in GPU_ARMS:
+            raise ValueError("gpu_arm must be one of %s, got %r" % (sorted(GPU_ARMS), gpu_arm))
+        if backend != "cuda" and gpu_arm != "trie":
+            raise ValueError("gpu_arm %r needs backend='cuda'" % gpu_arm)
+        if split not in ("greedy", "input", "none"):
+            raise ValueError("split must be 'greedy', 'input' or 'none'")
+        if split == "none" and (backend != "cuda" or gpu_arm not in ("perpair", "perpair0")):
+            raise ValueError("split='none' (one catalog) is possible for the arms perpair and perpair0 only")
+        self.split = split
+        if oversized not in ("rdkit", "gpu"):
+            raise ValueError("oversized must be 'rdkit' or 'gpu'")
+        if max_atoms not in (128, 256):
+            raise ValueError("max_atoms must be 128 or 256")
+        if oversized == "gpu" and backend != "cuda":
+            raise ValueError("oversized='gpu' needs backend='cuda'")
+        self.oversized, self.max_atoms = oversized, int(max_atoms)
+        if warps not in GPU_WARPS:
+            raise ValueError("warps must be one of %s, got %r" % (GPU_WARPS, warps))
+        self.gpu_arm, self.warps = gpu_arm, int(warps); self.kernel_variant = kernel_variant
         if packer is None:
             packer = os.environ.get("CUDA_SMARTS_PACKER") or DEFAULT_PACKER
         if packer not in PACKERS:
             raise ValueError("packer must be one of %s, got %r" % (PACKERS, packer))
+        if fallback is not None:          # fallback= is the name used by the plan; delegate= stays as the alias
+            delegate = fallback
         if delegate not in ("native", "python"):
             raise ValueError("delegate must be 'native' or 'python'")
         if isinstance(patterns, str):
@@ -292,7 +334,8 @@ class Matcher:
             if Chem.MolFromSmarts(s) is None:
                 raise ValueError("pattern %d is not valid SMARTS: %r" % (i, s))
         self.patterns, self.backend, self.M = patterns, backend, len(patterns)
-        self.procs = min(os.cpu_count() or 1, 32) if procs is None else int(procs)
+        from .fallback import core_budget as _cb
+        self.procs = min(_cb(), 32) if procs is None else int(procs)
         self.invalid_policy, self.task_size, self.esc_cap, self.coo_cap = invalid, task_size, esc_cap, coo_cap
         self.budget = budget if budget is not None else (CPU_BUDGET if backend == "cpu" else GPU_BUDGET)
         t = time.perf_counter(); freq = freq or {}
@@ -301,28 +344,48 @@ class Matcher:
         if self.M:
             Zw = compile_v2(patterns, freq)[3]
             supported = _engine_patterns(Zw, CPU_STACK if backend == "cpu" else GPU_STACK)
+            if backend == "cuda" and gpu_arm in ("perpair", "perpair0"):    # the per-pair kernels holds at most 64 environments per pattern (kMaxRec)
+                from . import gpu as _gpu
+                envs = _gpu.pattern_envs(Zw); supported = [p for p in supported if len(envs[p]) <= 64]
         if supported:
             if backend == "cpu":
                 Zcpu = Zw if len(supported) == int(Zw["supported"].sum()) else compile_v2(patterns, freq, keep=supported)[3]
             else:     # the split drops what pattern_bits() skips (> 32 steps) by itself; recompile only if something else is excluded
                 Zs = Zw if sorted(pattern_bits(Zw)[0]) == supported else compile_v2(patterns, freq, keep=supported)[3]
-                parts, _ = compile_split(patterns, freq, "grouped", Zwhole=Zs)
+                if split == "none":
+                    parts = [(sorted(pattern_bits(Zs)[0]), Zs)]; sst = dict(n_sub=1, bits_sum=int(Zs["n_pred"]) + int(Zs["n_env"]))
+                else:
+                    parts, sst = compile_split(patterns, freq, "grouped" if split == "greedy" else "naive", Zwhole=Zs)
+                self.split_info = dict(policy=split, n_groups=len(parts), matrix_rows=int(sst["bits_sum"]))
+                if gpu_arm == "nodedup":      # same groups, compiled without predicate sharing (mode 12 reads shared leaf bitsets)
+                    parts = [(g, compile_v2(patterns, freq, keep=g, dedup=False)[3]) for g, _ in parts]
                 got = sorted(p for g, _ in parts for p in g)
                 if got != supported:
                     raise RuntimeError("catalog split lost patterns: %d of %d assigned" % (len(got), len(supported)))
                 for g, Z in parts:
                     k, r = int(Z["n_pred"]), int(Z["n_env"])
-                    if k > KMAX or k + r > BMAX or len(g) > NMAX or int(np.diff(Z["pat_step_off"].astype(np.int64)).max()) > MAXSTEPS:
+                    if split == "none":
+                        pass       # perpair kernels have no shared matrix: the per-sub-catalog limits do not apply
+                    elif gpu_arm == "nodedup":
+                        if k + r >= 0x8000:
+                            raise RuntimeError("no-dedup sub-catalog over the schedule limit: %d predicate bits, %d environments" % (k, r))
+                    elif k > KMAX or k + r > BMAX or len(g) > NMAX or int(np.diff(Z["pat_step_off"].astype(np.int64)).max()) > MAXSTEPS:
                         raise RuntimeError("sub-catalog over the kernel limits: %d patterns, %d predicate bits, %d environments" % (len(g), k, r))
                     self._parts_z.append(Z)
         del quiet
         self.rdkit_patterns = sorted(set(range(self.M)) - set(supported))
         self.n_sub = len(self._parts_z)
-        self._cfg = dict(patterns=patterns, mol_fn=mol_fn or default_mol, rdkit_patterns=self.rdkit_patterns, Z=Zcpu, mode=cpu_arm, budget=self.budget, extra_fn=extra_fn)
+        if not hasattr(self, "split_info"): self.split_info = dict(policy=split, n_groups=0, matrix_rows=0)
+        self._cfg = dict(patterns=patterns, mol_fn=mol_fn or default_mol, rdkit_patterns=self.rdkit_patterns, Z=Zcpu, mode=cpu_arm, budget=self.budget, extra_fn=extra_fn, oversized=oversized if backend == "cuda" else "rdkit", max_atoms=self.max_atoms)
+        from .fallback import core_budget
+        self.gpu_cores = 2; self.core_budget = core_budget()
+        self.fb_threads = max(1, self.procs - self.gpu_cores) if backend == "cuda" else max(1, self.procs)   # fallback threads while the GPU loop runs
         self.threads = max(1, int(threads or self.procs)); self.engine_threads = max(1, int(engine_threads or self.procs))
         self.extra_packed, self.delegate = extra_packed, delegate
         self.packer, self.packer_note = packer, ""
-        if packer == "native":
+        if packer == "native" and self.max_atoms != 256:
+            self.packer, self.packer_note = "python", "max_atoms=128 is packed by the Python packer"
+        elif packer == "native":
             if mol_fn not in (None, default_mol) and not mol_fn_native:
                 self.packer, self.packer_note = "python", "mol_fn is not declared equivalent to Chem.MolFromSmiles (mol_fn_native)"
             else:
@@ -346,6 +409,8 @@ class Matcher:
         if self._pool is not None:
             self._pool.close(); self._pool.join(); self._pool = None
         self._gpu = None
+        if getattr(self, "_fb", None) is not None:
+            self._fb.close(); self._fb = None
 
     def reset_stats(self):
         self.stats = dict.fromkeys(STAT_KEYS, 0)
@@ -392,9 +457,12 @@ class Matcher:
     def _gpu_catalog(self):
         if self._gpu is None and self._parts_z:
             from . import gpu
+            nodedup = self.gpu_arm == "nodedup"
             def configure(g, Z):
-                g.set_perm(g.cost_perm()); g.set_sched(); g.set_filter(Z); g.set_trie(Z); g.set_rq(Z)
-            self._gpu = gpu.SplitGpuCatalog(self._parts_z, configure)
+                g.set_perm(g.cost_perm()); g.set_sched(); g.set_rq(Z)
+                if not nodedup:       # a no-dedup catalog has no count filter and no trie
+                    g.set_filter(Z); g.set_trie(Z)
+            self._gpu = gpu.SplitGpuCatalog(self._parts_z, configure, limit_envs=self.gpu_arm in ("perpair", "perpair0"), leaf=nodedup)
         return self._gpu
 
     def _add(self, S):
@@ -402,13 +470,28 @@ class Matcher:
             self.stats[k] = self.stats.get(k, 0) + v
 
     # ---- GPU stage
+    def _arm_mode(self, W):
+        """kernel mode for a part of word width W: the selected arm, or mode 13 (global-memory tile) above max_atoms"""
+        return 13 if 64 * W > self.max_atoms else GPU_ARMS[self.gpu_arm]
+
+    def _gpu_launch(self, ch, p):
+        """kernels on an uploaded part -> (local rows, pattern ids, escapes int32[k, 2], (kernel_ms, d2h_ms)); counters go to the statistics"""
+        from . import gpu
+        G = self._gpu_catalog(); before = dict(gpu.COUNTERS)
+        mode = self._arm_mode(p["W"]); G.set_variant(1 if (mode in (0, 10) and self.kernel_variant == "final") else 0)   # T3 exists for modes 0 and 10 only
+        cm, cp, esc, tm, _ = gpu.match_coo(G, ch, budget=self.budget, esc_cap=self.esc_cap, coo_cap=self.coo_cap, mode=mode, warps=self.warps)
+        self._add(dict(h2d_ms=ch.h2d_ms, kernel_ms=tm[0], d2h_ms=tm[1], gpu_launch_parts=1, sub_catalog_passes=gpu.COUNTERS["passes"] - before["passes"],
+                       relaunch_esc=gpu.COUNTERS["relaunch_esc"] - before["relaunch_esc"], relaunch_coo=gpu.COUNTERS["relaunch_coo"] - before["relaunch_coo"]))
+        return cm, cp, esc, tm
+
     def _gpu_part(self, p, ids, where=(-1, -1)):
         """kernels on one packed part -> (rows, cols, escaped (rows, pattern ids)); ids: output row of each molecule of the part"""
         from . import gpu
         G = self._gpu_catalog()
         before = dict(gpu.COUNTERS); t = time.perf_counter()
         ch = gpu.GpuChunk(p)
-        cm, cp, esc, tm, _ = gpu.match_coo(G, ch, budget=self.budget, esc_cap=self.esc_cap, coo_cap=self.coo_cap, mode=6, warps=8)   # arm d2, 8 warps
+        mode = self._arm_mode(p["W"]); G.set_variant(1 if (mode in (0, 10) and self.kernel_variant == "final") else 0)   # T3 exists for modes 0 and 10 only
+        cm, cp, esc, tm, _ = gpu.match_coo(G, ch, budget=self.budget, esc_cap=self.esc_cap, coo_cap=self.coo_cap, mode=mode, warps=self.warps)
         self._add(dict(h2d_ms=ch.h2d_ms, kernel_ms=tm[0], d2h_ms=tm[1], gpu_launch_parts=1, gpu_busy_s=time.perf_counter() - t,
                        sub_catalog_passes=gpu.COUNTERS["passes"] - before["passes"], relaunch_esc=gpu.COUNTERS["relaunch_esc"] - before["relaunch_esc"],
                        relaunch_coo=gpu.COUNTERS["relaunch_coo"] - before["relaunch_coo"], escaped_pairs=len(esc)))
@@ -427,15 +510,29 @@ class Matcher:
         return d
 
     def _escape_tasks(self, rows, pats, item_of, from_blobs, inline):
+        if self.delegate == "native" and self._cfg["mol_fn"] is default_mol:      # the warm and the streaming paths answer escapes in the same Fallback
+            rows = np.asarray(rows, np.int64); pats = np.asarray(pats, np.int64); self._add(dict(rdkit_pairs=len(rows)))
+            def item(r):
+                x = item_of(int(r))
+                return x.ToBinary() if isinstance(x, Chem.Mol) else x
+            f = self._fallback_obj().submit_pairs(rows, pats, item, threads=self.fb_threads if self.backend == "cuda" else self.procs)
+            class _R:
+                def get(self_):
+                    R, C = f.result(); return dict(R=R, C=C, stats={})
+            return [_R()]
         d = self._group_pairs(rows, pats); work = [(r, item_of(r), ps) for r, ps in d.items()]
         self._add(dict(rdkit_pairs=len(rows)))
         return [self._submit(("pairs", (work[i:i + 200], from_blobs)), inline) for i in range(0, len(work), 200)]
 
     # ---- matching SMILES / Mols
-    def match(self, mols):
-        """mols: SMILES strings / RDKit Mols (sequence), or a PackedCorpus. Returns a bool array [n_mols, n_patterns]."""
+    def match(self, mols, sink=None):
+        """mols: SMILES strings / RDKit Mols (sequence), or a PackedCorpus. Returns a bool array [n_mols, n_patterns].
+        sink (PackedCorpus only): sink(rows int64[k], cols int32[k]) receives the hits in blocks sorted by (row, col) and match returns None;
+        the statistics of the run are in Matcher.stats (wall_s, loop_s, tail_s, kernel_ms, h2d_ms, d2h_ms, upload_s, decode_s, fallback_*, escaped_pairs, gpu_answered_frac)."""
         if isinstance(mols, PackedCorpus):
-            return self._match_corpus(mols)
+            return self._match_corpus(mols, sink)
+        if sink is not None:
+            raise ValueError("sink needs a PackedCorpus (use pack() first)")
         if isinstance(mols, (str, Chem.Mol)):
             raise TypeError("pass a sequence of molecules")
         items = mols if isinstance(mols, list) else list(mols)
@@ -532,7 +629,7 @@ class Matcher:
         items = mols if isinstance(mols, list) else list(mols)
         inline = self.procs <= 1 or len(items) <= INLINE_MAX
         step = self.task_size or (max(1, len(items)) if inline else min(TASK_MAX, max(TASK_MIN, math.ceil(len(items) / (4 * self.procs)))))
-        acc = {1: [], 2: [], 4: []}; done = []; blobs, lens, fallback, invalid, extra = [], [np.zeros(1, np.int64)], [], [], []
+        acc = {1: [], 2: [], 4: [], 8: [], 16: []}; done = []; blobs, lens, fallback, invalid, extra = [], [np.zeros(1, np.int64)], [], [], []
 
         def flush(W):
             g = acc[W]
@@ -596,50 +693,116 @@ class Matcher:
         k = next((len(x) for x in extra if x is not None), 0)
         return np.array([x if x is not None else (np.nan,) * k for x in extra], np.float64).reshape(len(extra), k)
 
-    def _match_corpus(self, c):
+    def _fallback_obj(self):
+        """one Fallback (native C++ or RDKit process pool, option delegate) per Matcher: the pairs and molecules no kernel answers"""
+        if getattr(self, "_fb", None) is None:
+            from . import fallback
+            self._fb = fallback.Fallback(self.patterns, "native" if self.delegate == "native" else "python", threads=self.fb_threads)
+        return self._fb
+
+    def _match_corpus(self, c, sink=None):
+        """The one corpus path of every arm. Stages overlap: a thread uploads part k+1 while the GPU runs part k and the calling thread decodes
+        its hits; RDKit work (rejected patterns, molecules outside the packed format, escaped pairs) runs at once on the fallback thread.
+        sink(rows int64[k], cols int32[k]): blocks sorted by (row, col); None = a dense bool array is returned."""
         if len(c.invalid) and self.invalid_policy == "raise":
             raise ValueError("corpus holds %d invalid molecule(s); use invalid='false'" % len(c.invalid))
-        self.stats["n_invalid"] += len(c.invalid); self.stats["n_mols"] += c.n
-        out = np.zeros((c.n, self.M), bool)
-        inline = self.procs <= 1 or c.n <= INLINE_MAX
-        if not inline:
-            self._start_pool()
-        asyncs = []
-        # RDKit share: rejected patterns on every molecule, all patterns on molecules outside the packed format
+        t_start = time.perf_counter(); st = self.stats
+        st["n_invalid"] += len(c.invalid); st["n_mols"] += c.n
+        out = None
+        if sink is None:
+            out = np.zeros((c.n, self.M), bool)
+            def sink(r, k):
+                out[r, k] = True
+        fb_obj = None; futures = []
+        def timed(fn, *a):
+            """a Fallback call that records its own start and end on the monotonic clock (the 'fallback' trace events)"""
+            def run():
+                t0 = time.monotonic(); r = fn(*a, threads=threads); self._event("fallback", -1, -1, t0, time.monotonic(), who="fallback"); return r
+            return fb_obj._submit(run)
         fb = set(c.fallback.tolist()); bad = set(c.invalid.tolist())
-        work = []
-        if self.rdkit_patterns:
-            work += [(i, self.rdkit_patterns) for i in range(c.n) if i not in fb and i not in bad]
-        work += [(i, list(range(self.M))) for i in sorted(fb)]
-        self.stats["rdkit_mols"] += len(fb); self.stats["rdkit_pairs"] += sum(len(p) for _, p in work)
-        step = 200 if inline else max(50, min(2000, len(work) // (4 * self.procs) + 1))
-        for a in range(0, len(work), step):
-            asyncs.append(self._submit(("pairs", ([(i, c.blob(i), p) for i, p in work[a:a + step]], True)), inline))
-        for p in c.parts:
-            if self.backend == "cuda":
-                if not self._parts_z:
-                    break
-                hr, hc, (er, ep) = self._gpu_part(p, np.asarray(p["mol_gid"], np.int64))
-                out[hr, hc] = True
-                if len(er):
-                    asyncs += self._escape_tasks(er, ep, c.blob, True, inline)
-            elif self._cfg["Z"] is not None:
-                from . import cpu
-                if self._inline is None:
-                    self._inline = _Worker(self._cfg)
+        skip = set()      # parts the selected configuration does not run on the GPU: their molecules go to RDKit
+        if self.backend == "cuda":
+            for k, p in enumerate(c.parts):
+                if 64 * p["W"] > self.max_atoms and self.oversized != "gpu":
+                    skip.add(k); fb.update(int(g) for g in p["mol_gid"])
+        whole_rows = np.array(sorted(fb), np.int64)
+        part_rows = np.array(sorted(set(range(c.n)) - fb - bad), np.int64) if self.rdkit_patterns else np.zeros(0, np.int64)
+        st["rdkit_mols"] += len(fb); st["rdkit_pairs"] += len(whole_rows) * self.M + len(part_rows) * len(self.rdkit_patterns)
+        threads = self.fb_threads
+        if len(whole_rows) or len(part_rows):
+            fb_obj = self._fallback_obj()
+            if len(whole_rows):
+                futures.append(timed(fb_obj.whole, whole_rows, c.blob, None))
+            if len(part_rows):
+                futures.append(timed(fb_obj.whole, part_rows, c.blob, self.rdkit_patterns))
+        parts = [(k, p) for k, p in enumerate(c.parts) if k not in skip]
+        loop_t = time.perf_counter(); pairs_gpu = 0
+        def esc_submit(rows, cols):
+            nonlocal fb_obj
+            if len(rows):
+                st["escaped_pairs"] += len(rows)
+                fb_obj = fb_obj or self._fallback_obj()
+                futures.append(timed(fb_obj.pairs, rows, cols, c.blob))
+        if self.backend == "cuda" and self._parts_z and parts:
+            from . import gpu
+            q = queue.Queue(1); err = []; ik = 0
+            def uploader():
+                try:
+                    for k, p in parts:
+                        t = time.perf_counter(); up0 = time.monotonic(); ch = gpu.GpuChunk(p); q.put((p, ch, time.perf_counter() - t, up0, time.monotonic()))
+                except Exception as e:
+                    err.append(e)
+                q.put(None)
+            th = threading.Thread(target=uploader, daemon=True); th.start()
+            try:
+                while (it := q.get()) is not None:
+                    p, ch, up_s, up0, up1 = it
+                    gid = np.asarray(p["mol_gid"], np.int64); t = time.perf_counter()
+                    tl0 = time.monotonic(); cm, cp, esc, tm = self._gpu_launch(ch, p)
+                    st["gpu_busy_s"] += time.perf_counter() - t; st["upload_s"] += up_s
+                    if self.trace is not None:     # upload interval measured in the uploader; kernel and read-back split the launch by their measured durations
+                        self._event("h2d", ik, -1, up0, up1); self._event("kernel", ik, -1, tl0, tl0 + tm[0] / 1e3)
+                        self._event("d2h", ik, -1, tl0 + tm[0] / 1e3, time.monotonic())
+                    ik += 1
+                    t = time.perf_counter(); r_ = gid[cm]; k_ = cp.astype(np.int64); o_ = np.argsort(r_ * self.M + k_, kind="stable"); sink(r_[o_], k_[o_].astype(np.int32)); st["decode_s"] += time.perf_counter() - t
+                    self._event("decode", ik - 1, -1, time.monotonic() - (time.perf_counter() - t), time.monotonic())
+                    pairs_gpu += len(gid) * self.M
+                    esc_submit(gid[esc[:, 0]], esc[:, 1].astype(np.int64)); del ch
+            finally:
+                while th.is_alive():          # let the uploader finish (or stop) before leaving
+                    try:
+                        q.get(timeout=0.1)
+                    except queue.Empty:
+                        pass
+            if err:
+                raise err[0]
+        elif self.backend == "cpu" and self._cfg["Z"] is not None:
+            from . import cpu
+            if self._inline is None:
+                self._inline = _Worker(self._cfg)
+            for k, p in parts:
                 gid = np.asarray(p["mol_gid"], np.int64); n = len(gid)
                 for a in range(0, n, 20000):   # the engine runs here on `procs` OpenMP threads
                     b = min(a + 20000, n); ao = np.asarray(p["atom_off"][a:b + 1], np.int64); lo, hi = int(ao[0]), int(ao[-1])
-                    q = dict(W=p["W"], n_mols=b - a, atom_off=(ao - lo).astype(np.uint32), atoms=p["atoms"][lo:hi], adj=p["adj"][lo:hi])
+                    qd = dict(W=p["W"], n_mols=b - a, atom_off=(ao - lo).astype(np.uint32), atoms=p["atoms"][lo:hi], adj=p["adj"][lo:hi])
                     t = time.perf_counter()
-                    hits, esc, _ = cpu.match(self._inline.cat, q, self._cfg["mode"], self.budget, threads=max(1, self.procs), esc_cap=(b - a) * self.M + 1)
-                    self.stats["engine_s"] += time.perf_counter() - t
-                    out[gid[a:b]] |= np.unpackbits(hits.view(np.uint8), axis=1, count=self.M, bitorder="little").view(bool)
-                    if len(esc):
-                        self.stats["escaped_pairs"] += len(esc)
-                        asyncs += self._escape_tasks(gid[a:b][esc[:, 0]], esc[:, 1], c.blob, True, inline)
-        for x in asyncs:
-            r = x.get(); out[r["R"], r["C"]] = True; self._add(r["stats"])
+                    hits, esc, _ = cpu.match(self._inline.cat, qd, self._cfg["mode"], self.budget, threads=max(1, self.procs), esc_cap=(b - a) * self.M + 1)
+                    st["engine_s"] += time.perf_counter() - t
+                    t = time.perf_counter(); r, k2 = cpu.decode(hits.view(np.uint64), self.M, threads=max(1, self.procs)); sink(gid[a:b][r], k2); st["decode_s"] += time.perf_counter() - t
+                    pairs_gpu += (b - a) * self.M
+                    esc_submit(gid[a:b][esc[:, 0]], esc[:, 1].astype(np.int64))
+        t_loop_end = time.perf_counter()
+        for f in futures:                  # the fallback tail
+            r, k2 = f.result(); t = time.perf_counter(); sink(r, k2.astype(np.int32)); st["decode_s"] += time.perf_counter() - t
+        t_end = time.perf_counter()
+        if fb_obj is not None:
+            fs = fb_obj.stats
+            for key in ("fallback_mols", "fallback_pairs", "fallback_cpu_s", "fallback_wall_s"):
+                st[key] = fs[key]
+            st["fallback_native"] = fs["fallback_native"]; st["fallback_threads"] = fs["fallback_threads"]
+        st["wall_s"] += t_end - t_start; st["loop_s"] += t_loop_end - loop_t; st["tail_s"] += t_end - t_loop_end
+        st["gpu_pairs"] += pairs_gpu; total = c.n * self.M
+        st["gpu_answered_frac"] = (st["gpu_pairs"] - st["escaped_pairs"]) / max(1, st["n_mols"] * self.M)
         return out
 
 

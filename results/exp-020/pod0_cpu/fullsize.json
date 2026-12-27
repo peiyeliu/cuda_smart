@@ -1,0 +1,63 @@
+{
+ "cells": {
+  "R3:size_n7605": {
+   "molecules": 2854800,
+   "patterns": 7605,
+   "truth_pairs": 935896879,
+   "result_pairs": 935896879,
+   "load_truth_s": 155.5527526079677,
+   "peak_gb_after_truth": 92.18827056884766,
+   "peak_gb_with_blocks": 92.18827056884766,
+   "peak_gb_with_result": 92.18827056884766,
+   "steps": {
+    "join_blocks": {
+     "seconds": 0.7847654798533767,
+     "ok": true,
+     "peak_gb_after": 92.18827056884766
+    },
+    "warmup_full_sha": {
+     "seconds": 53.74462841497734,
+     "ok": true,
+     "peak_gb_after": 92.18827056884766
+    },
+    "repeat_fingerprint": {
+     "seconds": 10.408180106896907,
+     "ok": true,
+     "peak_gb_after": 92.18827056884766
+    }
+   },
+   "peak_gb": 92.18827056884766
+  },
+  "R6:rounds_chembl": {
+   "molecules": 2854800,
+   "patterns": 7605,
+   "truth_pairs": 935896879,
+   "result_pairs": 1422654626,
+   "load_truth_s": 154.8656630080659,
+   "peak_gb_after_truth": 92.19472885131836,
+   "peak_gb_with_blocks": 92.19472885131836,
+   "peak_gb_with_result": 92.19472885131836,
+   "steps": {
+    "join_blocks": {
+     "seconds": 0.953753154957667,
+     "ok": true,
+     "peak_gb_after": 92.19472885131836
+    },
+    "warmup_full_sha": {
+     "seconds": 127.62449260381982,
+     "ok": true,
+     "peak_gb_after": 92.19472885131836
+    },
+    "repeat_fingerprint": {
+     "seconds": 15.22381203318946,
+     "ok": true,
+     "peak_gb_after": 92.19472885131836
+    }
+   },
+   "peak_gb": 92.19472885131836
+  }
+ },
+ "ok": true,
+ "peak_gb": 92.19472885131836,
+ "recommended_min_mem_gb": 124
+}

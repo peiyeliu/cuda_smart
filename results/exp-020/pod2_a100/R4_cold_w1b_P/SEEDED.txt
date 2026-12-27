@@ -1,0 +1,6 @@
+rows of arm h_P_w1b copied from R4_cold_w1b/results.jsonl (sha256 of the source file at copy time: 024d89da46642317c9d38918a8a82114cff1d289280f1662e53f6b40990ff22c); no decision row, no other arm
+kind	cell	arm	rep
+repeat	cold_w1b_probe	h_P_w1b	0
+repeat	cold_w1b_probe	h_P_w1b	1
+repeat	cold_w1b_probe	h_P_w1b	2
+3 rows

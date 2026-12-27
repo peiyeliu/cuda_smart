@@ -1,0 +1,156 @@
+{
+ "nvmolkit": "0.8.0",
+ "rdkit": "2026.03.6",
+ "molecules": [
+  "CC",
+  "c1ccccc1N",
+  "[2H]CC"
+ ],
+ "patterns": [
+  "[h3C]",
+  "[#7;h2]",
+  "[h0c]",
+  "[CH3]",
+  "[#7;h2&C]",
+  "[H1;h0]",
+  "[h1;c]"
+ ],
+ "cells": [
+  {
+   "pattern": "[h3C]",
+   "rdkit": [
+    true,
+    false,
+    true
+   ],
+   "lib": [
+    true,
+    false,
+    true
+   ],
+   "raw": [
+    true,
+    false,
+    true
+   ],
+   "differs": []
+  },
+  {
+   "pattern": "[#7;h2]",
+   "rdkit": [
+    false,
+    true,
+    false
+   ],
+   "lib": [
+    false,
+    true,
+    false
+   ],
+   "raw": [
+    false,
+    true,
+    false
+   ],
+   "differs": []
+  },
+  {
+   "pattern": "[h0c]",
+   "rdkit": [
+    false,
+    true,
+    false
+   ],
+   "lib": [
+    false,
+    true,
+    false
+   ],
+   "raw": [
+    false,
+    true,
+    false
+   ],
+   "differs": []
+  },
+  {
+   "pattern": "[CH3]",
+   "rdkit": [
+    true,
+    false,
+    true
+   ],
+   "lib": [
+    true,
+    false,
+    true
+   ],
+   "raw": [
+    true,
+    false,
+    true
+   ],
+   "differs": []
+  },
+  {
+   "pattern": "[#7;h2&C]",
+   "rdkit": [
+    false,
+    false,
+    false
+   ],
+   "lib": [
+    false,
+    false,
+    true
+   ],
+   "raw": [
+    false,
+    false,
+    true
+   ],
+   "differs": [
+    "lib",
+    "raw"
+   ]
+  },
+  {
+   "pattern": "[H1;h0]",
+   "rdkit": [
+    false,
+    false,
+    false
+   ],
+   "lib": [
+    false,
+    false,
+    false
+   ],
+   "raw": [
+    false,
+    false,
+    false
+   ],
+   "differs": []
+  },
+  {
+   "pattern": "[h1;c]",
+   "rdkit": [
+    false,
+    true,
+    false
+   ],
+   "lib": [
+    false,
+    true,
+    false
+   ],
+   "raw": [
+    false,
+    true,
+    false
+   ],
+   "differs": []
+  }
+ ]
+}

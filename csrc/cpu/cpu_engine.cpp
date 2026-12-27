@@ -1,43 +1,38 @@
 // CPU engine (exp-004 F1): arms cpu-a (pair-local lazy predicates, no sharing), cpu-b2 (shared eager predicate/env bit-columns),
 // cpu-c2 (+count filter), cpu-d2 (+trie, Tier C), cpu-d2-nofilter. Same compiled catalog_v2 as the GPU arms. OpenMP over molecules.
 // Semantics = INTERFACE.md v1.2 / INTERFACE_v2.md. Escapes: pair step budget exceeded -> (mol, pattern) returned for RDKit; env budget exceeded -> whole molecule escapes.
-#include <cstdint>
-#include <cstring>
-#include <vector>
+#include "common/types.hpp"
+#include "cuda_smarts/cpu_c_api.h"
+
+#include <omp.h>
+
 #include <algorithm>
 #include <array>
+#include <cstdint>
+#include <cstring>
 #include <map>
-#include <omp.h>
-typedef uint64_t u64;
-typedef uint32_t u32;
-typedef uint16_t u16;
-typedef uint8_t u8;
-typedef int8_t i8;
-typedef int16_t i16;
+#include <vector>
+
+namespace cuda_smarts {
+namespace cpu {
+
+using u32 = std::uint32_t;
+using u16 = std::uint16_t;
+using u8 = std::uint8_t;
+using i8 = std::int8_t;
+using i16 = std::int16_t;
+
+/// Per-atom record as packed by python/cuda_smarts/pack.py (ATOM_DTYPE); Instr, Step and Back come from common/types.hpp.
 #pragma pack(push, 1)
 struct Atom {
   u8 Z, degree, total_degree, total_H, implicit_H, h_atom;
   i8 charge;
-  u8 total_valence, flags, ring_count, min_ring, ring_bonds, hybrid, hetero_nbrs, aliph_hetero_nbrs, isotope;
-};
-struct Instr {
-  u8 op, prim;
-  i16 lo, hi;
-  u16 pad;
-};
-struct Step {
-  u16 pred;
-  i8 parent;
-  u8 n_back;
-  u16 bond;
-  u16 back_off;
-};
-struct Back {
-  u8 other, pad;
-  u16 bond;
+  u8 total_valence, flags, ring_count, min_ring, ring_bonds, hybrid, hetero_nbrs, aliph_hetero_nbrs,
+      isotope;
 };
 #pragma pack(pop)
-enum { OP_END, OP_PRIM, OP_AND, OP_OR, OP_NOT, OP_TRUE, OP_REC };
+static_assert(sizeof(Atom) == kAtomBytes, "Atom is the 16-byte packed atom record");
+
 struct Cat {
   int P, K, R, HW;
   const u32* pred_off;
@@ -60,9 +55,11 @@ struct Cat {
   u32 root_first = 0, root_n = 0;
   int n_sup = 0;
   std::vector<Instr> lcode;
-  std::vector<std::array<int, 3>> leaves; // PRIM instrs rewritten: lo = leaf id (unique (prim,lo,hi) triples)
+  std::vector<std::array<int, 3>>
+      leaves; // PRIM instrs rewritten: lo = leaf id (unique (prim,lo,hi) triples)
 };
-static int g_debug = 0; // 1: stop after predicate/env evaluation; 2: stop after env evaluation skipped (preds only)
+static int g_debug =
+    0; // 1: stop after predicate/env evaluation; 2: stop after env evaluation skipped (preds only)
 static inline int popc(u64 x) { return __builtin_popcountll(x); }
 
 template <int W> struct Mol {
@@ -88,8 +85,8 @@ template <int W> struct Ctx {
   u64 used[W];
   u64 full[W];
   Ctx(const Cat& c, int mode_, long b)
-      : C(c), mode(mode_), budget(b), lazy(mode_ == 0), col((size_t)c.K * W), rcol((size_t)c.R * W), lcol((size_t)c.leaves.size() * W),
-        pst(c.K, 0), rst(c.R, 0), lst(c.leaves.size(), 0) {}
+      : C(c), mode(mode_), budget(b), lazy(mode_ == 0), col((size_t)c.K * W), rcol((size_t)c.R * W),
+        lcol((size_t)c.leaves.size() * W), pst(c.K, 0), rst(c.R, 0), lst(c.leaves.size(), 0) {}
   void set_mol(const Mol<W>& mm) {
     m = mm;
     memset(full, 0, sizeof full);
@@ -405,11 +402,13 @@ template <int W> struct Ctx {
 };
 
 template <int W>
-static void run_chunk(const Cat& C, int mode, long budget, int n_mols, const u32* atom_off, const Atom* atoms, const u64* adj, u64* hits,
-                      int nthreads, long* esc, long esc_cap, long* esc_n, long* stats) {
+static void run_chunk(const Cat& C, int mode, long budget, int n_mols, const u32* atom_off,
+                      const Atom* atoms, const u64* adj, u64* hits, int nthreads, long* esc,
+                      long esc_cap, long* esc_n, long* stats) {
   *esc_n = 0;
   long total_nodes = 0, mol_esc = 0, pair_esc = 0, alive_pairs = 0;
-#pragma omp parallel num_threads(nthreads) reduction(+ : total_nodes, mol_esc, pair_esc, alive_pairs)
+#pragma omp parallel num_threads(nthreads)                                                         \
+    reduction(+ : total_nodes, mol_esc, pair_esc, alive_pairs)
   {
     Ctx<W> X(C, mode, budget);
     std::vector<int> cnt(C.K);
@@ -542,10 +541,17 @@ static void run_chunk(const Cat& C, int mode, long budget, int n_mols, const u32
   stats[3] = alive_pairs;
 }
 
+} // namespace cpu
+} // namespace cuda_smarts
+
+using namespace cuda_smarts::cpu;
+using namespace cuda_smarts;
+
 extern "C" {
-void* cpu_catalog_create(int P, int K, int R, const u32* pred_off, const void* code, const void* steps, const void* back,
-                         const u32* pat_step_off, const u8* supported, const void* rsteps, const void* rback, const u32* rec_step_off,
-                         int nsched, const u16* sched) {
+void* cpu_catalog_create(int P, int K, int R, const u32* pred_off, const void* code,
+                         const void* steps, const void* back, const u32* pat_step_off,
+                         const u8* supported, const void* rsteps, const void* rback,
+                         const u32* rec_step_off, int nsched, const u16* sched) {
   Cat* c = new Cat();
   c->P = P;
   c->K = K;
@@ -580,7 +586,8 @@ void* cpu_catalog_create(int P, int K, int R, const u32* pred_off, const void* c
   }
   return c;
 }
-void cpu_set_filter(void* h, const u8* natoms, const u8* nrb, const u32* cf_off, const u16* cf_pred, const u8* cf_cnt) {
+void cpu_set_filter(void* h, const u8* natoms, const u8* nrb, const u32* cf_off, const u16* cf_pred,
+                    const u8* cf_cnt) {
   Cat* c = (Cat*)h;
   c->natoms = natoms;
   c->nrb = nrb;
@@ -589,8 +596,10 @@ void cpu_set_filter(void* h, const u8* natoms, const u8* nrb, const u32* cf_off,
   c->cf_cnt = cf_cnt;
   c->has_filter = true;
 }
-void cpu_set_trie(void* h, const void* tn_step, const void* tn_back, const u32* first, const u16* nch, const u32* child, const u32* end_off,
-                  const u16* end_pat, const u32* lo, const u32* hi, const u16* order, const u16* pos, u32 root_first, u32 root_n) {
+void cpu_set_trie(void* h, const void* tn_step, const void* tn_back, const u32* first,
+                  const u16* nch, const u32* child, const u32* end_off, const u16* end_pat,
+                  const u32* lo, const u32* hi, const u16* order, const u16* pos, u32 root_first,
+                  u32 root_n) {
   Cat* c = (Cat*)h;
   c->tn_step = (const Step*)tn_step;
   c->tn_back = (const Back*)tn_back;
@@ -621,23 +630,113 @@ void cpu_leaves_per_occurrence(void* h) {
 }
 void cpu_catalog_free(void* h) { delete (Cat*)h; }
 // mode: 0 cpu-a, 1 cpu-b2, 2 cpu-c2, 3 cpu-d2, 4 cpu-d2-nofilter. hits: u64[n_mols][HW] zeroed by caller. esc: pairs (mol,pat) as long[2*cap].
-int cpu_match(void* h, int W, int mode, long budget, int nthreads, int n_mols, const u32* atom_off, const void* atoms, const u64* adj,
-              u64* hits, long* esc, long esc_cap, long* esc_n, long* stats) {
+int cpu_match(void* h, int W, int mode, long budget, int nthreads, int n_mols, const u32* atom_off,
+              const void* atoms, const u64* adj, u64* hits, long* esc, long esc_cap, long* esc_n,
+              long* stats) {
   const Cat& C = *(Cat*)h;
   const Atom* a = (const Atom*)atoms;
   switch (W) {
   case 1:
-    run_chunk<1>(C, mode, budget, n_mols, atom_off, a, adj, hits, nthreads, esc, esc_cap, esc_n, stats);
+    run_chunk<1>(C, mode, budget, n_mols, atom_off, a, adj, hits, nthreads, esc, esc_cap, esc_n,
+                 stats);
     break;
   case 2:
-    run_chunk<2>(C, mode, budget, n_mols, atom_off, a, adj, hits, nthreads, esc, esc_cap, esc_n, stats);
+    run_chunk<2>(C, mode, budget, n_mols, atom_off, a, adj, hits, nthreads, esc, esc_cap, esc_n,
+                 stats);
     break;
   case 4:
-    run_chunk<4>(C, mode, budget, n_mols, atom_off, a, adj, hits, nthreads, esc, esc_cap, esc_n, stats);
+    run_chunk<4>(C, mode, budget, n_mols, atom_off, a, adj, hits, nthreads, esc, esc_cap, esc_n,
+                 stats);
     break;
   default:
     return -1;
   }
   return 0;
 }
+}
+
+// ---- decoding of hit bits (OpenMP, on the engine's own threads): sorted (row, column) pairs and dense rows, the same for any thread count
+namespace {
+constexpr int kDecodeBlock = 256; // rows per block
+inline uint64_t last_word_mask(int n_cols) {
+  const int r = n_cols & 63;
+  return r ? ((uint64_t(1) << r) - 1) : ~uint64_t(0);
+}
+int64_t row_count(const unsigned long long* row, int hw, int n_cols) {
+  int64_t c = 0;
+  for (int w = 0; w < hw; ++w) {
+    uint64_t x = row[w];
+    if (w == hw - 1 && n_cols > 0)
+      x &= last_word_mask(n_cols);
+    c += __builtin_popcountll(x);
+  }
+  return c;
+}
+} // namespace
+
+extern "C" {
+// NOLINTBEGIN(bugprone-easily-swappable-parameters): C ABI, the argument order is fixed by the Python wrappers
+// number of hit bits among the first n_cols columns of n_rows rows of hw words
+int64_t cpu_decode_count(const unsigned long long* hits, int n_rows, int hw, int n_cols,
+                         int nthreads) {
+  int64_t total = 0;
+#pragma omp parallel for num_threads(nthreads) schedule(static) reduction(+ : total)
+  for (int i = 0; i < n_rows; ++i)
+    total += row_count(hits + (size_t)i * hw, hw, n_cols);
+  return total;
+}
+
+// (row_offset + row, column) of every hit bit, ordered by (row, column); rows int64[total], cols int32[total] (total from cpu_decode_count)
+int64_t cpu_decode_fill(const unsigned long long* hits, int n_rows, int hw, int n_cols,
+                        int64_t row_offset, int nthreads, int64_t* rows, int32_t* cols) {
+  const int nb = (n_rows + kDecodeBlock - 1) / kDecodeBlock;
+  std::vector<int64_t> start(nb + 1, 0);
+#pragma omp parallel for num_threads(nthreads) schedule(static)
+  for (int b = 0; b < nb; ++b) {
+    int64_t c = 0;
+    for (int i = b * kDecodeBlock; i < std::min(n_rows, (b + 1) * kDecodeBlock); ++i)
+      c += row_count(hits + (size_t)i * hw, hw, n_cols);
+    start[b + 1] = c;
+  }
+  for (int b = 0; b < nb; ++b)
+    start[b + 1] += start[b];
+#pragma omp parallel for num_threads(nthreads) schedule(dynamic, 1)
+  for (int b = 0; b < nb; ++b) {
+    int64_t k = start[b];
+    for (int i = b * kDecodeBlock; i < std::min(n_rows, (b + 1) * kDecodeBlock); ++i) {
+      const unsigned long long* row = hits + (size_t)i * hw;
+      for (int w = 0; w < hw; ++w) {
+        uint64_t x = row[w];
+        if (w == hw - 1 && n_cols > 0)
+          x &= last_word_mask(n_cols);
+        while (x) {
+          rows[k] = row_offset + i;
+          cols[k++] = (int32_t)(w * 64 + __builtin_ctzll(x));
+          x &= x - 1;
+        }
+      }
+    }
+  }
+  return start[nb];
+}
+
+// dense rows: out[row_map[i] * stride + column] = 1 for every hit bit (row_map == nullptr: row i); out is zeroed by the caller
+void cpu_decode_dense(const unsigned long long* hits, int n_rows, int hw, int n_cols,
+                      const int64_t* row_map, unsigned char* out, int64_t stride, int nthreads) {
+#pragma omp parallel for num_threads(nthreads) schedule(static)
+  for (int i = 0; i < n_rows; ++i) {
+    const unsigned long long* row = hits + (size_t)i * hw;
+    unsigned char* o = out + (row_map ? row_map[i] : i) * stride;
+    for (int w = 0; w < hw; ++w) {
+      uint64_t x = row[w];
+      if (w == hw - 1 && n_cols > 0)
+        x &= last_word_mask(n_cols);
+      while (x) {
+        o[w * 64 + __builtin_ctzll(x)] = 1;
+        x &= x - 1;
+      }
+    }
+  }
+}
+// NOLINTEND(bugprone-easily-swappable-parameters)
 }

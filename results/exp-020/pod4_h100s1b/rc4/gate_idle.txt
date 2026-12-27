@@ -1,0 +1,10 @@
+Mon Dec 21 18:31:06 UTC 2026
+uuid, serial, temperature.gpu, power.draw [W], clocks.current.sm [MHz], clocks_event_reasons.active
+<gpu-B>, <gpu-B-serial>, 27, 72.86 W, 345 MHz, 0x0000000000000001
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        SW Thermal Slowdown                            : Not Active
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+<host-3>

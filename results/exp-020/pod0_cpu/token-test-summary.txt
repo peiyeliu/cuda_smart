@@ -1,0 +1,8 @@
+rc=0
+rc=0
+bucket-roundtrip-ok
+rc=1
+rc=0
+rc=0
+dataset-roundtrip-ok
+rc=0

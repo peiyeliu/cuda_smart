@@ -1,0 +1,47 @@
+{
+ "targeted": {
+  "n_answered": 2935,
+  "fn_patterns": 2028,
+  "fp_patterns": 1407,
+  "fn_pairs": 4738418,
+  "fp_pairs": 2822342,
+  "h_n_answered": 2883,
+  "h_fn_patterns": 2011,
+  "h_fp_patterns": 1376,
+  "h_fn_pairs": 4721476,
+  "h_fp_pairs": 2508019,
+  "total_loss": 4,
+  "partial": 49,
+  "matcher": 1975
+ },
+ "uniform": {
+  "n_answered": 6887,
+  "fn_patterns": 281,
+  "fp_patterns": 157,
+  "fn_pairs": 494421,
+  "fp_pairs": 280666,
+  "h_n_answered": 3850,
+  "h_fn_patterns": 269,
+  "h_fp_patterns": 155,
+  "h_fn_pairs": 474607,
+  "h_fp_pairs": 230530,
+  "total_loss": 7,
+  "partial": 17,
+  "matcher": 257
+ },
+ "all": {
+  "n_answered": 9522,
+  "fn_patterns": 2088,
+  "fp_patterns": 1431,
+  "fn_pairs": 4761001,
+  "fp_pairs": 2824033,
+  "h_n_answered": 6435,
+  "h_fn_patterns": 2060,
+  "h_fp_patterns": 1399,
+  "h_fn_pairs": 4724252,
+  "h_fp_pairs": 2509672,
+  "total_loss": 10,
+  "partial": 60,
+  "matcher": 2018
+ }
+}

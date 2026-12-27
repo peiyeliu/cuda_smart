@@ -1,0 +1,5 @@
+attempt0 identity read 2026-12-22T12:19:08Z
+uuid, serial, pci.bus_id, temperature.gpu, clocks.current.sm [MHz], power.draw [W], clocks_event_reasons.active
+<gpu-C>, <gpu-C-serial>, <pci>, 52, 345 MHz, 87.83 W, 0x0000000000000001
+<host-4>
+<host-4>

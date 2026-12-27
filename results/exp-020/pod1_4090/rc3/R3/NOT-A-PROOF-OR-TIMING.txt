@@ -1,0 +1,1 @@
+Old diagnosis run on 986648e4 through the rc2 loading path (identity bug, before c1685810): NOT a proof and NOT a timing. Kept for the memory evidence only (five arms do not fit 116.4 GiB).

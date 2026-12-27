@@ -1,0 +1,1 @@
+TIMING cell, real run: rc3 986648e4, R3 size_n7605 (all 5 arms, warm-up+5), sampler stop 112 GiB

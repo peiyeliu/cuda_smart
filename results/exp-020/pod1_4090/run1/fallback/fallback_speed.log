@@ -1,0 +1,10 @@
+pairs sent to the fallback: 187532 molecules: 54325
+native  4 threads: wall 9.647 s, cpu 38.590 s (of which system 4.360 s)
+python  4 threads: wall 7.885 s, cpu 31.480 s (of which system 2.880 s)
+native  8 threads: wall 6.151 s, cpu 49.040 s (of which system 8.900 s)
+python  8 threads: wall 4.049 s, cpu 31.490 s (of which system 2.900 s)
+native 16 threads: wall 5.098 s, cpu 80.990 s (of which system 36.890 s)
+python 16 threads: wall 2.124 s, cpu 31.840 s (of which system 2.900 s)
+native 54 threads: wall 4.678 s, cpu 250.270 s (of which system 202.650 s)
+python 54 threads: wall 0.871 s, cpu 35.400 s (of which system 3.200 s)
+all hit sets identical: True

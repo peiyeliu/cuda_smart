@@ -1,0 +1,34 @@
+{
+ "hours_used": 24.831916342112752,
+ "cold_cells": [
+  {
+   "cell": "cold_w2",
+   "arms": {
+    "h_CE_d2_w2": {
+     "probe_median_s": 46.735622368287295,
+     "runs_to_do": 3,
+     "hours": 1.2230245017557102
+    },
+    "h_G_w2": {
+     "probe_median_s": 49.51943896431476,
+     "runs_to_do": 3,
+     "hours": 1.295874198257153
+    },
+    "h_L_w2": {
+     "probe_median_s": 72.43629700806923,
+     "runs_to_do": 1,
+     "hours": 0.631861818801388
+    }
+   },
+   "hours": 3.150760518814251
+  }
+ ],
+ "breakeven_hours": 0.0,
+ "breakeven_basis": "probe rate",
+ "breakeven_cells": [],
+ "overhead_hours": 0.5,
+ "with_breakeven": 28.482676860927004,
+ "without_breakeven": 28.482676860927004,
+ "cap_hours": 29.0,
+ "decision": "run all"
+}

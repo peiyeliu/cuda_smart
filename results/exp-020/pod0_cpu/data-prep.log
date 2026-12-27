@@ -1,0 +1,70 @@
++ . /opt/env.sh
++ export PATH=/opt/envs/cs-cpu/bin:/opt/pylibs/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PYTHONPATH=/opt/pylibs:/workspace/code/python HF_HOME=/workspace/hf CS_DATA_DIR=/workspace/data CS_OUT_DIR=/workspace/out/pod0 CS_TRUTH_DIR=/workspace/truth CS_RUN_DIR=/workspace/run_state CS_COMMIT=3c75d01ca61874f52bc7051a4cc966e71eac5801
++ cd /workspace/code
++ S=experiments/runpod_suite
++ M=--manifest /workspace/data/manifest.json --update-manifest
++ date -u
+Mon Dec 21 03:33:20 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what chembl --dir /workspace/data --manifest /workspace/data/manifest.json --update-manifest
++ /opt/envs/cs-cpu/bin/python /workspace/code/data/scripts/prepare_chembl.py --out /workspace/data/chembl36 --seeds 0 1
+ChEMBL terms: CC BY-SA 3.0, https://www.ebi.ac.uk/chembl/ ; cite the ChEMBL papers
+sha256 f9c2fa730ac5000da9b0c0d4033c99bfd8fe2b99950f19df1d842c6e73dd7cc4
+rows 2854815 parsed 2854800 failed 15
+seed 0 equals the archived id list (100000 ids)
+unparsable ids equal parse_failures.txt (15)
+wrote chembl36.smi (2854800 rows), 2 subsample files, 15 unparsed ids
+prepare_data: 20 files, 20 unlisted in the manifest
++ date -u
+Mon Dec 21 03:39:33 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what er --dir /workspace/data --manifest /workspace/data/manifest.json --update-manifest
++ /opt/envs/cs-cpu/bin/python /workspace/code/data/scripts/download_er.py --out /workspace/data/er
+E&R data: SIGMo repo (Apache-2.0) at b470d3c0c79c8f5f6e9f88284ea5cbdfba435643 ; derived from Ehrlich & Rarey 2012 - cite both
+downloading https://raw.githubusercontent.com/antonio-decaro/SIGMo/b470d3c0c79c8f5f6e9f88284ea5cbdfba435643/data/query.smarts
+downloading https://raw.githubusercontent.com/antonio-decaro/SIGMo/b470d3c0c79c8f5f6e9f88284ea5cbdfba435643/data/data.smarts
+ok: checksums match
+E&R: the compiler rejects exactly the fixed lines [378, 390, 436]
+E&R: 114901 molecules, 616 of 619 queries kept (fixed list of rejected lines [378, 390, 436])
+prepare_data: 4 files, 4 unlisted in the manifest
++ date -u
+Mon Dec 21 03:39:39 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what catalogs --dir /workspace/data --manifest /workspace/data/manifest.json --update-manifest
++ build_catalogs.py
+{"entries_by_source": {"C1k": 1155, "KlekotaRoth": 4860, "PubChem": 618, "InteLigand": 307, "MACCS": 163, "E&R": 619}, "unique_pool": 7605, "c1k": 1155, "new_beyond_c1k": 6450, "drops": 117, "drops_by_reason": {"duplicate": 116, "unparseable": 1}, "unique_by_first_source": {"C1k": 1155, "MACCS": 142, "KlekotaRoth": 4849, "E&R": 538, "InteLigand": 305, "PubChem": 616}, "K_series": [1155, 2000, 3000, 5000, 7605]}
+catalogs: n3000, n5000, n7605 match their recorded checksums
+prepare_data: 15 files, 15 unlisted in the manifest
++ date -u
+Mon Dec 21 03:39:46 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what fuzz --dir /workspace/data --manifest /workspace/data/manifest.json --update-manifest
+prepare_data: 1 files, 1 unlisted in the manifest
++ date -u
+Mon Dec 21 03:39:48 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what fetch --dir /workspace/data --repo <hf-user>/cuda-smarts-data --items zinc,edge --manifest /workspace/data/manifest.json --update-manifest
++ hf download <hf-user>/cuda-smarts-data zinc/zinc10m.smi.gz --repo-type dataset --local-dir /workspace/data
+[32m✓ Downloaded[0m
+  path: /workspace/data/zinc/zinc10m.smi.gz
+fetched and verified zinc/zinc10m.smi.gz
++ hf download <hf-user>/cuda-smarts-data edge/edge100k_blobs.bin --repo-type dataset --local-dir /workspace/data
+[32m✓ Downloaded[0m
+  path: /workspace/data/edge/edge100k_blobs.bin
+fetched and verified edge/edge100k_blobs.bin
++ hf download <hf-user>/cuda-smarts-data edge/edge100k_offsets.npy --repo-type dataset --local-dir /workspace/data
+[32m✓ Downloaded[0m
+  path: /workspace/data/edge/edge100k_offsets.npy
+fetched and verified edge/edge100k_offsets.npy
+zinc10m.smi written and verified
+prepare_data: 53 files, 13 unlisted in the manifest
++ date -u
+Mon Dec 21 03:40:15 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what edge --dir /workspace/data --manifest /workspace/data/manifest.json --update-manifest
+edge: 99999 molecules kept, 1 dropped (SMILES does not parse again)
+prepare_data: 4 files, 2 unlisted in the manifest
++ date -u
+Mon Dec 21 03:40:37 UTC 2026
++ python experiments/runpod_suite/prepare_data.py --what zinc-audit --dir /workspace/data --manifest /workspace/data/manifest.json --update-manifest
++ /opt/envs/cs-cpu/bin/python /workspace/code/experiments/splits/zinc_audit_1m/make_sample.py --zinc /workspace/data/zinc/zinc10m.smi --out /workspace/data/zinc/zinc_audit_1m.smi
+zinc audit sample: 1000000 rows, sha256 of the lines b67e2641ef51a2f224a4b34a531e25b843d77e05b876a5001bbcdbd4bc00a40c
+prepare_data: 3 files, 1 unlisted in the manifest
++ date -u
+Mon Dec 21 03:40:43 UTC 2026
++ echo DATA1-DONE
+DATA1-DONE

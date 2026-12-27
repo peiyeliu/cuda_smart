@@ -1,0 +1,1 @@
+strace not available in this container

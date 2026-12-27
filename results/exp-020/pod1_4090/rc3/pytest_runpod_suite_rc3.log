@@ -1,0 +1,4 @@
+/workspace/pods/pod1/env/cs/lib/python3.14/subprocess.py:578: CalledProcessError
+=========================== short test summary info ============================
+FAILED tests/cpu/test_runpod_suite.py::test_pack_writes_its_commit_refuses_dirty_trees_and_the_stage_manifest_carries_it
+1 failed, 57 passed in 277.19s (0:04:37)

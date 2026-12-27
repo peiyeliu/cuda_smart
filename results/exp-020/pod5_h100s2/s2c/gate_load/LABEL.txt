@@ -1,0 +1,2 @@
+NOT TIMING two-minute GPU load gate; code tag s2c commit d7b4bb70b94e328f10f766c6fdb7facbad7935a2; stage R1 cell chemblfull arms gpu_countfilter repeats 20 flags  time_limit none
+idle at cell start: 26, 0x0000000000000001

@@ -1,0 +1,131 @@
+{
+ "stage": "R1",
+ "commit": "d7b4bb70b94e328f10f766c6fdb7facbad7935a2",
+ "config_sha256": "8b602666783dbaa8afbbbba0b33d023e8ce1d4ade8dfe81b4f05b080d26339e4",
+ "config": {
+  "stage": "R1",
+  "cells": [
+   {
+    "id": "chemblfull",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly",
+     "gpu_perpair0",
+     "gpu_perpair0_a128",
+     "gpu_perpair_a128",
+     "gpu_countfilter_a128",
+     "gpu_countfilter_pyfb",
+     "gpu_perpair_pyfb",
+     "rdkit_sublib"
+    ],
+    "repeats": 5,
+    "slow": [
+     "rdkit_pool",
+     "nvmolkit_0.7.0",
+     "nvmolkit_0.8.0",
+     "rdkit_sublib"
+    ]
+   }
+  ],
+  "dry_run": false,
+  "threads": 28,
+  "arms": "gpu_countfilter",
+  "repeats": 20,
+  "tuned": {
+   "gpu_countfilter": {
+    "budget": 3000,
+    "warps": 4
+   },
+   "gpu_countfilter_pyfb": {
+    "budget": 3000,
+    "warps": 4
+   },
+   "gpu_perpair": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair0": {
+    "budget": 1000,
+    "warps": 4
+   },
+   "gpu_perpair0_base": {
+    "budget": 1000,
+    "warps": 4
+   },
+   "gpu_perpair0_base_pyfb": {
+    "budget": 1000,
+    "warps": 4
+   },
+   "gpu_perpair0_pyfb": {
+    "budget": 1000,
+    "warps": 4
+   },
+   "gpu_perpair_base": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair_base_pyfb": {
+    "budget": 3000,
+    "warps": 8
+   },
+   "gpu_perpair_pyfb": {
+    "budget": 3000,
+    "warps": 8
+   },
+   "gpu_sharedpred": {
+    "budget": 1000,
+    "warps": 4
+   },
+   "gpu_trie": {
+    "budget": 3000,
+    "warps": 8
+   },
+   "gpu_trieonly": {
+    "budget": 1000,
+    "warps": 8
+   }
+  },
+  "gpu": "H100"
+ },
+ "system": {
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.14.10",
+  "time": "2026-12-22T14:25:13Z",
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8470",
+  "vcpus": 208,
+  "core_budget": 28,
+  "gpu": [
+   "NVIDIA H100 80GB HBM3, 595.112.13, 81559 MiB, <pci>"
+  ]
+ },
+ "argv": [
+  "--pod",
+  "h100_s1",
+  "--stage",
+  "R1",
+  "--cells",
+  "chemblfull",
+  "--arms",
+  "gpu_countfilter",
+  "--repeats",
+  "20",
+  "--out",
+  "/workspace/pods/pod4/out/s2c/gate_load/R",
+  "--tuned",
+  "/workspace/pods/pod4/out/tuned.json",
+  "--truth-dir",
+  "<pod-home>/pod4/truth",
+  "--data-dir",
+  "<pod-home>/pod4/data"
+ ],
+ "inject_fault": null
+}

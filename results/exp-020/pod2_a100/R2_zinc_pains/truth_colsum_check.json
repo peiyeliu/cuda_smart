@@ -1,0 +1,16 @@
+{
+ "n_pains_columns": 480,
+ "column_family_field": "families",
+ "ids_equal_recorded_pains_ids": true,
+ "master_truth_column_sum": 96258,
+ "stage_n_pairs_cpu_d2_rows": [
+  96258,
+  96258
+ ],
+ "expected": 96258,
+ "equal": true,
+ "source_truth": "/workspace/truth/zinc_10m__union1155/pairs.npz",
+ "source_truth_sha256": "ab1502e079b8cca01b652c42ecc38efde8797a25a51c15eb702fc2eed6d46fc8",
+ "catalog_csv": "experiments/exp-001/catalogs/union.csv",
+ "catalog_sha256": "265ccfa5fa13c5b5a05337b62e6922b5c31b30c401ce70c9421e2374a504c9ad"
+}

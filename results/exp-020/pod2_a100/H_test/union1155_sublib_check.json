@@ -1,0 +1,11 @@
+{
+ "rdkit": "2026.03.6",
+ "n_mols": 100000,
+ "n_ids": 100000,
+ "n_patterns": 1155,
+ "truth_pairs": 640645,
+ "patterns_losing": 0,
+ "pairs_lost": 0,
+ "pairs_extra": 0,
+ "patterns": {}
+}

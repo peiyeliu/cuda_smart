@@ -1,0 +1,107 @@
+{
+ "_comment": "paths relative to CS_DATA_DIR (default data/). In a dry run (run_stage.py --dry-run) every dataset is replaced by the 1,000-molecule sample and every pattern set by a prefix of the 1,155-pattern catalog.",
+ "datasets": {
+  "chembl_sample1000": {
+   "smi": "chembl36_sample1000.smi",
+   "n": 1000
+  },
+  "chembl_100k_seed0": {
+   "smi": "chembl36/subsample_100k_seed0.smi",
+   "n": 100000
+  },
+  "chembl_100k_seed1": {
+   "smi": "chembl36/subsample_100k_seed1.smi",
+   "n": 100000,
+   "note": "disjoint tuning sample"
+  },
+  "chembl_full": {
+   "smi": "chembl36/chembl36.smi",
+   "n": 2854800
+  },
+  "zinc_10m": {
+   "smi": "zinc/zinc10m.smi",
+   "n": 10000000
+  },
+  "er_114901": {
+   "smi": "er/molecules.smi",
+   "n": 114901
+  },
+  "edge_100k": {
+   "smi": "edge/edge100k.smi",
+   "n": 99999,
+   "note": "edge-case molecule set, seed 2 (experiments/exp-004/edge_set.py); prepare_data.py --what edge writes the SMILES file; 99,999 of the 100,000 molecules: one whose SMILES does not parse again is dropped and listed in edge100k_dropped.txt"
+  },
+  "reproducers": {
+   "json": "experiments/runpod_suite/configs/reproducers.json",
+   "field": "smiles",
+   "n": 48
+  },
+  "zinc_audit_1m": {
+   "smi": "zinc/zinc_audit_1m.smi",
+   "n": 1000000,
+   "note": "seed-42 sample of 1,000,000 rows of zinc10m.smi; prepare_data.py --what zinc-audit (experiments/splits/zinc_audit_1m/)"
+  }
+ },
+ "pattern_sets": {
+  "union1155": {
+   "csv": "experiments/exp-001/catalogs/union.csv",
+   "n": 1155
+  },
+  "pains480": {
+   "csv": "experiments/exp-001/catalogs/union.csv",
+   "family_prefix": "PAINS",
+   "n": 480,
+   "ids_file": "experiments/exp-003/catalog/pains_ids.npy",
+   "note": "the real PAINS list: the rows of the catalog whose family starts with PAINS, checked against the recorded PAINS ids"
+  },
+  "er616": {
+   "csv": "er/queries.csv",
+   "n": 616,
+   "data_relative": true
+  },
+  "n300": {
+   "csv": "experiments/exp-001/catalogs/union.csv",
+   "n": 300,
+   "perm_seed": 0,
+   "sha256": "b5df58d13a7dd11a680c3f96aa8337cd8e65665ff8e9dd8cf8434f9ae438c0c4",
+   "note": "first 300 of numpy default_rng(0).permutation(1155) over the catalog rows (exp-013); nested in n600"
+  },
+  "n600": {
+   "csv": "experiments/exp-001/catalogs/union.csv",
+   "n": 600,
+   "perm_seed": 0,
+   "sha256": "0a5aa8b7b210e5bb06bebf45e2adb501dc90eefc508bf66f928caff354e7d8f9"
+  },
+  "n3000": {
+   "list": "catalogs/catalog_K3000.smarts",
+   "n": 3000,
+   "sha256": "ea20f0bfc450668aaf5bf60611f2c98ac1c4cfbdf7c3abd7e52ec06a0468b899",
+   "note": "first 3000 of the 7,605 list (nested prefixes of exp-007); the files are rebuilt by the CDK catalog build on the CPU pod and checked by checksum",
+   "data_relative": true
+  },
+  "n5000": {
+   "list": "catalogs/catalog_K5000.smarts",
+   "n": 5000,
+   "sha256": "d0c0f1d3b5c756c24dc65b2db644bc4bc094c54f0e2e24bc01776571d0e4965d",
+   "data_relative": true
+  },
+  "n7605": {
+   "list": "catalogs/catalog_K7605.smarts",
+   "n": 7605,
+   "sha256": "6ae0b3bf5ca975df3e56753cc964480f068c700e22d7162043712da1e650b5fd",
+   "data_relative": true
+  },
+  "fuzz_100k": {
+   "csv": "fuzz/fuzz_patterns.csv",
+   "n": 99983,
+   "exclusion_sha256": "3f13ace6b98d43ba84f91f490ef0f399683f54458ae5451becf291918532b839",
+   "data_relative": true,
+   "note": "E3 fuzzer, seed 0 (experiments/exp-004/fuzz_gen.py) without the 17 patterns exp-004 excludes (experiments/splits/fuzz_excluded/); prepare_data.py --what fuzz; column exp004_id maps a row to exp-004's pattern id"
+  },
+  "reproducers": {
+   "json": "experiments/runpod_suite/configs/reproducers.json",
+   "field": "smarts",
+   "n": 48
+  }
+ }
+}

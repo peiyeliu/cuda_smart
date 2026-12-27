@@ -1,0 +1,840 @@
+{
+ "_comment": "Stages R1-R8 of design 6.1. repeats: warm-up + n timed. slow: baselines above 10 min get warm-up at 100k + 2 full runs. 'gpus' lists the GPUs that run the stage (design table). Which cells and arms run on which pod is in pods.json (run_stage.py --pod); there is no R5 stage any more.",
+ "R1": {
+  "serves": "H1,H2,H5",
+  "gpus": [
+   "A100",
+   "H100",
+   "RTX4090"
+  ],
+  "cells": [
+   {
+    "id": "chembl100k",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly",
+     "gpu_perpair_a128",
+     "gpu_global",
+     "gpu_nodedup",
+     "cpu_c2",
+     "gpu_countfilter_pyfb",
+     "gpu_perpair_pyfb",
+     "rdkit_1t",
+     "rdkit_sublib",
+     "gpu_perpair0",
+     "gpu_perpair0_a128",
+     "gpu_countfilter_a128"
+    ],
+    "repeats": 7
+   },
+   {
+    "id": "chemblfull",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly",
+     "gpu_perpair0",
+     "gpu_perpair0_a128",
+     "gpu_perpair_a128",
+     "gpu_countfilter_a128",
+     "gpu_countfilter_pyfb",
+     "gpu_perpair_pyfb",
+     "rdkit_sublib"
+    ],
+    "repeats": 5,
+    "slow": [
+     "rdkit_pool",
+     "nvmolkit_0.7.0",
+     "nvmolkit_0.8.0",
+     "rdkit_sublib"
+    ]
+   },
+   {
+    "id": "chembl100k_common",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "common_set": "nvmolkit",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_trie",
+     "gpu_countfilter",
+     "gpu_perpair",
+     "gpu_perpair0"
+    ],
+    "repeats": 7,
+    "note": "every arm on the patterns that both nvMolKit versions accept"
+   },
+   {
+    "id": "chemblfull_common",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "common_set": "nvmolkit",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_trie",
+     "gpu_countfilter",
+     "gpu_perpair"
+    ],
+    "repeats": 5,
+    "slow": [
+     "rdkit_pool",
+     "nvmolkit_0.7.0",
+     "nvmolkit_0.8.0"
+    ]
+   },
+   {
+    "id": "ladder_100k",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "gpu_perpair0_base",
+     "gpu_perpair0",
+     "gpu_perpair_base",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter"
+    ],
+    "repeats": 7,
+    "note": "ladder (exp-019 kept: T3 on modes 0 and 10): BASE and final per-pair kernels as separate arms, tuned separately, then SharedPred and +CountFilter (one version each)"
+   },
+   {
+    "id": "h2_block",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "arms": [
+     "gpu_perpair0",
+     "gpu_perpair0_pyfb",
+     "gpu_perpair0_a128",
+     "gpu_perpair0_a128_pyfb",
+     "gpu_perpair",
+     "gpu_perpair_pyfb",
+     "gpu_perpair_a128",
+     "gpu_perpair_a128_pyfb",
+     "gpu_countfilter",
+     "gpu_countfilter_pyfb",
+     "gpu_perpair0_base",
+     "gpu_perpair0_base_pyfb",
+     "gpu_perpair0_a128_base",
+     "gpu_perpair0_a128_base_pyfb",
+     "gpu_perpair_base",
+     "gpu_perpair_base_pyfb",
+     "gpu_perpair_a128_base",
+     "gpu_perpair_a128_base_pyfb"
+    ],
+    "repeats": 5,
+    "note": "H2 block (design v4): the four per-pair candidates and +CountFilter, each with the native and the Python fallback, interleaved; h2_verdict.py chooses the reference among the eight per-pair arms by wall time; each per-pair candidate has a final (T3) and a BASE version (_base), tuned separately: h2_verdict.py gives the verdict with the final ones and, beside it, with BASE on both sides",
+    "gpus_only": [
+     "H100"
+    ]
+   },
+   {
+    "id": "big_chemblfull",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "arms": [
+     "gpu_perpair",
+     "gpu_perpair_big"
+    ],
+    "repeats": 5,
+    "note": "the >256-atom GPU arm (mode 13, oversized='gpu'): molecules of 257-1024 atoms on the GPU against the same molecules answered by RDKit (the default)",
+    "gpus_only": [
+     "H100"
+    ]
+   }
+  ]
+ },
+ "R2": {
+  "serves": "generality,H6",
+  "gpus": [
+   "A100"
+  ],
+  "cells": [
+   {
+    "id": "zinc_pains",
+    "dataset": "zinc_10m",
+    "patterns": "pains480",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5,
+    "slow": [
+     "rdkit_pool"
+    ]
+   },
+   {
+    "id": "zinc_1155",
+    "dataset": "zinc_10m",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5,
+    "slow": [
+     "rdkit_pool"
+    ]
+   },
+   {
+    "id": "er",
+    "dataset": "er_114901",
+    "patterns": "er616",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5
+   }
+  ]
+ },
+ "R3": {
+  "serves": "H4",
+  "gpus": [
+   "A100",
+   "H100",
+   "RTX4090"
+  ],
+  "cells": [
+   {
+    "id": "size_n300",
+    "dataset": "chembl_full",
+    "patterns": "n300",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5,
+    "gpus_only": [
+     "A100",
+     "H100"
+    ]
+   },
+   {
+    "id": "size_n600",
+    "dataset": "chembl_full",
+    "patterns": "n600",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5,
+    "gpus_only": [
+     "A100",
+     "H100"
+    ]
+   },
+   {
+    "id": "size_union1155",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5
+   },
+   {
+    "id": "size_n3000",
+    "dataset": "chembl_full",
+    "patterns": "n3000",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5,
+    "gpus_only": [
+     "A100",
+     "H100"
+    ]
+   },
+   {
+    "id": "size_n5000",
+    "dataset": "chembl_full",
+    "patterns": "n5000",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5,
+    "gpus_only": [
+     "A100",
+     "H100"
+    ]
+   },
+   {
+    "id": "size_n7605",
+    "dataset": "chembl_full",
+    "patterns": "n7605",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5
+   },
+   {
+    "id": "split_n3000",
+    "dataset": "chembl_full",
+    "patterns": "n3000",
+    "arms": [
+     "gpu_perpair_split_input",
+     "gpu_perpair_split_greedy",
+     "gpu_countfilter_split_input",
+     "gpu_countfilter_split_greedy",
+     "gpu_trie_split_input",
+     "gpu_trie_split_greedy",
+     "gpu_perpair_split_none"
+    ],
+    "repeats": 5,
+    "gpus_only": [
+     "A100"
+    ]
+   },
+   {
+    "id": "split_n7605",
+    "dataset": "chembl_full",
+    "patterns": "n7605",
+    "arms": [
+     "gpu_perpair_split_input",
+     "gpu_perpair_split_greedy",
+     "gpu_countfilter_split_input",
+     "gpu_countfilter_split_greedy",
+     "gpu_trie_split_input",
+     "gpu_trie_split_greedy",
+     "gpu_perpair_split_none"
+    ],
+    "repeats": 5,
+    "gpus_only": [
+     "A100"
+    ]
+   }
+  ]
+ },
+ "R4": {
+  "serves": "4.4",
+  "gpus": [
+   "A100",
+   "H100",
+   "RTX4090"
+  ],
+  "cells": [
+   {
+    "id": "cold_w1a",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "workload": "w1a",
+    "note": "medchem",
+    "arms": [
+     "h_L_w1a",
+     "h_P_w1a",
+     "h_CE_d2_w1a",
+     "h_G_w1a"
+    ],
+    "repeats": 3,
+    "library_rule": {
+     "probe_mols": 100000,
+     "ratio": 1.5,
+     "full_repeats": 2,
+     "libraries": [
+      "L",
+      "P"
+     ],
+     "probe_only": [
+      "P-ee"
+     ]
+    }
+   },
+   {
+    "id": "cold_w1b",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "workload": "w1b",
+    "note": "rd_filters 1,251",
+    "arms": [
+     "h_L_w1b",
+     "h_P_w1b",
+     "h_P-ee_w1b",
+     "h_CE_d2_w1b",
+     "h_G_w1b"
+    ],
+    "repeats": 3,
+    "library_rule": {
+     "probe_mols": 100000,
+     "ratio": 1.5,
+     "full_repeats": 2,
+     "libraries": [
+      "L",
+      "P"
+     ],
+     "probe_only": [
+      "P-ee"
+     ]
+    }
+   },
+   {
+    "id": "cold_w1b_default",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "workload": "w1b_default",
+    "note": "rd_filters 91",
+    "arms": [
+     "h_L_w1b_default",
+     "h_P_w1b_default",
+     "h_P-ee_w1b_default",
+     "h_CE_d2_w1b_default",
+     "h_G_w1b_default"
+    ],
+    "repeats": 3,
+    "library_rule": {
+     "probe_mols": 100000,
+     "ratio": 1.5,
+     "full_repeats": 2,
+     "libraries": [
+      "L",
+      "P"
+     ],
+     "probe_only": [
+      "P-ee"
+     ]
+    }
+   },
+   {
+    "id": "cold_w2",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "workload": "w2",
+    "note": "Klekota-Roth",
+    "arms": [
+     "h_L_w2",
+     "h_P_w2",
+     "h_CE_d2_w2",
+     "h_G_w2"
+    ],
+    "repeats": 2,
+    "library_rule": {
+     "probe_mols": 100000,
+     "ratio": 1.5,
+     "full_repeats": 1,
+     "libraries": [
+      "L",
+      "P"
+     ],
+     "probe_only": [
+      "P-ee"
+     ]
+    }
+   },
+   {
+    "id": "cold_nc",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "workload": "nc",
+    "note": "fr_",
+    "arms": [
+     "h_L_nc",
+     "h_P_nc",
+     "h_CE_d2_nc",
+     "h_G_nc"
+    ],
+    "repeats": 3,
+    "library_rule": {
+     "probe_mols": 100000,
+     "ratio": 1.5,
+     "full_repeats": 2,
+     "libraries": [
+      "L",
+      "P"
+     ],
+     "probe_only": [
+      "P-ee"
+     ]
+    }
+   },
+   {
+    "id": "breakeven_m10",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 100000,
+    "arms": [
+     "h_P_m10",
+     "h_CE_d2_m10",
+     "h_G_m10"
+    ],
+    "repeats": 3,
+    "note": "break-even over patterns: has-match matrix of M patterns, 100k molecules"
+   },
+   {
+    "id": "breakeven_m30",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 100000,
+    "arms": [
+     "h_P_m30",
+     "h_CE_d2_m30",
+     "h_G_m30"
+    ],
+    "repeats": 3,
+    "note": "break-even over patterns: has-match matrix of M patterns, 100k molecules"
+   },
+   {
+    "id": "breakeven_m100",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 100000,
+    "arms": [
+     "h_P_m100",
+     "h_CE_d2_m100",
+     "h_G_m100"
+    ],
+    "repeats": 3,
+    "note": "break-even over patterns: has-match matrix of M patterns, 100k molecules"
+   },
+   {
+    "id": "breakeven_m300",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 100000,
+    "arms": [
+     "h_P_m300",
+     "h_CE_d2_m300",
+     "h_G_m300"
+    ],
+    "repeats": 3,
+    "note": "break-even over patterns: has-match matrix of M patterns, 100k molecules"
+   },
+   {
+    "id": "breakeven_m1000",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 100000,
+    "arms": [
+     "h_P_m1000",
+     "h_CE_d2_m1000",
+     "h_G_m1000"
+    ],
+    "repeats": 3,
+    "note": "break-even over patterns: has-match matrix of M patterns, 100k molecules"
+   },
+   {
+    "id": "breakeven_n1000",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 1000,
+    "arms": [
+     "h_P_m1000",
+     "h_CE_d2_m1000",
+     "h_G_m1000"
+    ],
+    "repeats": 3,
+    "note": "break-even over molecules: 1,000 patterns"
+   },
+   {
+    "id": "breakeven_n10000",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 10000,
+    "arms": [
+     "h_P_m1000",
+     "h_CE_d2_m1000",
+     "h_G_m1000"
+    ],
+    "repeats": 3,
+    "note": "break-even over molecules: 1,000 patterns"
+   },
+   {
+    "id": "breakeven_n100000",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 100000,
+    "arms": [
+     "h_P_m1000",
+     "h_CE_d2_m1000",
+     "h_G_m1000"
+    ],
+    "repeats": 3,
+    "note": "break-even over molecules: 1,000 patterns"
+   },
+   {
+    "id": "breakeven_n1000000",
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "harness": true,
+    "n_mols": 1000000,
+    "arms": [
+     "h_P_m1000",
+     "h_CE_d2_m1000",
+     "h_G_m1000"
+    ],
+    "repeats": 3,
+    "note": "break-even over molecules: 1,000 patterns"
+   }
+  ]
+ },
+ "R6": {
+  "serves": "H3",
+  "gpus": [
+   "A100",
+   "H100",
+   "RTX4090"
+  ],
+  "cells": [
+   {
+    "id": "rounds_chembl",
+    "dataset": "chembl_full",
+    "patterns": "n7605",
+    "arms": [
+     "gpu_trie",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "rounds": {
+     "manifest": "experiments/splits/r6_catalogs/manifest.json",
+     "n": 10,
+     "report_at": [
+      1,
+      2,
+      5,
+      10
+     ]
+    },
+    "note": "one sequence of 10 rounds, a different 1,155-pattern catalog each; Q = 1, 2, 5, 10 are prefixes (cum_q*)"
+   },
+   {
+    "id": "rounds_zinc",
+    "dataset": "zinc_10m",
+    "patterns": "union1155",
+    "arms": [
+     "gpu_trie",
+     "cpu_d2"
+    ],
+    "repeats": 3,
+    "rounds": {
+     "manifest": "experiments/splits/r6_catalogs/manifest_zinc.json",
+     "n": 10,
+     "report_at": [
+      1,
+      2,
+      5,
+      10
+     ]
+    },
+    "note": "ZINC20: ten catalogs of 578 patterns drawn from the 1,155 catalog (seed 42, manifest_zinc.json); the ground truth is a column selection of ZINC20 x 1,155"
+   }
+  ]
+ },
+ "R7": {
+  "serves": "C2",
+  "gpus": [
+   "A100"
+  ],
+  "cells": [
+   {
+    "id": "scale_p1",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "threads": 1
+   },
+   {
+    "id": "scale_p2",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "threads": 2
+   },
+   {
+    "id": "scale_p4",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "threads": 4
+   },
+   {
+    "id": "scale_p8",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "threads": 8
+   },
+   {
+    "id": "scale_p16",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "threads": 16
+   },
+   {
+    "id": "scale_pall",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "threads": "all"
+   }
+  ]
+ },
+ "R8": {
+  "serves": "C3,H6",
+  "gpus": [
+   "A100"
+  ],
+  "cells": [
+   {
+    "id": "audit",
+    "dataset": "chembl_100k_seed0",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0"
+    ],
+    "repeats": 1,
+    "audit": true
+   },
+   {
+    "id": "audit_zinc",
+    "dataset": "zinc_audit_1m",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0"
+    ],
+    "repeats": 1,
+    "audit": true,
+    "note": "ZINC20 audit on a seed-42 sample of 1,000,000 molecules (experiments/splits/zinc_audit_1m/), not the first million rows (the file is sorted); same rows for every arm"
+   },
+   {
+    "id": "audit_er",
+    "dataset": "er_114901",
+    "patterns": "er616",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0"
+    ],
+    "repeats": 1,
+    "audit": true
+   },
+   {
+    "id": "audit_reproducers",
+    "dataset": "reproducers",
+    "patterns": "reproducers",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0"
+    ],
+    "repeats": 1,
+    "audit": true,
+    "note": "every reproducer molecule x every reproducer pattern"
+   },
+   {
+    "id": "audit_fuzz",
+    "dataset": "edge_100k",
+    "patterns": "fuzz_100k",
+    "arms": [
+     "rdkit_pool",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_trie",
+     "gpu_perpair"
+    ],
+    "repeats": 1,
+    "audit": true,
+    "note": "100k fuzzed SMARTS x 100k edge molecules; our arms must be exact (stop), nvMolKit disagreements are recorded"
+   }
+  ]
+ }
+}

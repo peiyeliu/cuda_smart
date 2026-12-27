@@ -1,0 +1,7 @@
+{
+ "seed": 42,
+ "n_source": 10000000,
+ "count": 1000000,
+ "indices_sha256": "4784f76087f4032d9a54dd1f41c4bfd2e2865ad89dac5b52b2ca68badfec32e7",
+ "selected_lines_sha256": "b67e2641ef51a2f224a4b34a531e25b843d77e05b876a5001bbcdbd4bc00a40c"
+}

@@ -1,0 +1,628 @@
+{
+ "commit": "99ec865db21fdde4f0e469dc263e7e1df92376df",
+ "pattern": {
+  "id": 619,
+  "smarts": "C(=O)[C&H1,C&H2][Cl,Br,I,$(OS(=O)=O)]",
+  "families": "CHEMBL_BMS|NIH",
+  "n_atoms": 4,
+  "atoms": [
+   {
+    "index": 0,
+    "smarts": "C"
+   },
+   {
+    "index": 1,
+    "smarts": "O"
+   },
+   {
+    "index": 2,
+    "smarts": "[C&H1,C&H2]"
+   },
+   {
+    "index": 3,
+    "smarts": "[Cl,Br,I,$(OS(=O)=O)]"
+   }
+  ],
+  "bonds": [
+   {
+    "a": 0,
+    "b": 1,
+    "query": "BondOrder 2 = val"
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "query": "SingleOrAromaticBond 1 = val"
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "query": "SingleOrAromaticBond 1 = val"
+   }
+  ]
+ },
+ "second_pattern": {
+  "id": 672,
+  "smarts": "C(=[#7])[Cl,Br,I,$(OS(=O)=O)]",
+  "families": "CHEMBL_BMS|NIH",
+  "shared_predicate_ids": [
+   125,
+   207
+  ]
+ },
+ "catalog": {
+  "patterns": 1155,
+  "distinct_atom_predicates": 552,
+  "distinct_environments": 366
+ },
+ "pattern_predicate_ids": [
+  125,
+  126,
+  206,
+  207
+ ],
+ "predicates": [
+  {
+   "id": 125,
+   "atom_smarts": "C",
+   "code": [
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 6,
+     "hi": 6
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "END"
+    }
+   ],
+   "used_by_patterns": 280,
+   "also_used_by_pattern_ids": [
+    480,
+    482,
+    483,
+    484,
+    485,
+    489,
+    497,
+    501,
+    502,
+    503,
+    506,
+    507
+   ]
+  },
+  {
+   "id": 126,
+   "atom_smarts": "O",
+   "code": [
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 8,
+     "hi": 8
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "END"
+    }
+   ],
+   "used_by_patterns": 251,
+   "also_used_by_pattern_ids": [
+    480,
+    482,
+    483,
+    484,
+    485,
+    486,
+    489,
+    496,
+    497,
+    505,
+    517,
+    520
+   ]
+  },
+  {
+   "id": 206,
+   "atom_smarts": "[C&H1,C&H2]",
+   "code": [
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 6,
+     "hi": 6
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "PRIM",
+     "prim": "total_H",
+     "lo": 1,
+     "hi": 1
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 6,
+     "hi": 6
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "PRIM",
+     "prim": "total_H",
+     "lo": 2,
+     "hi": 2
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "OR"
+    },
+    {
+     "op": "END"
+    }
+   ],
+   "used_by_patterns": 2,
+   "also_used_by_pattern_ids": [
+    617
+   ]
+  },
+  {
+   "id": 207,
+   "atom_smarts": "[Cl,Br,I,$(OS(=O)=O)]",
+   "code": [
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 17,
+     "hi": 17
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 35,
+     "hi": 35
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "OR"
+    },
+    {
+     "op": "PRIM",
+     "prim": "Z",
+     "lo": 53,
+     "hi": 53
+    },
+    {
+     "op": "PRIM",
+     "prim": "arom",
+     "lo": 0,
+     "hi": 0
+    },
+    {
+     "op": "AND"
+    },
+    {
+     "op": "OR"
+    },
+    {
+     "op": "REC",
+     "env": 138
+    },
+    {
+     "op": "OR"
+    },
+    {
+     "op": "END"
+    }
+   ],
+   "used_by_patterns": 5,
+   "also_used_by_pattern_ids": [
+    617,
+    621,
+    672,
+    673
+   ]
+  }
+ ],
+ "environments": [
+  {
+   "id": 138,
+   "smarts": "OS(=O)=O",
+   "steps": [
+    {
+     "pred": 126,
+     "parent_step": -1,
+     "bond_to_parent": null,
+     "bond_mask": 0,
+     "back_edges": []
+    },
+    {
+     "pred": 143,
+     "parent_step": 0,
+     "bond_to_parent": [
+      "single/chain",
+      "aromatic/chain",
+      "single/ring",
+      "aromatic/ring"
+     ],
+     "bond_mask": 297,
+     "back_edges": []
+    },
+    {
+     "pred": 126,
+     "parent_step": 1,
+     "bond_to_parent": [
+      "double/chain",
+      "double/ring"
+     ],
+     "bond_mask": 66,
+     "back_edges": []
+    },
+    {
+     "pred": 126,
+     "parent_step": 1,
+     "bond_to_parent": [
+      "double/chain",
+      "double/ring"
+     ],
+     "bond_mask": 66,
+     "back_edges": []
+    }
+   ],
+   "step_preds": [
+    {
+     "id": 126,
+     "atom_smarts": "O",
+     "code": [
+      {
+       "op": "PRIM",
+       "prim": "Z",
+       "lo": 8,
+       "hi": 8
+      },
+      {
+       "op": "PRIM",
+       "prim": "arom",
+       "lo": 0,
+       "hi": 0
+      },
+      {
+       "op": "AND"
+      },
+      {
+       "op": "END"
+      }
+     ],
+     "used_by_patterns": 251,
+     "also_used_by_pattern_ids": [
+      480,
+      482,
+      483,
+      484,
+      485,
+      486,
+      489,
+      496,
+      497,
+      505,
+      517,
+      520
+     ]
+    },
+    {
+     "id": 143,
+     "atom_smarts": "S",
+     "code": [
+      {
+       "op": "PRIM",
+       "prim": "Z",
+       "lo": 16,
+       "hi": 16
+      },
+      {
+       "op": "PRIM",
+       "prim": "arom",
+       "lo": 0,
+       "hi": 0
+      },
+      {
+       "op": "AND"
+      },
+      {
+       "op": "END"
+      }
+     ],
+     "used_by_patterns": 74,
+     "also_used_by_pattern_ids": [
+      497,
+      518,
+      536,
+      539,
+      543,
+      569,
+      570,
+      571,
+      573,
+      575,
+      576,
+      577
+     ]
+    },
+    {
+     "id": 126,
+     "atom_smarts": "O",
+     "code": [
+      {
+       "op": "PRIM",
+       "prim": "Z",
+       "lo": 8,
+       "hi": 8
+      },
+      {
+       "op": "PRIM",
+       "prim": "arom",
+       "lo": 0,
+       "hi": 0
+      },
+      {
+       "op": "AND"
+      },
+      {
+       "op": "END"
+      }
+     ],
+     "used_by_patterns": 251,
+     "also_used_by_pattern_ids": [
+      480,
+      482,
+      483,
+      484,
+      485,
+      486,
+      489,
+      496,
+      497,
+      505,
+      517,
+      520
+     ]
+    },
+    {
+     "id": 126,
+     "atom_smarts": "O",
+     "code": [
+      {
+       "op": "PRIM",
+       "prim": "Z",
+       "lo": 8,
+       "hi": 8
+      },
+      {
+       "op": "PRIM",
+       "prim": "arom",
+       "lo": 0,
+       "hi": 0
+      },
+      {
+       "op": "AND"
+      },
+      {
+       "op": "END"
+      }
+     ],
+     "used_by_patterns": 251,
+     "also_used_by_pattern_ids": [
+      480,
+      482,
+      483,
+      484,
+      485,
+      486,
+      489,
+      496,
+      497,
+      505,
+      517,
+      520
+     ]
+    }
+   ],
+   "predicates_that_reference_it": [
+    207,
+    208
+   ]
+  }
+ ],
+ "schedule_for_this_pattern": [
+  [
+   "pred",
+   125
+  ],
+  [
+   "pred",
+   143
+  ],
+  [
+   "pred",
+   126
+  ],
+  [
+   "env",
+   138
+  ],
+  [
+   "pred",
+   206
+  ],
+  [
+   "pred",
+   207
+  ]
+ ],
+ "pattern_rows": {
+  "note": "one row per step in match order; pred = atom predicate id; parent_step = earlier step the bond is checked against; back_edges close rings",
+  "steps": [
+   {
+    "pred": 125,
+    "parent_step": -1,
+    "bond_to_parent": null,
+    "bond_mask": 0,
+    "back_edges": []
+   },
+   {
+    "pred": 126,
+    "parent_step": 0,
+    "bond_to_parent": [
+     "double/chain",
+     "double/ring"
+    ],
+    "bond_mask": 66,
+    "back_edges": []
+   },
+   {
+    "pred": 206,
+    "parent_step": 0,
+    "bond_to_parent": [
+     "single/chain",
+     "aromatic/chain",
+     "single/ring",
+     "aromatic/ring"
+    ],
+    "bond_mask": 297,
+    "back_edges": []
+   },
+   {
+    "pred": 207,
+    "parent_step": 2,
+    "bond_to_parent": [
+     "single/chain",
+     "aromatic/chain",
+     "single/ring",
+     "aromatic/ring"
+    ],
+    "bond_mask": 297,
+    "back_edges": []
+   }
+  ],
+  "step_predicate_ids": [
+   125,
+   126,
+   206,
+   207
+  ],
+  "step_atom_smarts": [
+   "C",
+   "O",
+   "[C&H1,C&H2]",
+   "[Cl,Br,I,$(OS(=O)=O)]"
+  ]
+ },
+ "molecule": {
+  "chembl_id": "CHEMBL1989735",
+  "smiles": "CCOC(=O)COS(=O)(=O)C(F)(F)F",
+  "atoms": [
+   "C",
+   "C",
+   "O",
+   "C",
+   "O",
+   "C",
+   "O",
+   "S",
+   "O",
+   "O",
+   "C",
+   "F",
+   "F",
+   "F"
+  ],
+  "size_class_W": 1,
+  "environment_hits_per_atom": {
+   "6": [
+    138
+   ]
+  }
+ },
+ "matches": {
+  "rdkit_GetSubstructMatches_uniquify_false": [
+   [
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "reference_matcher_in_step_order": [
+   [
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "note": "rdkit tuple i = molecule atom of pattern atom i (SMARTS order); the reference matcher lists molecule atoms per match step (step order of pattern_rows)",
+  "engine_cpu_HasSubstructMatch_bool": {
+   "619": true,
+   "672": false
+  },
+  "rdkit_HasSubstructMatch": {
+   "619": true,
+   "672": false
+  }
+ }
+}

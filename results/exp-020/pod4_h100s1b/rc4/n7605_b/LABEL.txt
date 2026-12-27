@@ -1,0 +1,2 @@
+TIMING R3 size_n7605 cell B (3 arms, default mode, countfilter = reference); code tag rc4 commit d7b4bb70b94e328f10f766c6fdb7facbad7935a2; stage R3 cell size_n7605 arms gpu_sharedpred,gpu_trieonly,gpu_countfilter repeats 5 flags  time_limit none
+idle at cell start: 30, 0x0000000000000000

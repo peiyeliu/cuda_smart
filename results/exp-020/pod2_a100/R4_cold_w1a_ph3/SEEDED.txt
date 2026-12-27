@@ -1,0 +1,25 @@
+rows copied into this folder from R4_cold_w1a_ph2/results.jsonl (sha256 of the source file at copy time: bdaa84b26f58bb9d06e741497ede622afe08eaaf3a4760f874c24440cd933857); the projection row is not copied
+kind	cell	arm	rep
+repeat	cold_w1a_probe	h_L_w1a	0
+repeat	cold_w1a_probe	h_P_w1a	0
+repeat	cold_w1a_probe	h_L_w1a	1
+repeat	cold_w1a_probe	h_P_w1a	1
+repeat	cold_w1a_probe	h_L_w1a	2
+repeat	cold_w1a_probe	h_P_w1a	2
+repeat	cold_w1a_probe	h_L_w1a	3
+repeat	cold_w1a_probe	h_P_w1a	3
+repeat	cold_w1a_probe	h_CE_d2_w1a	0
+repeat	cold_w1a_probe	h_G_w1a	0
+repeat	cold_w1a_probe	h_CE_d2_w1a	1
+repeat	cold_w1a_probe	h_G_w1a	1
+decision	cold_w1a	None	None
+repeat	cold_w1a	h_CE_d2_w1a	0
+repeat	cold_w1a	h_G_w1a	0
+repeat	cold_w1a	h_P_w1a	1
+repeat	cold_w1a	h_CE_d2_w1a	1
+repeat	cold_w1a	h_G_w1a	1
+repeat	cold_w1a	h_CE_d2_w1a	2
+repeat	cold_w1a	h_G_w1a	2
+repeat	cold_w1a	h_CE_d2_w1a	3
+repeat	cold_w1a	h_G_w1a	3
+22 rows

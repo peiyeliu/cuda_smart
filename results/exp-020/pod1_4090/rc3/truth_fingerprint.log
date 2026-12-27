@@ -1,0 +1,12 @@
+Mon Dec 21 11:20:22 UTC 2026
+chembl_full__n7605: fingerprint written (935896879 pairs, sha256 verified)
+exit=0
+Mon Dec 21 11:21:50 UTC 2026
+total 7334328
+drwxr-xr-x 2 root root        106 Dec 21 11:21 .
+drwxr-xr-x 3 root root         40 Dec 21 09:30 ..
+-rw-r--r-- 1 root root        403 Dec 21 09:30 counts.json
+-rw-r--r-- 1 root root        305 Dec 21 11:21 fingerprint.json
+-rw-r--r-- 1 root root   22838528 Dec 21 09:30 mol_keys.npy
+-rw-r--r-- 1 root root 7487175658 Dec 21 09:30 pairs.npz
+-rw-r--r-- 1 root root     324817 Dec 21 09:30 patterns.csv

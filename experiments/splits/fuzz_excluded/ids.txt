@@ -1,0 +1,21 @@
+# Patterns of the exp-004 fuzz set (seed 0, 100,000 patterns, ids = the `id` column of research/results/exp-004/fuzz/patterns.tsv.gz) that RDKit cannot finish a ground truth for.
+# Source: research/results/exp-004/fuzz/summary.md, "Accounting"; ids read from research/results/exp-004/fuzz/reports/batch_*.json.
+# 12 removed by exp-004's pre-screen (key gt_timeout_ids: RDKit search over 4 s on a stress set of 300 molecules):
+6656
+10687
+23644
+35682
+46488
+59265
+62803
+69629
+69963
+80174
+85583
+93182
+# 5 stopped by exp-004's GT watchdog (key gt_timeout_pairs_patterns: over 60 s on one 500-molecule chunk):
+35001
+41166
+48192
+72561
+77096

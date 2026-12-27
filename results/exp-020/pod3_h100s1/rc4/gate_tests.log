@@ -1,0 +1,14 @@
+tests/cpu/test_pack_native.py: 15 warnings
+tests/gpu/test_api_gpu.py: 6 warnings
+tests/gpu/test_baselines.py: 4 warnings
+  /workspace/pods/pod3/env/cs/lib/python3.14/multiprocessing/popen_fork.py:76: DeprecationWarning: This process (pid=28867) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [2] tests/gpu/test_baselines.py:26: nvMolKit not installed
+SKIPPED [3] tests/gpu/test_er_slice.py:10: E&R data not downloaded
+SKIPPED [6] tests/gpu/test_exp010_limits.py:18: run experiments/exp-010/fetch_patterns.py first
+SKIPPED [3] tests/gpu/test_exp010_limits.py:66: ChEMBL chunks not present
+FAILED tests/cpu/test_runpod_suite.py::test_pack_writes_its_commit_refuses_dirty_trees_and_the_stage_manifest_carries_it
+1 failed, 661 passed, 14 skipped, 44 warnings in 893.74s (0:14:53)

@@ -1,0 +1,1 @@
+R3 size_n7605 killed by <worker-1> at 10:30Z (memory: anon 119 of 125 GB during warm-up); R3 results.jsonl holds size_union1155 complete (6 runs x 5 arms) and the n7605 truth record only

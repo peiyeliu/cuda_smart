@@ -1,0 +1,236 @@
+{
+ "_comment": "Cells and arms per pod (exp-020 review B5; plan Pods section). run_stage.py --pod NAME --stage S runs the cells listed here for S (and, when given, only the listed arms); a stage that is not listed for the pod is not run. 'arms': null means every arm of the cell in stages.json. test_runpod_suite.py checks that every id and arm exists and that the GPU restrictions of stages.json hold. The 'order' lists [stage, cells] steps (null = the pod's cells of that stage); the ladder comes after R4 on the first H100 session. Arms and the link arm gpu_countfilter on the first H100 session follow the experiment plan and its review.",
+ "pods": {
+  "rtx4090": {
+   "gpu": "RTX4090",
+   "stages": {
+    "R1": {
+     "chemblfull": [
+      "gpu_perpair",
+      "gpu_sharedpred",
+      "gpu_countfilter",
+      "gpu_trie",
+      "gpu_trieonly",
+      "gpu_perpair0",
+      "gpu_perpair0_a128",
+      "gpu_perpair_a128",
+      "gpu_countfilter_a128"
+     ]
+    },
+    "R3": {
+     "size_union1155": null,
+     "size_n7605": null
+    },
+    "R4": {
+     "cold_w1a": [
+      "h_G_w1a",
+      "h_CE_d2_w1a"
+     ]
+    },
+    "R6": {
+     "rounds_chembl": null
+    }
+   }
+  },
+  "a100": {
+   "gpu": "A100",
+   "stages": {
+    "R1": {
+     "chembl100k": null,
+     "chemblfull": null,
+     "chembl100k_common": null,
+     "chemblfull_common": null,
+     "ladder_100k": null
+    },
+    "R8": {
+     "audit": null,
+     "audit_zinc": null,
+     "audit_er": null,
+     "audit_reproducers": null,
+     "audit_fuzz": null
+    },
+    "R2": {
+     "zinc_pains": null,
+     "zinc_1155": null,
+     "er": null
+    },
+    "R3": {
+     "size_n300": null,
+     "size_n600": null,
+     "size_union1155": null,
+     "size_n3000": null,
+     "size_n5000": null,
+     "size_n7605": null,
+     "split_n3000": null,
+     "split_n7605": null
+    },
+    "R6": {
+     "rounds_chembl": null,
+     "rounds_zinc": null
+    },
+    "R4": {
+     "cold_w1a": null,
+     "cold_w1b": null,
+     "cold_w1b_default": null,
+     "cold_w2": null,
+     "cold_nc": null,
+     "breakeven_m10": null,
+     "breakeven_m30": null,
+     "breakeven_m100": null,
+     "breakeven_m300": null,
+     "breakeven_m1000": null,
+     "breakeven_n1000": null,
+     "breakeven_n10000": null,
+     "breakeven_n100000": null,
+     "breakeven_n1000000": null
+    },
+    "R7": {
+     "scale_p1": null,
+     "scale_p2": null,
+     "scale_p4": null,
+     "scale_p8": null,
+     "scale_p16": null,
+     "scale_pall": null
+    }
+   }
+  },
+  "h100_s1": {
+   "gpu": "H100",
+   "stages": {
+    "R1": {
+     "h2_block": null,
+     "chemblfull": [
+      "gpu_countfilter",
+      "gpu_sharedpred",
+      "gpu_trie",
+      "gpu_trieonly",
+      "gpu_countfilter_a128"
+     ],
+     "ladder_100k": null,
+     "big_chemblfull": null
+    },
+    "R3": {
+     "size_n300": null,
+     "size_n600": null,
+     "size_union1155": null,
+     "size_n3000": null,
+     "size_n5000": null,
+     "size_n7605": null
+    },
+    "R6": {
+     "rounds_chembl": null,
+     "rounds_zinc": null
+    },
+    "R4": {
+     "cold_w1a": [
+      "h_G_w1a",
+      "h_CE_d2_w1a"
+     ]
+    }
+   }
+  },
+  "h100_s2": {
+   "gpu": "H100",
+   "stages": {
+    "R1": {
+     "h2_block": null
+    }
+   }
+  }
+ },
+ "order": {
+  "rtx4090": [
+   [
+    "R1",
+    null
+   ],
+   [
+    "R3",
+    null
+   ],
+   [
+    "R4",
+    null
+   ],
+   [
+    "R6",
+    null
+   ]
+  ],
+  "a100": [
+   [
+    "R1",
+    [
+     "chembl100k",
+     "chemblfull",
+     "chembl100k_common",
+     "chemblfull_common",
+     "ladder_100k"
+    ]
+   ],
+   [
+    "R8",
+    null
+   ],
+   [
+    "R2",
+    null
+   ],
+   [
+    "R3",
+    null
+   ],
+   [
+    "R6",
+    null
+   ],
+   [
+    "R4",
+    null
+   ],
+   [
+    "R7",
+    null
+   ]
+  ],
+  "h100_s1": [
+   [
+    "R1",
+    [
+     "h2_block",
+     "chemblfull"
+    ]
+   ],
+   [
+    "R3",
+    null
+   ],
+   [
+    "R6",
+    null
+   ],
+   [
+    "R4",
+    null
+   ],
+   [
+    "R1",
+    [
+     "big_chemblfull"
+    ]
+   ],
+   [
+    "R1",
+    [
+     "ladder_100k"
+    ]
+   ]
+  ],
+  "h100_s2": [
+   [
+    "R1",
+    null
+   ]
+  ]
+ }
+}

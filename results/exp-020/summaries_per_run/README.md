@@ -1,0 +1,1 @@
+Regenerated with run_stage.py --summary-only from pod1_4090/R1/results.jsonl on branch exp/exp-020-perrun (per_run differences of the fallback_* counters; wall, kernel, verdicts unchanged). Source summaries untouched.

@@ -1,0 +1,5 @@
+cold_w1a P full-size answer digests (field sha256, n_pairs 12 in both rows), compared by hand 11:26:53 UTC (pod clock)
+ph1 row: R4_cold_w1a_ph1/results.jsonl line 17 (arm h_P_w1a, rep 1, wall_s 2248.879599269945): edc372aec74b25459f3de8eeebedf26c7cb79a739283325ade8009a7be926e70
+ph3 row: R4_cold_w1a_ph3/results.jsonl line 24 (arm h_P_w1a, rep 2, wall_s 2288.563897280954): edc372aec74b25459f3de8eeebedf26c7cb79a739283325ade8009a7be926e70
+result: EQUAL
+ph3 line 16 is the seeded copy of ph1 line 17 (same sha256 and wall_s)

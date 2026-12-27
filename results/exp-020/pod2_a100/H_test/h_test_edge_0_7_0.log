@@ -1,0 +1,67 @@
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:12] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom with dummy atom neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:13] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:14] WARNING: not removing hydrogen atom without neighbors
+[06:55:15] WARNING: not removing hydrogen atom with dummy atom neighbors
+[06:55:15] WARNING: not removing hydrogen atom without neighbors
+[06:55:15] WARNING: not removing hydrogen atom without neighbors
+[06:55:15] WARNING: not removing hydrogen atom without neighbors
+[06:55:15] WARNING: not removing hydrogen atom without neighbors
+[06:55:15] WARNING: not removing hydrogen atom without neighbors
+[06:55:15] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: could not find number of expected rings. Switching to an approximate ring finding algorithm.
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[06:55:16] WARNING: not removing hydrogen atom without neighbors
+[h3C] {'rdkit_hits': 6416, 'lib': (6414, 2, 0), 'raw': (6414, 2, 0)}
+[h0c] {'rdkit_hits': 4199, 'lib': (4200, 0, 1), 'raw': (4200, 0, 1)}
+[h1;c] {'rdkit_hits': 4053, 'lib': (4053, 0, 0), 'raw': (4053, 0, 0)}
+[#7;h2&C] {'rdkit_hits': 0, 'lib': (7917, 0, 7917), 'raw': (7917, 0, 7917)}
+[H1;h0] {'rdkit_hits': 5, 'lib': (6235, 0, 6230), 'raw': (6235, 0, 6230)}
+[CH3] {'rdkit_hits': 6417, 'lib': (6417, 0, 0), 'raw': (6417, 0, 0)}

@@ -98,7 +98,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--workload", required=True); ap.add_argument("--arm", required=True, choices=["L", "P", "P-ee", "F", "CE_d2", "CE_c2", "G", "T"])
     ap.add_argument("--files", nargs="*"); ap.add_argument("--file"); ap.add_argument("--first", type=int, default=0); ap.add_argument("--chunk", type=int, default=250000)
     ap.add_argument("--procs", type=int, default=22); ap.add_argument("--tasks", type=int, default=16, help="pack tasks per chunk (our arms; fixed in Step 0)")
-    ap.add_argument("--l-batch", type=int, default=0, help="medchem batch_size of arm L (w1a)")
+    ap.add_argument("--l-batch", type=int, default=0, help="medchem batch_size of arm L (w1a)"); ap.add_argument("--l-jobs", type=int, default=-1, help="n_jobs of arm L (w1a): -1 as in exp-010, the RunPod suite passes the stage's thread count")
     ap.add_argument("--pool-chunk", type=int, default=500); ap.add_argument("--calls", type=int, default=1, help="in-process repeats of the whole input (X3)"); ap.add_argument("--out", required=True)
     a = ap.parse_args()
     T = dict(consume_s=0.0, digest_s=0.0, worker_parse_s=0.0, worker_match_s=0.0)
@@ -107,7 +107,7 @@ def main():
     def consume(*x):
         t = time.perf_counter(); r = consume0(*x); T["consume_s"] += time.perf_counter() - t; return r
     A.consume = consume
-    R = dict(workload=a.workload, arm=a.arm, M=len(A.patterns), procs=a.procs, l_batch=a.l_batch, tasks=a.tasks, calls=[], import_s=time.perf_counter() - T_START)
+    R = dict(workload=a.workload, arm=a.arm, M=len(A.patterns), procs=a.procs, l_batch=a.l_batch, l_jobs=a.l_jobs, tasks=a.tasks, calls=[], import_s=time.perf_counter() - T_START)
     pool = m = None; setup = time.perf_counter()
     if a.arm == "T":
         assert a.workload == "w2"; sys.path.append(os.path.join(ROOT, "data/exp010/talus")); import kr_filtered_atomtypes   # fetch_talus.py; imported once, inherited by fork
@@ -128,7 +128,7 @@ def main():
             for c in chunks(a, A):
                 if a.workload.startswith(("w1b", "pol")) or a.workload == "nc": out = A.library(c, pool=pool)
                 elif a.workload == "w1a":       # plan C2: n_jobs=-1 and the library's own batch_size (0 = its default, None)
-                    out = A.lib(c, n_jobs=-1, batch_size=a.l_batch or None, progress=False)[["pass_filter", "status", "reasons"]].reset_index(drop=True)
+                    out = A.lib(c, n_jobs=a.l_jobs, batch_size=a.l_batch or None, progress=False)[["pass_filter", "status", "reasons"]].reset_index(drop=True)
                 else: out = A.library(c, n_jobs=a.procs)
                 done(out, len(c)); del out
         elif a.arm == "P":

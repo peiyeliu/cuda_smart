@@ -1,0 +1,1 @@
+TIMING calibration trim half (not-rc3, af9bef93); code tag trim commit af9bef932baab87c3e984c78aff4f5da1da57997; cell size_n7605 arms gpu_countfilter repeats 3 flags --trim-after-run

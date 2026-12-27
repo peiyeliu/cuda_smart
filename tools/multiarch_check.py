@@ -1,17 +1,27 @@
 """P4 multi-arch compile check: build the CUDA library for sm_80, sm_90 and sm_120 (nvcc -gencode), record success and per-kernel resource usage (ptxas -v: registers, static shared memory, stack frame, spills),
 and check the DYNAMIC shared-memory demand of every launch configuration (kernel mode x size class W x warps x catalog) against each architecture's per-block opt-in limit.
-Compile-checked only: no execution on non-sm_120 hardware. usage: multiarch_check.py [--src csrc/cuda/matcher.cu] [--nvcc PATH] [--out release/multiarch]"""
+Compile-checked only: no execution on non-sm_120 hardware. usage: multiarch_check.py [--src A.cu B.cu ... (default: every .cu and .cpp under csrc/cuda)] [-I DIR ...] [--archs 80,89,90,120] [--nvcc PATH] [--out build/multiarch]
+Every source is compiled to an object (no relocatable device code) and the objects are linked into the library, so the check covers the whole library.
+(release/multiarch holds the record of the v0.1.0 check and is not overwritten.)"""
 import argparse, json, os, re, subprocess, sys, time
-ap = argparse.ArgumentParser(); ap.add_argument("--src", default="csrc/cuda/matcher.cu"); ap.add_argument("--nvcc", default=os.environ.get("NVCC", "nvcc")); ap.add_argument("--out", default="release/multiarch")
-ap.add_argument("--archs", default="80,90,120"); A = ap.parse_args(); os.makedirs(A.out, exist_ok=True)
+ap = argparse.ArgumentParser(); ap.add_argument("--src", nargs="+", default=None); ap.add_argument("-I", action="append", default=None); ap.add_argument("--nvcc", default=os.environ.get("NVCC", "nvcc")); ap.add_argument("--out", default="build/multiarch")
+ap.add_argument("--archs", default="80,89,90,120"); A = ap.parse_args(); os.makedirs(A.out, exist_ok=True)
+if A.src is None: A.src = sorted(os.path.join(d, f) for d, _, fs in os.walk("csrc/cuda") for f in fs if f.endswith((".cu", ".cpp")))
+if A.I is None: A.I = ["csrc", "csrc/cuda", "csrc/cuda/include"]
 # per-block opt-in shared memory limits (bytes) from the CUDA programming guide (compute capability table); sm_120 = 99 KB (101,376 B)
-LIMIT = {"80": 163 * 1024, "90": 227 * 1024, "120": 99 * 1024}
+LIMIT = {"80": 163 * 1024, "89": 99 * 1024, "90": 227 * 1024, "120": 99 * 1024}
 def demangle(n): return subprocess.run(["c++filt", n], capture_output=True, text=True).stdout.strip()
 res = {}
 for arch in A.archs.split(","):
     t0 = time.time(); so = f"{A.out}/libcheck_sm{arch}.so"
-    cmd = [A.nvcc, "-O3", f"-gencode=arch=compute_{arch},code=sm_{arch}", "--default-stream", "per-thread", "--shared", "-Xcompiler", "-fPIC", "-std=c++17", "-lineinfo", "-Xptxas", "-v", A.src, "-o", so]
-    r = subprocess.run(cmd, capture_output=True, text=True); log = r.stderr; open(f"{A.out}/ptxas_sm{arch}.log", "w").write(log)
+    base = [A.nvcc, "-O3", f"-gencode=arch=compute_{arch},code=sm_{arch}", "--default-stream", "per-thread", "-Xcompiler", "-fPIC", "-std=c++17", "-lineinfo"] + [x for d in A.I for x in ("-I", d)]
+    objs, log, rc = [], "", 0
+    for src in A.src:   # one object per source, as the library build does; ptxas -v of every object goes into the log
+        o = f"{A.out}/{os.path.basename(src)}.sm{arch}.o"; objs.append(o); r = subprocess.run(base + ["-Xptxas", "-v", "-c", src, "-o", o], capture_output=True, text=True); log += r.stderr; rc |= r.returncode
+        if r.returncode: break
+    if not rc: r = subprocess.run(base + ["--shared"] + objs + ["-o", so], capture_output=True, text=True); log += r.stderr; rc |= r.returncode
+    open(f"{A.out}/ptxas_sm{arch}.log", "w").write(log); cmd = base
+    for o in objs: os.path.exists(o) and os.remove(o)
     kernels = []; cur = None
     for ln in log.splitlines():
         m = re.search(r"Compiling entry function '(\S+)' for 'sm_(\d+)'", ln)
@@ -23,9 +33,9 @@ for arch in A.archs.split(","):
         m = re.search(r"(\d+) bytes stack frame, (\d+) bytes spill stores, (\d+) bytes spill loads", ln)
         if m: cur["stack"], cur["spill_st"], cur["spill_ld"] = map(int, m.groups())
     for k in kernels: k["name"] = re.sub(r"\s+", " ", k["name"])[:140]
-    res[arch] = dict(ok=r.returncode == 0, wall_s=round(time.time() - t0, 1), n_kernels=len(kernels), kernels=kernels, nvcc=" ".join(cmd[:4]))
-    print(f"sm_{arch}: compile {'OK' if r.returncode == 0 else 'FAILED'} in {res[arch]['wall_s']} s, {len(kernels)} kernel instantiations", flush=True)
-    if r.returncode: print(r.stderr[-800:])
+    res[arch] = dict(ok=rc == 0, wall_s=round(time.time() - t0, 1), n_kernels=len(kernels), kernels=kernels, nvcc=" ".join(cmd[:4]))
+    print(f"sm_{arch}: compile {'OK' if rc == 0 else 'FAILED'} in {res[arch]['wall_s']} s, {len(kernels)} kernel instantiations", flush=True)
+    if rc: print(log[-800:])
 # dynamic shared memory per launch (mirrors the launch code in cs_match/launch_match): base = atoms+adjacency of one molecule; kernel-specific extras
 kMaxRec, kMaxSteps = 64, 32
 def base(W): return 64 * W * (6 * W * 8 + 16)

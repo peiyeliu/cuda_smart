@@ -1,0 +1,17 @@
+{
+ "label": "common1M_nvmolkit_0.8.0",
+ "molecules": 1000000,
+ "patterns": 1155,
+ "patterns_answered": 1127,
+ "patterns_rejected": 28,
+ "truth_pairs": 6928797,
+ "truth_pairs_on_rejected_patterns": 119550,
+ "truth_pairs_on_answered_patterns": 6809247,
+ "returned_pairs": 6809202,
+ "fn_pairs": 119595,
+ "fp_pairs": 0,
+ "fn_patterns": 2,
+ "fn_over_truth": 0.01726057207333394,
+ "fn_over_truth_answered": 0.017563616065036265,
+ "listed_rows": "patterns with fn>0 or fp>0 or rejected"
+}

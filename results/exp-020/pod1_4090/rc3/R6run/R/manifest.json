@@ -1,0 +1,104 @@
+{
+ "stage": "R6",
+ "commit": "ccab8808061930b1b1edee4d9e3834a939ca1ce7",
+ "config_sha256": "3e94d3962e51b1291d5ca0fee14364963cfaf77c4b58a187be525c1a425bdec1",
+ "config": {
+  "stage": "R6",
+  "cells": [
+   {
+    "id": "rounds_chembl",
+    "dataset": "chembl_full",
+    "patterns": "n7605",
+    "arms": [
+     "gpu_trie",
+     "cpu_d2"
+    ],
+    "repeats": 5,
+    "rounds": {
+     "manifest": "experiments/splits/r6_catalogs/manifest.json",
+     "n": 10,
+     "report_at": [
+      1,
+      2,
+      5,
+      10
+     ]
+    },
+    "note": "one sequence of 10 rounds, a different 1,155-pattern catalog each; Q = 1, 2, 5, 10 are prefixes (cum_q*)"
+   }
+  ],
+  "dry_run": false,
+  "threads": 54,
+  "arms": "gpu_trie",
+  "repeats": 5,
+  "tuned": {
+   "gpu_countfilter": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair0": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_perpair0_base": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_perpair_base": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_sharedpred": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_trie": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_trieonly": {
+    "budget": 1000,
+    "warps": 16
+   }
+  },
+  "gpu": "RTX4090"
+ },
+ "system": {
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.14.10",
+  "time": "2026-12-21T13:13:15Z",
+  "cpu_model": "AMD EPYC 7702 64-Core Processor",
+  "vcpus": 256,
+  "core_budget": 54,
+  "gpu": [
+   "NVIDIA GeForce RTX 4090, 595.112.13, 24564 MiB, <pci>"
+  ]
+ },
+ "argv": [
+  "--pod",
+  "rtx4090",
+  "--stage",
+  "R6",
+  "--cells",
+  "rounds_chembl",
+  "--arms",
+  "gpu_trie",
+  "--repeats",
+  "5",
+  "--out",
+  "/workspace/pods/pod1/out/rc3/R6run/R",
+  "--tuned",
+  "/workspace/pods/pod1/out/run1/tuned.json",
+  "--truth-dir",
+  "<pod-home>/pod1/truth",
+  "--data-dir",
+  "<pod-home>/pod1/data",
+  "--time-limit-s",
+  "3000"
+ ],
+ "inject_fault": null
+}

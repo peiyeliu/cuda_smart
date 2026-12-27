@@ -1,8 +1,20 @@
-# clang-format 19.1.7 (pip install clang-format==19.1.7):  clang-format -i csrc/cpu/*.cpp csrc/cuda/*.cu csrc/cuda/*.cuh
+# clang-format 19.1.7 (pip install clang-format==19.1.7)
+#   clang-format -i $(git ls-files 'csrc/*.h' 'csrc/*.hpp' 'csrc/*.cpp' 'csrc/*.cu' 'csrc/*.cuh')
+# Include groups: own header, project headers, CUDA/RDKit/OpenMP headers, C++ standard library.
+Language: Cpp
 BasedOnStyle: LLVM
 IndentWidth: 2
-ColumnLimit: 140
+ColumnLimit: 100
 PointerAlignment: Left
-SortIncludes: Never
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^"'
+    Priority: 1
+  - Regex: '^<[a-z_0-9]+>$'
+    Priority: 3
+  - Regex: '^<.*>$'
+    Priority: 2
+IncludeIsMainRegex: '$'
 ReflowComments: false
 BreakStringLiterals: false

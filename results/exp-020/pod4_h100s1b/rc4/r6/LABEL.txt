@@ -1,0 +1,2 @@
+TIMING R6 rounds_chembl gpu_trie 1+3 (labelled); code tag rc4 commit d7b4bb70b94e328f10f766c6fdb7facbad7935a2; stage R6 cell rounds_chembl arms gpu_trie repeats 3 flags  time_limit none
+idle at cell start: 27, 0x0000000000000001

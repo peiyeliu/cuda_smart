@@ -1,0 +1,165 @@
+# pod-environment.txt, pod3, written 2026-12-21T16:47:15Z; no secrets
+bundle: d7b4bb70b94e328f10f766c6fdb7facbad7935a2 MANIFEST sha256 c5fbfdc49aeb3fa89b6c61fe163c68ffe5cbe13d6b9b5c790c122f01ef56a581
+== nvidia-smi
+Mon Dec 21 16:47:15 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.07             Driver Version: 595.112.07     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   <pci> Off |                    0 |
+| N/A   50C    P0             79W /  700W |       0MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+== host nvcc of the image: Cuda compilation tools, release 12.8, V12.8.93 Build cuda_12.8.r12.8/compiler.35583870_0 
+Version 2025.1.0.0 (build 35583870) (public-release)
+== build toolchain (project env): /workspace/pods/pod3/env/cs/bin/nvcc
+Cuda compilation tools, release 12.9, V12.9.86
+Build cuda_12.9.r12.9/compiler.36037853_0
+x86_64-conda-linux-gnu-g++ (conda-forge gcc 14.4.0-8) 14.4.0
+CUDA_SMARTS_CUDA_ARCH=sm_90 NVCC_APPEND_FLAGS=-ccbin /workspace/pods/pod3/env/cs/bin/x86_64-conda-linux-gnu-g++ CS_SELECTION_CACHE_DIR=/workspace/pods/pod3/selcache
+== python
+Python 3.14.10
+== os
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+6.8.0-149-generic
+== lscpu
+CPU(s):                                  208
+Model name:                              Intel(R) Xeon(R) Platinum 8470
+Thread(s) per core:                      2
+Core(s) per socket:                      52
+Socket(s):                               2
+NUMA node(s):                            2
+cgroup cpu.max: 2210000 100000  memory.max: 250999996416  nproc: 208
+               total        used        free      shared  buff/cache   available
+Mem:            2015         210         782           0        1023        1794
+== disk
+Filesystem                    Size  Used Avail Use% Mounted on
+overlay                        50G  9.7G   41G  20% /
+mfs#eur-is-1.runpod.net:9421  2.1P  1.2P  893T  58% /workspace
+== pip freeze cs
+charset-normalizer @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_charset-normalizer_h1114479_1795433160/work
+colorama @ file://<conda-build>/feedstock_root/build_artifacts/colorama_1733218098505/work
+contourpy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_contourpy_h5383ef5_1796289286/work
+cycler @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+exceptiongroup @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_exceptiongroup_h5ded981_1795172939/work
+fonttools @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_fonttools_h93e9acf_1796332067/work
+freetype-py @ file://<conda-build>/feedstock_root/build_artifacts/freetype-py_1650983368720/work
+iniconfig @ file://<conda-build>/feedstock_root/build_artifacts/iniconfig_1791588459171/work
+kiwisolver @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_kiwisolver_h5383ef5_1796311532/work
+matplotlib==3.11.2
+munkres==1.1.4
+numpy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_numpy_hd3a7d6b_1794816451/work/dist/numpy-2.5.5-cp314-cp314-linux_x86_64.whl#sha256=fa7019049aceb550a729ae99b59f7bb40f991371e98d6420de594dcf66d2dec8
+packaging @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+pandas @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pandas_h9e1d7c2_1796055201/work
+pathspec @ file://<conda-build>/feedstock_root/build_artifacts/pathspec_1777271521463/work
+pillow @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pillow_h50bfbbb_1794884445/work
+pluggy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pluggy_1792063298/work
+psutil @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_psutil_hfe1a184_1794808635/work
+pycairo==1.29.2
+Pygments @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pygments_1786995678/work
+pyparsing @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_h5ded981_1797400779/work
+pytest @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pytest_hc364b38_1793214631/work
+python-dateutil @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_h5ded981_1793535232/work
+rdkit @ file://<conda-build>/feedstock_root/build_artifacts/rdkit-meta_1788615485422/work
+reportlab @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_reportlab_h5ded981_1797137330/work
+rlPyCairo @ file://<conda-build>/feedstock_root/build_artifacts/rlpycairo_1756864152814/work
+scikit_build_core @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_scikit-build-core_hcb39dcd_1797688767/work
+scipy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1796435916/work/dist/scipy-1.18.1-cp314-cp314-linux_x86_64.whl#sha256=2cb30ed54c73d68ba51c4aedfa100d55fc892b09ddb24e3d9dd0439e52e85b63
+SQLAlchemy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_sqlalchemy_hfe1a184_1796476302/work
+tomli @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_tomli_1791394576/work
+typing_extensions @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1783002732/work
+tzdata @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_python-tzdata_h5ded981_1793205938/work
+== pip freeze nv070
+charset-normalizer @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_charset-normalizer_h1114479_1795433160/work
+contourpy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_contourpy_h5383ef5_1796289286/work
+cycler @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+exceptiongroup @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_exceptiongroup_h5ded981_1795172939/work
+filelock @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_filelock_h5ded981_1797693496/work
+fonttools @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_fonttools_h93e9acf_1796332067/work
+freetype-py @ file://<conda-build>/feedstock_root/build_artifacts/freetype-py_1650983368720/work
+fsspec @ file://<conda-build>/feedstock_root/build_artifacts/fsspec_1790256769698/work
+gmpy2 @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_gmpy2_h1867f89_1795317174/work
+Jinja2 @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_jinja2_1764517220/work
+kiwisolver @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_kiwisolver_h5383ef5_1796311532/work
+MarkupSafe @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_markupsafe_h93e9acf_1794823807/work
+matplotlib==3.11.2
+mpmath @ file://<conda-build>/feedstock_root/build_artifacts/mpmath_1773661943568/work
+munkres==1.1.4
+networkx @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_networkx_1790068597/work
+numpy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_numpy_hd3a7d6b_1794816451/work/dist/numpy-2.5.5-cp314-cp314-linux_x86_64.whl#sha256=fa7019049aceb550a729ae99b59f7bb40f991371e98d6420de594dcf66d2dec8
+nvMolKit @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_1791921090/work
+optree @ file://<conda-build>/feedstock_root/build_artifacts/optree_1794999388801/work
+packaging @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+pandas @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pandas_h9e1d7c2_1796487926/work
+pathspec @ file://<conda-build>/feedstock_root/build_artifacts/pathspec_1777271521463/work
+pillow @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pillow_h50bfbbb_1794884445/work
+pybind11 @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pybind11_1786200320/work
+pybind11-global @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pybind11-global_1786200320/work
+pycairo==1.29.2
+pyparsing @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_h5ded981_1797400779/work
+python-dateutil @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_h5ded981_1793535232/work
+rdkit @ file://<conda-build>/feedstock_root/build_artifacts/rdkit-meta_1788615485422/work
+reportlab @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_reportlab_h5ded981_1797137330/work
+rlPyCairo @ file://<conda-build>/feedstock_root/build_artifacts/rlpycairo_1756864152814/work
+scikit_build_core @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_scikit-build-core_hcb39dcd_1797688767/work
+setuptools==84.2.1
+SQLAlchemy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_sqlalchemy_hfe1a184_1796476302/work
+sympy @ file://<conda-build>/feedstock_root/build_artifacts/sympy_1771952240620/work
+tomli @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_tomli_1791394576/work
+torch @ file://<conda-build>/feedstock_root/build_artifacts/libtorch_1797298500435/work
+typing_extensions @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1783002732/work
+tzdata @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_python-tzdata_h5ded981_1793205938/work
+== pip freeze nv080
+charset-normalizer @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_charset-normalizer_h1114479_1795433160/work
+contourpy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_contourpy_h5383ef5_1796289286/work
+cycler @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+exceptiongroup @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_exceptiongroup_h5ded981_1795172939/work
+filelock @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_filelock_h5ded981_1797693496/work
+fonttools @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_fonttools_h93e9acf_1796332067/work
+freetype-py @ file://<conda-build>/feedstock_root/build_artifacts/freetype-py_1650983368720/work
+fsspec @ file://<conda-build>/feedstock_root/build_artifacts/fsspec_1790256769698/work
+gmpy2 @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_gmpy2_h1867f89_1795317174/work
+Jinja2 @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_jinja2_1764517220/work
+kiwisolver @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_kiwisolver_h5383ef5_1796311532/work
+MarkupSafe @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_markupsafe_h93e9acf_1794823807/work
+matplotlib==3.11.2
+mpmath @ file://<conda-build>/feedstock_root/build_artifacts/mpmath_1773661943568/work
+munkres==1.1.4
+networkx @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_networkx_1790068597/work
+numpy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_numpy_hd3a7d6b_1794816451/work/dist/numpy-2.5.5-cp314-cp314-linux_x86_64.whl#sha256=fa7019049aceb550a729ae99b59f7bb40f991371e98d6420de594dcf66d2dec8
+nvMolKit @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_nvmolkit_h6103225_1796084156/work
+optree @ file://<conda-build>/feedstock_root/build_artifacts/optree_1794999388801/work
+packaging @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+pandas @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pandas_h9e1d7c2_1796487926/work
+pathspec @ file://<conda-build>/feedstock_root/build_artifacts/pathspec_1777271521463/work
+pillow @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pillow_h50bfbbb_1794884445/work
+pybind11 @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pybind11_1786200320/work
+pybind11-global @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pybind11-global_1786200320/work
+pycairo==1.29.2
+pyparsing @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_h5ded981_1797400779/work
+python-dateutil @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_h5ded981_1793535232/work
+rdkit @ file://<conda-build>/feedstock_root/build_artifacts/rdkit-meta_1788615485422/work
+reportlab @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_reportlab_h5ded981_1797137330/work
+rlPyCairo @ file://<conda-build>/feedstock_root/build_artifacts/rlpycairo_1756864152814/work
+scikit_build_core @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_scikit-build-core_hcb39dcd_1797688767/work
+setuptools==84.2.1
+SQLAlchemy @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_sqlalchemy_hfe1a184_1796476302/work
+sympy @ file://<conda-build>/feedstock_root/build_artifacts/sympy_1771952240620/work
+tomli @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_tomli_1791394576/work
+torch @ file://<conda-build>/feedstock_root/build_artifacts/libtorch_1797298500435/work
+typing_extensions @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1783002732/work
+tzdata @ file://<conda-build>/feedstock_root/build_artifacts/bld/rattler-build_python-tzdata_h5ded981_1793205938/work
+storage (set after the rc4 install): CS_SELECTION_CACHE_DIR=<pod-home>/pod3/selcache, CS_TRUTH_DIR=<pod-home>/pod3/truth (container disk, 41 GB free at 17:12Z); tuning and gates ran with the earlier setting (truth on the volume) for arms 1-3

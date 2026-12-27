@@ -1,0 +1,89 @@
+## session log line 19160, 2026-12-21T15:24:54.674Z
+algorithm,api,arm,at,batch,exact,median_s,note,wall_all_s
+dfs,raw,nvmolkit_0.7.0,15:22:55,1024,False,19.638804737944156,,"[19.6388, 20.8794, 19.1362]"
+
+## session log line 19254, 2026-12-21T15:30:14.485Z
+dfs,lib,nvmolkit_0.7.0,15:28:03,1024,False,9.869171160738915,,"[9.8692, 9.0312, 10.2968]"
+
+## session log line 19275, 2026-12-21T15:30:46.225Z
+nvmolkit_0.7.0 stage1 start Mon Dec 21 15:30:38 UTC 2026
+
+## session log line 19432, 2026-12-21T15:33:31.029Z
+dfs,raw,nvmolkit_0.7.0,15:32:55,4096,False,15.10319422930479,,"[15.0627, 15.1032, 15.2705]"
+
+## session log line 19498, 2026-12-21T15:34:06.314Z
+algorithm,api,arm,at,batch,exact,median_s
+dfs,raw,nvmolkit_0.7.0,15:32:55,4096,False,15.10319422930479
+
+## session log line 19525, 2026-12-21T15:38:19.527Z
+dfs,lib,nvmolkit_0.7.0,15:36:50,4096,False,7.439949946012348
+
+## session log line 19555, 2026-12-21T15:46:41.419Z
+nvmolkit_0.7.0 stage1 rc=3 727 s: NO EXACT CONFIGURATION for: nvmolkit_0.7.0
+nvmolkit_0.8.0 stage1 start Mon Dec 21 15:42:45 UTC 2026
+gsi,raw,nvmolkit_0.7.0,15:39:15,4096,False,17.68387017492205
+gsi,lib,nvmolkit_0.7.0,15:42:45,4096,False,8.387918647844344
+dfs,raw,nvmolkit_0.8.0,15:45:27,4096,False,15.147585690021515
+
+## session log line 19709, 2026-12-21T15:50:56.369Z
+dfs,lib,nvmolkit_0.8.0,15:49:02,4096,False,7.284207379911095
+
+## session log line 19752, 2026-12-21T15:53:38.088Z
+gsi,raw,nvmolkit_0.8.0,15:51:34,4096,False,18.211861656978726
+
+## session log line 19773, 2026-12-21T15:57:51.201Z
+nvmolkit_0.8.0 stage1 rc=3 773 s: NO EXACT CONFIGURATION for: nvmolkit_0.8.0
+STAGE1-DONE Mon Dec 21 15:55:38 UTC 2026
+gsi,lib,nvmolkit_0.8.0,15:55:38,4096,False,8.087045533116907
+
+## session log line 19873, 2026-12-21T16:15:32.021Z
+stage2 0.7.0 dfs/lib rc=3 460 s
+dfs,lib,nvmolkit_0.7.0,16:09:36,1024,False,8.337577670812607
+dfs,lib,nvmolkit_0.7.0,16:13:10,16384,False,6.782210295088589
+
+## session log line 19899, 2026-12-21T16:21:50.203Z
+stage2 0.8.0 dfs/lib rc=3 504 s
+STAGE2-DONE Mon Dec 21 16:21:35 UTC 2026
+dfs,lib,nvmolkit_0.8.0,16:17:35,1024,False,8.398297990206629
+dfs,lib,nvmolkit_0.8.0,16:21:35,16384,False,6.126669600605965
+
+## session log line 19919, 2026-12-21T16:22:01.124Z
+0.7.0 mode [629087, 85026676650870980, 12051957115125983885] count 6 eligible 6
+   dfs/lib/1024 stage 2 median 8.338 runs 4 fp/fn [(0, 4)]
+   dfs/lib/4096 stage None median 7.44 runs 1 fp/fn [(0, 4)]
+   dfs/lib/16384 stage 2 median 6.782 runs 4 fp/fn [(0, 4)]
+   dfs/raw/4096 stage None median 15.103 runs 1 fp/fn [(0, 4)]
+   gsi/lib/4096 stage None median 8.388 runs 1 fp/fn [(0, 4)]
+   gsi/raw/4096 stage None median 17.684 runs 1 fp/fn [(0, 4)]
+0.8.0 mode [629087, 85026676650870980, 12051957115125983885] count 6 eligible 6
+   dfs/lib/1024 stage 2 median 8.398 runs 4 fp/fn [(0, 4)]
+   dfs/lib/4096 stage None median 7.284 runs 1 fp/fn [(0, 4)]
+   dfs/lib/16384 stage 2 median 6.127 runs 4 fp/fn [(0, 4)]
+   dfs/raw/4096 stage None median 15.148 runs 1 fp/fn [(0, 4)]
+   gsi/lib/4096 stage None median 8.087 runs 1 fp/fn [(0, 4)]
+   gsi/raw/4096 stage None median 18.212 runs 1 fp/fn [(0, 4)]
+
+## session log line 20480, 2026-12-21T17:49:09.279Z
+stage3 0.7.0 dfs/lib/32768 rc=3 205 s
+  median 10.325097569264472 (16384: 6.782210295088589)
+stage3 0.8.0 dfs/lib/32768 rc=3 223 s
+  median 10.653250038158149 (16384: 6.126669600605965)
+STAGE3-DONE Mon Dec 21 17:40:45 UTC 2026
+
+## session log line 20493, 2026-12-21T17:49:17.198Z
+0.7.0 choice {'algorithm': 'dfs', 'api': 'lib', 'batch': 16384} mode_count 7 eligible 7 excluded []
+   dfs/lib/1024 median 8.34 runs 4 fp/fn [(0, 4)]
+   dfs/lib/4096 median 7.44 runs 1 fp/fn [(0, 4)]
+   dfs/lib/16384 median 6.78 runs 4 fp/fn [(0, 4)]
+   dfs/lib/32768 median 10.33 runs 4 fp/fn [(0, 4)]
+   dfs/raw/4096 median 15.1 runs 1 fp/fn [(0, 4)]
+   gsi/lib/4096 median 8.39 runs 1 fp/fn [(0, 4)]
+   gsi/raw/4096 median 17.68 runs 1 fp/fn [(0, 4)]
+0.8.0 choice {'algorithm': 'dfs', 'api': 'lib', 'batch': 16384} mode_count 7 eligible 7 excluded []
+   dfs/lib/1024 median 8.4 runs 4 fp/fn [(0, 4)]
+   dfs/lib/4096 median 7.28 runs 1 fp/fn [(0, 4)]
+   dfs/lib/16384 median 6.13 runs 4 fp/fn [(0, 4)]
+   dfs/lib/32768 median 10.65 runs 4 fp/fn [(0, 4)]
+   dfs/raw/4096 median 15.15 runs 1 fp/fn [(0, 4)]
+   gsi/lib/4096 median 8.09 runs 1 fp/fn [(0, 4)]
+   gsi/raw/4096 median 18.21 runs 1 fp/fn [(0, 4)]

@@ -1,0 +1,38 @@
+{
+ "cells": {
+  "rounds_chembl/gpu_trie": {
+   "cell": "rounds_chembl",
+   "arm": "gpu_trie",
+   "n": 3,
+   "median_s": 390.3820234192535,
+   "memory_mode": "default",
+   "n_rep_limit_hits": 0,
+   "max_anon_share": 0.21060736988903242,
+   "memory_pressure": false,
+   "median_without_max_events_s": 390.3820234192535,
+   "mem_pressure_rows": 0,
+   "median_cg_user_s": 2455.2959,
+   "median_cg_system_s": 1637.2489,
+   "cg_system_share": 0.4000564392111236,
+   "median_with_build_s": 390.3820234192535,
+   "ci95_lo": 365.97642321139574,
+   "ci95_hi": 390.3857407993637,
+   "min_s": 365.97642321139574,
+   "max_s": 390.3857407993637,
+   "flagged": 0,
+   "cpu_throttled_periods": 0,
+   "cpu_throttled_usec": 0,
+   "cpu_stat_available": true,
+   "sha256": null,
+   "exact": true,
+   "disagreements": 0,
+   "false_positives": 0,
+   "false_negatives": 0,
+   "info_cum_q1": 50.43884507007897,
+   "info_cum_q10": 390.3820234192535,
+   "info_cum_q2": 104.4938309872523,
+   "info_cum_q5": 227.24860457377508
+  }
+ },
+ "unavailable": []
+}

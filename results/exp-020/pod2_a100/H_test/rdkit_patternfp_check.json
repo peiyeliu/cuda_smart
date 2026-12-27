@@ -1,0 +1,57 @@
+{
+ "rdkit": "2026.03.6",
+ "n_lines": 10000,
+ "n_mols": 9999,
+ "fp_bits": 2048,
+ "queries": {
+  "[h3C]": {
+   "has_substruct_match": 6416,
+   "substruct_library_pattern_holder": 1491,
+   "true_hits_failing_fp_subset": 4925,
+   "library_vs_hasmatch_equal": false,
+   "example": {
+    "mol_index": 1,
+    "smiles": "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+    "missing_query_bits": [
+     1265
+    ],
+    "query_on_bits": 2
+   }
+  },
+  "[h0c]": {
+   "has_substruct_match": 4198,
+   "substruct_library_pattern_holder": 1038,
+   "true_hits_failing_fp_subset": 3160,
+   "library_vs_hasmatch_equal": false,
+   "example": {
+    "mol_index": 1,
+    "smiles": "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+    "missing_query_bits": [
+     1265
+    ],
+    "query_on_bits": 2
+   }
+  },
+  "[h1;c]": {
+   "has_substruct_match": 4052,
+   "substruct_library_pattern_holder": 1002,
+   "true_hits_failing_fp_subset": 3050,
+   "library_vs_hasmatch_equal": false,
+   "example": {
+    "mol_index": 1,
+    "smiles": "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+    "missing_query_bits": [
+     1265
+    ],
+    "query_on_bits": 2
+   }
+  },
+  "[CH3]": {
+   "has_substruct_match": 6417,
+   "substruct_library_pattern_holder": 6417,
+   "true_hits_failing_fp_subset": 0,
+   "library_vs_hasmatch_equal": true,
+   "example": null
+  }
+ }
+}

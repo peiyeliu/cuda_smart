@@ -120,3 +120,25 @@ def test_mol_fn_falls_back_to_python():
 def test_version_is_checked():
     L = pack_native.load()
     assert L.cs_pk_build_rdkit_version().decode() == L.cs_pk_linked_rdkit_version().decode() == rdBase.rdkitVersion
+
+
+def test_oversized_classes_byte_identical_to_python_packer():
+    """W = 8 (257-512 atoms) and W = 16 (513-1024) from the native packer equal pack.pack_mols(mols, W) byte for byte; without oversized they stay in the fallback list"""
+    from cuda_smarts import pack as P
+    items = ["C" * n for n in (257, 300, 512, 513, 700, 1024, 1025)] + ["C" * 40 + "c1ccccc1" * 40 + "O" * 7, "N" * 300 + "C" * 5, "[2H]" + "C" * 400, "C" * 100, "C" * 600 + "[300U]"]
+    items += ["C1CC2" + "C" * 90 + "CC2C1" + "C" * 200 + "O" * 3]
+    out = pack_native.pack(items, 3, oversized=True); mols = [Chem.MolFromSmiles(s) for s in items]; assert all(m is not None for m in mols)
+    want = {}
+    for i, m in enumerate(mols):
+        k = P.size_class(m, oversized=True)
+        if k: want.setdefault(k, []).append(i)
+    got = {W: (ids, p) for W, ids, p in out["parts"]}
+    assert set(got) == set(want) and {8, 16} <= set(got)
+    for W, ids_ref in want.items():
+        ids, p = got[W]; ref = P.pack_mols([mols[i] for i in ids_ref], W)
+        assert list(ids) == ids_ref
+        for s in ("atom_off", "atoms", "adj"):
+            assert p[s].dtype == ref[s].dtype and p[s].shape == ref[s].shape and p[s].tobytes() == ref[s].tobytes(), (W, s)
+    assert out["fallback"] == [i for i in range(len(items)) if i not in {j for v in want.values() for j in v} and mols[i] is not None]
+    plain = pack_native.pack(items, 3)
+    assert {W for W, _, _ in plain["parts"]} <= {1, 2, 4} and len(plain["fallback"]) > len(out["fallback"])

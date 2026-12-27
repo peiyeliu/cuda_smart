@@ -1,0 +1,1 @@
+TIMING cell (real), single-arm deviation: size_n7605 gpu_countfilter alone, 1 warm-up + 3 repeats, c1685810; five arms do not fit 116.4 GiB

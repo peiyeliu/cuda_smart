@@ -1,0 +1,28 @@
+{
+ "info": {
+  "selected_pairs": 160273074,
+  "cache": "off",
+  "cache_dir": null,
+  "lazy": false,
+  "folder": "edge_100k__fuzz_100k",
+  "master_pairs": 437566642,
+  "master_sha256": "2fcafa5fa65e75108b44b746ed0f1301497e2b29e1342146b32984b848529690",
+  "rdkit": "2026.03.6"
+ },
+ "master_folder": "edge_100k__fuzz_100k",
+ "master_sha256": "2fcafa5fa65e75108b44b746ed0f1301497e2b29e1342146b32984b848529690",
+ "master_pairs": 437566642,
+ "n_pairs": 160273074,
+ "sha256": "214bdba94617743522cf654642ef643461daacc5d11af22be1b52b753339fd1e",
+ "fingerprint": [
+  160273074,
+  17317241878930632464,
+  12312242607266867124
+ ],
+ "n_columns": 12635,
+ "columns_selected_in_master": 12635,
+ "n_rows": 99999,
+ "pattern_list_sha256": "f9f6777f775cf65d0e85ef198651a817e9f61798cd3f6798887f96fe74b143e2",
+ "master_recount_by_column_mask": 160273074,
+ "recount_equals_n_pairs": true
+}

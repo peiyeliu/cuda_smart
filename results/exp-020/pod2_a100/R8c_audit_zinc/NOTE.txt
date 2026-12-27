@@ -1,0 +1,1 @@
+R8c audit_zinc: one run per arm by <coordinator> ruling (time). The cell is configured 1+1; the stage was stopped 06:14:07 Z, about 3 min into rdkit_pool rep 1 (no result row), after all rep 0 rows and the nvMolKit rep 1 fingerprint-check rows. rdkit_pool time = single run without repeat (750.1 s).

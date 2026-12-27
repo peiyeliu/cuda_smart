@@ -1,0 +1,58 @@
+{
+ "0.8.0": {
+  "version": "0.8.0",
+  "api": "lib",
+  "timed_configuration": true,
+  "fingerprint": [
+   153145682,
+   12408376639005053150,
+   10411394229067868083
+  ],
+  "suite_fingerprints": [],
+  "fingerprint_equal": false,
+  "answered": 9522,
+  "suite_answered": [
+   9522
+  ],
+  "answered_equal": true,
+  "fp_sum": 2824033,
+  "fp_in_answered": 2824033,
+  "fp_in_rejected": 0,
+  "fn_sum": 4761001,
+  "probe_cached": true,
+  "mol_cache": "hit",
+  "cache_dir": "<pod-home>/pod2/nvmk_cache",
+  "suite_disagreement": [
+   [
+    2824033,
+    4761001
+   ]
+  ],
+  "disagreement_equal": true
+ },
+ "0.8.0/raw": {
+  "version": "0.8.0",
+  "api": "raw",
+  "timed_configuration": false,
+  "fingerprint": [
+   154166882,
+   5624167304796112057,
+   5641881970761185406
+  ],
+  "suite_fingerprints": [],
+  "fingerprint_equal": null,
+  "answered": 9522,
+  "suite_answered": [],
+  "answered_equal": null,
+  "fp_sum": 3181034,
+  "fp_in_answered": 3181034,
+  "fp_in_rejected": 0,
+  "fn_sum": 4096802,
+  "probe_cached": true,
+  "mol_cache": "hit",
+  "cache_dir": "<pod-home>/pod2/nvmk_cache",
+  "suite_disagreement": [],
+  "disagreement_equal": null,
+  "note": "untimed pass of the interface that was not timed: no comparison with the suite row"
+ }
+}

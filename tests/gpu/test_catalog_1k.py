@@ -1,5 +1,5 @@
 """Full-catalog exactness: 1,000 ChEMBL molecules (tests/data/chembl36_sample1000.smi, CC BY-SA 3.0) x the 1,155-pattern union catalog
-(experiments/exp-001/catalogs/union.csv) for GPU modes a0p, b2, c2, d2 against RDKit HasSubstructMatch: 0 false positives, 0 false negatives
+(experiments/exp-001/catalogs/union.csv) for GPU modes a1 (pair kernel, mode 1), a0p (10), b2 (8), c2 (9), d2 (6) and d2 without the count filter (7) against RDKit HasSubstructMatch: 0 false positives, 0 false negatives
 (patterns the compiler marks unsupported are skipped). Slow (RDKit ground truth ~1 min). Run: pytest -m "gpu and slow" tests/gpu"""
 import csv, os, numpy as np, pytest
 from rdkit import Chem
@@ -24,7 +24,7 @@ def setup():
     assert truth.sum() > 100 and sup.sum() > 1000   # not vacuous
     return mols, truth, sup, Z
 
-@pytest.mark.parametrize("mode", [10, 8, 9, 6])
+@pytest.mark.parametrize("mode", [10, 8, 9, 6, 1, 7])
 def test_union_catalog_exact(setup, mode):
     mols, truth, sup, Z = setup
     G = gpu.GpuCatalog(Z, limit_envs=False); G.set_perm(G.cost_perm()); G.set_sched(); G.set_filter(Z); G.set_trie(Z); G.set_rq(Z)

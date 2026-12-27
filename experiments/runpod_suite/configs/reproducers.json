@@ -1,0 +1,289 @@
+{
+ "_comment": "minimal reproducers of the nvMolKit 0.7.0 audit (research/results/exp-004/upstream/fuzz/minimal_cases.json: the cases whose status is 'reproduced') plus the four defect classes of design 6.1; all (molecule, pattern) pairs are run",
+ "cases": [
+  {
+   "name": "fuzz_b49_p49563",
+   "smiles": "Cc1ccccc1.c1ccncc1",
+   "smarts": "[#35;C]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b20_p20735",
+   "smiles": "CCc1ccccc1.c1ccncc1",
+   "smarts": "[#7;C]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b49_p49439",
+   "smiles": "Oc1ccccc1.c1ccncc1",
+   "smarts": "[*&P&O]:,-[*]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b11_p11428",
+   "smiles": "COc1ccccc1.c1ccncc1",
+   "smarts": "[N;C]-;!@[x0;H0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b26_p26192",
+   "smiles": "c1ccccc1.c1ccncc1",
+   "smarts": "[#34&c]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b97_p97480",
+   "smiles": "c1ccccc1.c1ccncc1",
+   "smarts": "[s;c]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b90_p90251",
+   "smiles": "c1ccccc1.c1ccncc1",
+   "smarts": "[Sic]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b34_p34855",
+   "smiles": "Cc1ccccc1.c1ccncc1",
+   "smarts": "[!H0]!@[n;c]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b98_p98775",
+   "smiles": "O=P",
+   "smarts": "[D513,R1]=[!D0,v]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b3_p3216",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b10_p10725",
+   "smiles": "CC(C)O",
+   "smarts": "[!h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b13_p13238",
+   "smiles": "CC(C)O",
+   "smarts": "[!h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b25_p25288",
+   "smiles": "CC(C)O",
+   "smarts": "[H!h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b25_p25990",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b26_p26574",
+   "smiles": "CC(C)O",
+   "smarts": "[!h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b36_p36563",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b42_p42543",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b57_p57968",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b90_p90896",
+   "smiles": "CC(C)O",
+   "smarts": "[H1&h0;!$([h2])]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b92_p92729",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b97_p97390",
+   "smiles": "[CH]n1ccc(=[NH2+])nc1.c1ccccc1.c1ccccc1",
+   "smarts": "[!H]=[hh2]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b54_p54395",
+   "smiles": "CC1CCCCCCC1",
+   "smarts": "[r8;h1]~[H1,z6!D0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b63_p63179",
+   "smiles": "O=C([O-])c1nc2[nH]c(=O)[nH]c(=O)c2[nH]1",
+   "smarts": "[h&!$([!v0&18H](#[!a;!$([*&-2](:[R6]~[r8])=;@[F;h0&!H1])]=,#[X6;h1&H2])-;!@[h1,h0])]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b0_p273",
+   "smiles": "[CH]N[n+]1ccon1",
+   "smarts": "N(!@n)-,=[h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b4_p4032",
+   "smiles": "O[C@H]1c2nccnc2CN1c1ccccn1",
+   "smarts": "a-;@[h1&!R6](@[#7])~O",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b7_p7137",
+   "smiles": "C[C@H]1CCCCO1",
+   "smarts": "[H3&*]-,=[h&$([r])]-C",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b91_p91183",
+   "smiles": "C[NH2+][C@H](C)Cc1ccccc1.c1ccccc1",
+   "smarts": "[!h,x6]-[!H3;!+0&h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b17_p17398",
+   "smiles": "[11CH3]Oc1ccccc1.c1ccccc1",
+   "smarts": "[h3]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b64_p64566",
+   "smiles": "[11CH3].c1ccccc1.c1ccccc1",
+   "smarts": "[!h0!a]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b30_p30842",
+   "smiles": "C[C@@H]1O[C@@H](O)[C@@H](O)[C@H](O)[C@@H]1O",
+   "smarts": "[r6&h1]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b26_p26817",
+   "smiles": "[14CH2]c1cccc(-c2ccccc2)c1.c1ccccc1",
+   "smarts": "[#5,a](-[h2]):c",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b56_p56290",
+   "smiles": "[15OH2]",
+   "smarts": "[h2]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b1_p1307",
+   "smiles": "C[NH+](C)C.c1ccncc1",
+   "smarts": "[+1h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b27_p27821",
+   "smiles": "CCS",
+   "smarts": "S:,-[h1]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b82_p82511",
+   "smiles": "CC(C)O",
+   "smarts": "*!@[h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b63_p63430",
+   "smiles": "[15OH2]",
+   "smarts": "[!h2]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b50_p50915",
+   "smiles": "Cc1c(Br)[nH]c2ccccc12.c1ccccc1",
+   "smarts": "[!h]([h1,A2H])!@[x0,H4;#35]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b67_p67013",
+   "smiles": "c1ccc2[nH]nnc2c1",
+   "smarts": "[a&h]~[#7]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b60_p60419",
+   "smiles": "*CC",
+   "smarts": "[h1]:,-[v&!H3&!n]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b73_p73041",
+   "smiles": "O=S1O[CH][CH]O1",
+   "smarts": "COS(=O)O[*h;H1]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b85_p85413",
+   "smiles": "Nc1nc(N)c(N)c(=O)[nH]1",
+   "smarts": "[h;a]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b50_p50403",
+   "smiles": "C[C@H](O)CC(=O)O",
+   "smarts": "[!o!H3](-[h2]-;!@[!R6,!h3;h0])(!:*)=[D]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b93_p93879",
+   "smiles": "CC(C)O",
+   "smarts": "[h0]-[x6,h]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "fuzz_b81_p81946",
+   "smiles": "[11CH3]S",
+   "smarts": "S!:[!H;h0]",
+   "defect_status": "reproduced"
+  },
+  {
+   "name": "h_ignores_bracket_hydrogens",
+   "smiles": "[CH](F)(Cl)Br",
+   "smarts": "[C;h1]"
+  },
+  {
+   "name": "and_of_two_elements",
+   "smiles": "C",
+   "smarts": "[#35;C]"
+  },
+  {
+   "name": "wraparound_D257",
+   "smiles": "CC",
+   "smarts": "[D257]"
+  },
+  {
+   "name": "library_prescreen",
+   "smiles": "CC=O",
+   "smarts": "[A&#6]"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "totals": {
+  "batches": 100,
+  "patterns": 99988,
+  "supported": 99818,
+  "gt_pairs": 438982008,
+  "gt_patterns_with_hit": 18679
+ },
+ "pairs_checked_supported": 9981800000,
+ "per_arm": {
+  "cpu-d2": {
+   "FP": 0,
+   "FN": 0,
+   "escapes": 42323,
+   "patterns_with_disagreement": 0,
+   "rule_of_three_upper_95": 3.00546995531868e-10
+  },
+  "cpu-c2": {
+   "FP": 0,
+   "FN": 0,
+   "escapes": 7877,
+   "patterns_with_disagreement": 0,
+   "rule_of_three_upper_95": 3.00546995531868e-10
+  }
+ },
+ "unsupported_by_reason": {
+  "internal:ValueError:This is a non-smartable query - OR above and below": 135,
+  "internal:RuntimeError:Pre-condition Violation \tAtomic number not found": 24,
+  "value range AtomFormalCharge -N = val": 4,
+  "value range AtomInNRings N = val": 1,
+  "value range AtomFormalCharge -N != val": 1
+ },
+ "disagreement_examples": []
+}

@@ -1,0 +1,35 @@
+
+Method (`spot.py` logic below; ran 18 s, 24 cores): per_pattern.csv rows with `api=lib`, `answered=1`; the 5 patterns with the most FP and the 5 with the most FN; SMARTS from the fuzz list by `exp004_id` (`fuzz/fuzz_patterns.csv`, column `exp004_id`; the file written by `prepare_data.py --what fuzz`, 99,983 patterns, taken from the local copy of the earlier pod-0 data preparation); molecules: the edge-case set `edge100k.smi` (100,000 lines, one is the unparsable `edge4400` listed in `edge100k_dropped.txt`, so 99,999 molecules; present on this machine, nothing downloaded); RDKit 2026.03.6, `Mol.HasSubstructMatch(query)` with defaults (the reference settings), one process per pattern.
+
+| kind | row | exp004_id | SMARTS | truth_hits (csv) | RDKit hits (local) | lib FP | lib FN | nvMolKit count = truth - FN + FP | truth_hits of rows -1 / +1 |
+|---|---|---|---|---|---|---|---|---|---|
+| FP | 2625 | 20735 | `[#7;h2&C]` | 0 | 0 | 59344 | 0 | 59344 | 2796 / 0 |
+| FP | 1423 | 11428 | `[N;C]-;!@[x0;H0]` | 0 | 0 | 53241 | 0 | 53241 | 0 / 34 |
+| FP | 6217 | 48642 | `[h0&!H0&!x6]` | 1160 | 1160 | 53057 | 0 | 54217 | 0 / 0 |
+| FP | 401 | 3216 | `[H1;h0]` | 266 | 266 | 52489 | 0 | 52755 | 87876 / 0 |
+| FP | 1332 | 10725 | `[H1&!h]` | 266 | 266 | 52489 | 0 | 52755 | 0 / 69521 |
+| FN | 5654 | 44342 | `[h&h3C]` | 72144 | 72144 | 0 | 49134 | 23010 | 87395 / 65871 |
+| FN | 6844 | 53244 | `[h3C]` | 72144 | 72144 | 0 | 49134 | 23010 | 0 / 16538 |
+| FN | 5309 | 41664 | `[h0c]` | 66638 | 66638 | 0 | 43261 | 23377 | 0 / 0 |
+| FN | 11307 | 89644 | `[h0;c]` | 66638 | 66638 | 0 | 43261 | 23377 | 69704 / 44327 |
+| FN | 413 | 3355 | `[h1;c]` | 65543 | 65543 | 0 | 42444 | 23099 | 0 / 0 |
+
+Findings
+1. Alignment and truth: for all ten patterns RDKit's local hit count equals `truth_hits` of the csv row (10 of 10; 8 distinct SMARTS, two pairs are equivalent spellings). So the `exp004_id` column and the truth column point to the right SMARTS and the stored truth is right.
+2. nvMolKit's count is that pattern's own answer, not another's: the count (truth - FN + FP) matches the `truth_hits` of no row within +-40 rows, nor of any answered row within +-40 answered positions (checked for all ten; rejected patterns before these rows: 95 to 2,805, so a shift by rejected patterns would be far larger than 40 and would not be a constant). The neighbours' `truth_hits` are in the table. Equivalent spellings give identical results: `[H1;h0]` and `[H1&!h]` (FP 52,489, truth 266), `[h&h3C]` and `[h3C]` (FN 49,134, truth 72,144), `[h0c]` and `[h0;c]` (FN 43,261): consistent per meaning, which a column misalignment would not produce.
+3. Shared feature: all ten SMARTS use the implicit-hydrogen-count primitive `h` (RDKit-specific `h<n>`, with or without `H`/`x`/ring terms). FP patterns: `h` combined with a mismatching condition (`[#7;h2&C]`, `[H1;h0]`) gets many hits from nvMolKit where RDKit gives 0 or hundreds; FN patterns: `h` or `h0` together with an aromatic/carbon atom (`[h3C]`, `[h0c]`, `[h1;c]`) lose about two thirds of the true hits. Reading: nvMolKit's `h` handling differs from RDKit's (a hypothesis from the pattern text, not tested here).
+4. Classes in `r8_classify.json` (targeted, lib timed): fn_any 2,028 versus 11 + 73 + 1,937 = 2,021 is not a partition. The flags overlap (40 patterns carry two or more) and prescreen_total_loss / prescreen_partial are not restricted to patterns with FN (partial is `0 < lib net hits < raw net hits`, true also for patterns with FN = 0), so the sum cannot be compared with fn_any. Counting only the 2,028 patterns with FN: total 4, partial 49, matcher_fn 1,937, union 1,990, and 78 patterns with FN in none of the three. Reason: all three flags are defined on NET hit counts (`truth - FN + FP`); matcher_fn is `raw net hits < truth`, so a pattern whose false negatives are offset by at least as many false positives (FP >= FN) is not flagged. All 78 have identical lib and raw FN/FP (e.g. id 539: FN 1,277, FP 3,267; id 4113: FN 12, FP 12; id 1417: FN 1, FP 51), i.e. no prescreen effect, a matcher difference that the net count hides. The list: the rows with `fn > 0` whose class flags are all false (recompute with `r8_classify.classify` plus the condition above).
+Recommendation: report FN per pattern from `fn` itself (not from net counts) when the paper states how many patterns lose pairs; matcher_fn as defined undercounts by 78 patterns in the targeted group.
+
+## Follow-ups of <coordinator> (hshare_partition.py, output hshare_partition.json; local)
+(a) `h` primitive: a pattern "uses h" if an `h` occurs at bracket depth > 0 with no letter before it (regex of the test `(?<![A-Za-z])h` inside brackets; excludes Rh, Th, Sh, ...). Targeted group (2,935 answered): 2,883 patterns use h (98%); FN patterns 2,011 of 2,028 (99.2%), FN pairs 4,721,476 of 4,738,418 (99.6%); FP patterns 1,376 of 1,407 (97.8%), FP pairs 2,508,019 of 2,822,342 (88.9%). Uniform group (6,887 answered): 3,850 use h (56%); FN patterns 269 of 281 (95.7%), FN pairs 474,607 of 494,421 (96.0%); FP patterns 155 of 157, FP pairs 230,530 of 280,666 (82.1%). All 9,522 answered: 6,435 use h (67.6%, the base rate); FN patterns 2,060 of 2,088 (98.7%), FN pairs 4,724,252 of 4,761,001 (99.2%); FP patterns 1,399 of 1,431 (97.8%), FP pairs 2,509,672 of 2,824,033 (88.9%). Caveat: the fuzzer produces `h` often (base rate 56-98% by group), so the share must be read against it; in the uniform sample (56% base rate) FN patterns use h in 95.7%.
+(b) Partition of the FN patterns (fn > 0, lib timed), from the separate fn/fp counts: prescreen_total_loss = lib returned 0 pairs and raw > 0; prescreen_partial = fn_lib > fn_raw (otherwise); matcher_fn = all other patterns with fn > 0. Targeted: 4 + 49 + 1,975 = 2,028 (fn_any). Uniform: 7 + 17 + 257 = 281. All answered: 10 + 60 + 2,018 = 2,088. FP patterns (fp > 0, lib): targeted 1,407, uniform 157, all 1,431.
+
+## Raw interface by group, h patterns against the others (nvMolKit 0.8.0; answered patterns; computed from per_pattern.csv with the h test of `r8_classify.has_h`; recorded here, not in r8_classify's h block, because the h block for raw is more than two lines and would need a new merge)
+| group | interface | FN patterns, h patterns | FN, other patterns | FP patterns, h patterns | FP, other patterns |
+|---|---|---|---|---|---|
+| uniform | lib | 269/3,850 = 6.99% | 12/3,037 = 0.40% | 155/3,850 = 4.03% | 2/3,037 = 0.07% |
+| uniform | raw | 260/3,850 = 6.75% | 1/3,037 = 0.03% | 157/3,850 = 4.08% | 2/3,037 = 0.07% |
+| targeted | lib | 2,011/2,883 = 69.75% | 17/52 = 32.69% | 1,376/2,883 = 47.73% | 31/52 = 59.62% |
+| targeted | raw | 1,998/2,883 = 69.30% | 17/52 = 32.69% | 1,385/2,883 = 48.04% | 36/52 = 69.23% |
+The targeted group is built from the exp-004 nvMolKit-disagreeing patterns, so its "other" group is small (52) and not a base-rate comparison; the uniform group is the one to quote. Note that raw has FN and FP on h patterns almost as often as lib (260 against 269): the matcher itself, not only the prescreen, disagrees with RDKit on h patterns.

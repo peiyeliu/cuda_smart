@@ -1,0 +1,1 @@
+R8b: one run per arm by <coordinator> ruling (time); repeats in R1c, R2_er and the three R8 audit cells gave identical pairs; times of this cell are informative only. Stage stopped 03:40:22Z after the rep 0 row of gpu_perpair (TERM then KILL; no nvmolkit_run left, anon 3.0 GiB total_rss, GPU 0 MiB); no rep 1 row exists. rdkit_pool dropped by ruling (truth = stored RDKit truth).

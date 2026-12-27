@@ -1,0 +1,143 @@
+# THERMAL.txt: H2 block stopped 2026-12-21T18:22Z by the <coordinator> (SIGTERM, exit 143); written by <worker-1>
+hostname: <host-2>
+name, uuid, serial, pci.bus_id, vbios_version
+NVIDIA H100 80GB HBM3, <gpu-A>, <gpu-A-serial>, <pci>, 96.00.89.00.01
+
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Mon Dec 21 18:22:45 2026
+Driver Version                                         : 595.112.07
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU <pci>
+    Performance State                                  : P0
+    Clocks Event Reasons
+        Idle                                           : Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 691494503140 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 860114200989 us
+        HW Thermal Slowdown                            : 26174730651 us
+        HW Power Braking                               : 2657810171 us
+    Sparse Operation Mode                              : Disabled
+    Temperature
+        GPU Current Temp                               : 67 C
+        GPU T.Limit Temp                               : 20 C
+        GPU Shutdown T.Limit Temp                      : -8 C
+        GPU Slowdown T.Limit Temp                      : -2 C
+        GPU Max Operating T.Limit Temp                 : 0 C
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : 70 C
+        Memory Max Operating T.Limit Temp              : 0 C
+    GPU Power Readings
+        Average Power Draw                             : 89.21 W
+        Instantaneous Power Draw                       : 88.89 W
+        Current Power Limit                            : 700.00 W
+        Requested Power Limit                          : 700.00 W
+        Default Power Limit                            : 700.00 W
+        Min Power Limit                                : 200.00 W
+        Max Power Limit                                : 700.00 W
+    Power Samples
+        Duration                                       : 2.36 sec
+        Number of Samples                              : 119
+        Max                                            : 90.59 W
+        Min                                            : 88.25 W
+        Avg                                            : 89.52 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : 41.38 W
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    EDPp Multiplier                                    : 100.00%
+    Clocks
+        Graphics                                       : 345 MHz
+        SM                                             : 345 MHz
+        Memory                                         : 2619 MHz
+        Video                                          : 765 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 1980 MHz
+        SM                                             : 1980 MHz
+        Memory                                         : 2619 MHz
+        Video                                          : 1545 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : 1980 MHz
+    SM Clock Samples
+        Duration                                       : Not Found
+        Number of Samples                              : Not Found
+        Max                                            : Not Found
+        Min                                            : Not Found
+        Avg                                            : Not Found
+    Memory Clock Samples
+        Duration                                       : Not Found
+        Number of Samples                              : Not Found
+        Max                                            : Not Found
+        Min                                            : Not Found
+        Avg                                            : Not Found
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+
+
+== gpu_smi.csv samples 3183
+reason counts {'0x0000000000000001': 264, '0x0000000000000000': 384, '0x0000000000000020': 2502, '0x0000000000000068': 31, '0x0000000000000048': 2}
+temp min/max 56.0 91.0
+sm clock min/max 345.0 1980.0
+result rows 121
+keys ['cache', 'cache_dir', 'folder', 'key', 'kind', 'lazy', 'master_pairs', 'master_sha256', 'rdkit', 'selected_pairs']
+flagged per arm / rows
+  None 0 1
+  gpu_perpair0 6 6
+  gpu_perpair0_pyfb 4 5
+  gpu_perpair0_a128 6 6
+  gpu_perpair0_a128_pyfb 6 7
+  gpu_perpair 8 8
+  gpu_perpair_pyfb 6 7
+  gpu_perpair_a128 8 8
+  gpu_perpair_a128_pyfb 6 7
+  gpu_countfilter 8 8
+  gpu_countfilter_pyfb 6 7
+  gpu_perpair0_base 8 8
+  gpu_perpair0_base_pyfb 6 7
+  gpu_perpair0_a128_base 8 8
+  gpu_perpair0_a128_base_pyfb 5 6
+  gpu_perpair_base 6 6
+  gpu_perpair_base_pyfb 4 5
+  gpu_perpair_a128_base 6 6
+  gpu_perpair_a128_base_pyfb 4 5
+
+== idle after stop
+Mon Dec 21 18:22:50 UTC 2026
+65, 88.11 W, 345 MHz, 0 %, 0x0000000000000001
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        SW Thermal Slowdown                            : Not Active
+        SW Thermal Slowdown                            : 860114200989 us
+        HW Thermal Slowdown                            : 26174730651 us
+== idle 2 min after stop
+Mon Dec 21 18:22:56 UTC 2026
+64, 86.73 W, 345 MHz, 0 %, 0x0000000000000001

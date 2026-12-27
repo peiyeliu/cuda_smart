@@ -1,0 +1,37 @@
+{
+ "n300": {
+  "file": "data/exp013/catalog_K300.smarts",
+  "sha256": "b5df58d13a7dd11a680c3f96aa8337cd8e65665ff8e9dd8cf8434f9ae438c0c4",
+  "n_patterns": 300,
+  "fallback_only_patterns": 0,
+  "gpu_patterns": 300
+ },
+ "n600": {
+  "file": "data/exp013/catalog_K600.smarts",
+  "sha256": "0a5aa8b7b210e5bb06bebf45e2adb501dc90eefc508bf66f928caff354e7d8f9",
+  "n_patterns": 600,
+  "fallback_only_patterns": 0,
+  "gpu_patterns": 600
+ },
+ "n3000": {
+  "file": "research/results/exp-007/catalogs/catalog_K3000.smarts",
+  "sha256": "ea20f0bfc450668aaf5bf60611f2c98ac1c4cfbdf7c3abd7e52ec06a0468b899",
+  "n_patterns": 3000,
+  "fallback_only_patterns": 3,
+  "gpu_patterns": 2997
+ },
+ "n7605": {
+  "file": "research/results/exp-007/catalogs/catalog_K7605.smarts",
+  "sha256": "6ae0b3bf5ca975df3e56753cc964480f068c700e22d7162043712da1e650b5fd",
+  "n_patterns": 7605,
+  "fallback_only_patterns": 10,
+  "gpu_patterns": 7595
+ },
+ "union1155": {
+  "file": "experiments/exp-001/catalogs/union.csv",
+  "sha256": "265ccfa5fa13c5b5a05337b62e6922b5c31b30c401ce70c9421e2374a504c9ad",
+  "n_patterns": 1155,
+  "fallback_only_patterns": 0,
+  "gpu_patterns": 1155
+ }
+}

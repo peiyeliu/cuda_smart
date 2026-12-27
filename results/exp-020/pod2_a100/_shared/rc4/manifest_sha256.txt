@@ -1,0 +1,1 @@
+c5fbfdc49aeb3fa89b6c61fe163c68ffe5cbe13d6b9b5c790c122f01ef56a581  /workspace/pods/pod2/bundle4/MANIFEST.json

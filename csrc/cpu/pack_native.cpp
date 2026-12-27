@@ -2,6 +2,10 @@
 // byte), RDKit parsing in C++ on OpenMP threads, and (optional) RDKit substructure matches on the molecules parsed here (the patterns
 // and molecules the compiled path does not answer). Links the RDKit of the Python `rdkit` package's own environment.
 // C API for ctypes (the GIL is released during every call). Functions return < 0 on error; cs_pk_error() gives the message.
+#include "common/types.hpp"
+#include "cpu/internal/rdkit_support.hpp"
+#include "cuda_smarts/cpu_c_api.h"
+
 #include <GraphMol/GraphMol.h>
 #include <GraphMol/MolPickler.h>
 #include <GraphMol/SmilesParse/SmilesParse.h>
@@ -11,7 +15,6 @@
 #include <omp.h>
 
 #include <algorithm>
-#include <chrono>
 #include <cstdint>
 #include <cstring>
 #include <memory>
@@ -23,97 +26,28 @@
 #error "compile with -DCS_RDKIT_BUILD_VERSION=\"<version of the RDKit headers>\""
 #endif
 
+namespace cuda_smarts {
+namespace pack {
 namespace {
+
+using namespace cuda_smarts::rdk;
 
 struct AtomRec { // ATOM_DTYPE of pack.py
   uint8_t Z, degree, total_degree, total_H, implicit_H, h_atom;
   int8_t charge;
-  uint8_t total_valence, flags, ring_count, min_ring, ring_bonds, hybrid, hetero_nbrs, aliph_hetero_nbrs, isotope;
+  uint8_t total_valence, flags, ring_count, min_ring, ring_bonds, hybrid, hetero_nbrs,
+      aliph_hetero_nbrs, isotope;
 };
-static_assert(sizeof(AtomRec) == 16, "AtomRec layout");
-
-thread_local std::string g_error;
-
-struct Error {
-  std::mutex m;
-  std::string msg;
-  void set(const std::string& s) {
-    std::lock_guard<std::mutex> l(m);
-    if (msg.empty())
-      msg = s;
-  }
-};
-
-// strings joined by '\0' (n strings, n - 1 separators)
-bool split(const char* buf, int64_t len, int64_t n, std::vector<std::pair<const char*, size_t>>& out) {
-  out.clear();
-  out.reserve(n);
-  if (n == 0)
-    return len == 0;
-  const char *p = buf, *end = buf + len;
-  while (true) {
-    const char* q = static_cast<const char*>(memchr(p, 0, end - p));
-    if (!q)
-      q = end;
-    out.emplace_back(p, q - p);
-    if (q == end)
-      break;
-    p = q + 1;
-  }
-  return (int64_t)out.size() == n;
-}
-
-std::unique_ptr<RDKit::RWMol> parse(const char* s, size_t len) {
-  // Chem.MolFromSmiles with default parameters; a molecule RDKit cannot parse or sanitize gives nullptr
-  try {
-    return RDKit::v2::SmilesParse::MolFromSmiles(std::string(s, len));
-  } catch (const std::exception&) {
-    return nullptr;
-  }
-}
-
-double now() { return std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count(); }
+static_assert(sizeof(AtomRec) == kAtomBytes, "AtomRec layout");
 
 struct Chunk {
   std::vector<std::unique_ptr<RDKit::RWMol>> mols;
-  std::vector<int8_t> cls; // -1 invalid, 0 outside the packed format (RDKit only), 1 / 2 / 4 = words per adjacency row
+  std::vector<int8_t>
+      cls; // -1 invalid, 0 outside the packed format (RDKit only), 1 / 2 / 4 = words per adjacency row
   std::vector<std::string> blobs;
   std::vector<int64_t> hit_row;
   std::vector<int32_t> hit_pat;
 };
-
-// a pattern list, parsed per thread on first use (one query object per thread: no sharing of recursive-query state)
-struct QuerySet {
-  std::vector<std::string> smarts;
-  std::vector<std::vector<std::unique_ptr<RDKit::RWMol>>> per_thread;
-  const RDKit::RWMol& get(int t, int p) {
-    auto& v = per_thread[t];
-    if (v.empty())
-      v.resize(smarts.size());
-    if (!v[p]) {
-      v[p] = RDKit::v2::SmilesParse::MolFromSmarts(smarts[p]);
-      if (!v[p])
-        throw std::runtime_error("unparsable SMARTS: " + smarts[p]);
-    }
-    return *v[p];
-  }
-  void reserve_threads(int n) {
-    if ((int)per_thread.size() < n)
-      per_thread.resize(n);
-  }
-};
-
-bool has_match(const RDKit::ROMol& mol, const RDKit::ROMol& q) {
-  // Mol.HasSubstructMatch with default parameters
-  RDKit::SubstructMatchParameters ps;
-  ps.useChirality = false;
-  ps.useQueryQueryMatches = false;
-  ps.recursionPossible = true;
-  ps.uniquify = false;
-  ps.maxMatches = 1;
-  ps.numThreads = 1;
-  return !RDKit::SubstructMatch(mol, q, ps).empty();
-}
 
 uint8_t u8(long v, const char* what) {
   if (v < 0 || v > 255)
@@ -203,6 +137,10 @@ void fill_basic(const RDKit::ROMol& m, AtomRec* atoms) {
 }
 
 } // namespace
+} // namespace pack
+} // namespace cuda_smarts
+
+using namespace cuda_smarts::pack;
 
 extern "C" {
 
@@ -210,8 +148,9 @@ const char* cs_pk_error() { return g_error.c_str(); }
 const char* cs_pk_build_rdkit_version() { return CS_RDKIT_BUILD_VERSION; }
 const char* cs_pk_linked_rdkit_version() { return RDKit::rdkitVersion; }
 
-// parse n SMILES; cls[i] and n_atoms[i] (0 for invalid) are filled; returns a handle (nullptr on error)
-void* cs_pk_parse(const char* buf, int64_t len, int64_t n, int threads, int8_t* cls, uint32_t* n_atoms) {
+// parse n SMILES (oversized != 0: also the classes W = 8 for 257-512 atoms and W = 16 for 513-1024); cls[i] and n_atoms[i] (0 for invalid) are filled; returns a handle (nullptr on error)
+void* cs_pk_parse(const char* buf, int64_t len, int64_t n, int threads, int8_t* cls,
+                  uint32_t* n_atoms, int oversized) {
   std::vector<std::pair<const char*, size_t>> s;
   if (!split(buf, len, n, s)) {
     g_error = "input does not hold n strings (a SMILES with a NUL byte?)";
@@ -229,7 +168,15 @@ void* cs_pk_parse(const char* buf, int64_t len, int64_t n, int threads, int8_t* 
       uint32_t na = 0;
       if (m) {
         na = m->getNumAtoms();
-        k = na == 0 ? 0 : (na <= 64 ? 1 : (na <= 128 ? 2 : (na <= 256 ? 4 : 0)));
+        k = na == 0
+                ? 0
+                : (na <= 64
+                       ? 1
+                       : (na <= 128
+                              ? 2
+                              : (na <= 256
+                                     ? 4
+                                     : (oversized ? (na <= 512 ? 8 : (na <= 1024 ? 16 : 0)) : 0))));
         for (const auto a : m->atoms())
           if (a->getIsotope() > 255)
             k = 0;
@@ -250,7 +197,8 @@ void* cs_pk_parse(const char* buf, int64_t len, int64_t n, int threads, int8_t* 
 
 // the molecules of size class W, in input order: ids[k] their positions; atom_off [n_W + 1]; atoms [N]; adj [N * 6 * W] (zeroed by the caller)
 // W = 0: basic atom records only (fill_basic), adj unused
-int cs_pk_fill(void* h, int W, const uint32_t* ids, int64_t n, const uint32_t* atom_off, void* atoms, uint64_t* adj, int threads) {
+int cs_pk_fill(void* h, int W, const uint32_t* ids, int64_t n, const uint32_t* atom_off,
+               void* atoms, uint64_t* adj, int threads) {
   Chunk& c = *static_cast<Chunk*>(h);
   Error err;
 #pragma omp parallel for schedule(dynamic, 64) num_threads(threads)
@@ -323,7 +271,8 @@ void cs_pk_queries_free(void* q) { delete static_cast<QuerySet*>(q); }
 
 // RDKit matches on the parsed molecules: patterns `rest` on every packed molecule, all patterns on molecules of class 0.
 // Returns the number of (row, pattern) hits (fetch with cs_pk_hits); n_pairs: pairs tested.
-int64_t cs_pk_match(void* h, void* qs, const int32_t* rest, int64_t n_rest, int threads, int64_t* n_pairs) {
+int64_t cs_pk_match(void* h, void* qs, const int32_t* rest, int64_t n_rest, int threads,
+                    int64_t* n_pairs) {
   Chunk& c = *static_cast<Chunk*>(h);
   QuerySet& q = *static_cast<QuerySet*>(qs);
   q.reserve_threads(threads);
@@ -396,36 +345,4 @@ void cs_pk_free(void* h, int threads) {
     c->mols[i].reset();
   delete c;
 }
-
-// listed (molecule, pattern) pairs: n molecules (SMILES, '\0'-joined); pairs of molecule i are pats[off[i] .. off[i+1]); hit[pair] = 0/1
-int cs_pk_match_pairs(void* qs, const char* buf, int64_t len, int64_t n, const int64_t* off, const int32_t* pats, uint8_t* hit,
-                      int threads) {
-  QuerySet& q = *static_cast<QuerySet*>(qs);
-  q.reserve_threads(threads);
-  std::vector<std::pair<const char*, size_t>> s;
-  if (!split(buf, len, n, s)) {
-    g_error = "input does not hold n strings";
-    return -1;
-  }
-  Error err;
-#pragma omp parallel for schedule(dynamic, 4) num_threads(threads)
-  for (int64_t i = 0; i < n; ++i) {
-    try {
-      const int t = omp_get_thread_num();
-      auto m = parse(s[i].first, s[i].second);
-      if (!m)
-        throw std::runtime_error("molecule of an escaped pair does not parse");
-      for (int64_t k = off[i]; k < off[i + 1]; ++k)
-        hit[k] = has_match(*m, q.get(t, pats[k]));
-    } catch (const std::exception& e) {
-      err.set(e.what());
-    }
-  }
-  if (!err.msg.empty()) {
-    g_error = err.msg;
-    return -1;
-  }
-  return 0;
 }
-
-} // extern "C"

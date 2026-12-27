@@ -1,0 +1,420 @@
+{
+ "R6_rounds_chembl_gpu_trie_rc3_ccab8808": {
+  "repeats_after_warmup": 4,
+  "walls_all_s": [
+   626.08,
+   569.84,
+   540.53,
+   549.51,
+   578.02
+  ],
+  "median_s": 559.67,
+  "min_s": 540.53,
+  "max_s": 578.02,
+  "cum_q_medians_s": {
+   "cum_q1": 80.35,
+   "cum_q2": 151.93,
+   "cum_q5": 326.75,
+   "cum_q10": 559.67
+  },
+  "exact": true,
+  "n_pairs": 1422654626,
+  "max_anon_gib": 73.5
+ },
+ "size_n7605_gpu_countfilter_single_arm_c1685810": {
+  "walls_all_s": [
+   177.01,
+   186.84,
+   170.86,
+   170.54
+  ],
+  "median_s": 170.86,
+  "kernel_ms_median": 23902.6,
+  "loop_s_median": 169.82,
+  "tail_s_median": 0.648,
+  "decode_s_median": 143.5,
+  "exact": true,
+  "n_pairs": 935896879
+ },
+ "calibration_trim_af9bef93": {
+  "walls_all_s": [
+   178.8,
+   174.0,
+   171.42,
+   178.97
+  ],
+  "median_s": 174.0,
+  "kernel_ms_median": 23815.4,
+  "loop_s_median": 172.84,
+  "tail_s_median": 0.632,
+  "decode_s_median": 146.2,
+  "exact": true,
+  "n_pairs": 935896879
+ },
+ "calibration_default_drift_af9bef93": {
+  "walls_all_s": [
+   173.86,
+   169.88
+  ],
+  "median_s": 169.88,
+  "kernel_ms_median": 23888.3,
+  "loop_s_median": 168.83,
+  "tail_s_median": 0.641,
+  "decode_s_median": 142.4,
+  "exact": true,
+  "n_pairs": 935896879
+ },
+ "trim_gate_af9bef93": {
+  "anon_prepared_gib": 35.07,
+  "anon_after_trim_gib": [
+   32.1,
+   36.5,
+   36.5,
+   36.5
+  ],
+  "run_peak_gib": 88.7,
+  "sampler_max_gib": 93.4,
+  "exact": true,
+  "walls_s": {
+   "perpair": [
+    233.2,
+    231.8
+   ],
+   "sharedpred": [
+    188.1,
+    183.9
+   ]
+  }
+ },
+ "D4_c1685810": {
+  "rss_gib": {
+   "prepared": 14.98,
+   "after_run": 68.85,
+   "after_check": 66.45,
+   "after_drop_gc": 59.47,
+   "after_trim": 12.08,
+   "after_close": 8.84,
+   "after_second_trim": 8.17,
+   "after_dropping_arm_and_corpus": 1.17
+  },
+  "anon_gib": {
+   "prepared": 35.04,
+   "after_run": 88.76,
+   "after_check": 86.36,
+   "after_drop_gc": 79.38,
+   "after_trim": 31.99,
+   "after_close": 8.66,
+   "after_second_trim": 7.99,
+   "after_dropping_arm_and_corpus": 0.99
+  }
+ },
+ "check_P_rc3": {
+  "results": [
+   {
+    "cell": "chembl_full:union1155",
+    "mode": "off",
+    "pairs": 18301565,
+    "sha256": "4c8321f8b24e58dab9c24082773bf4d290f48432bf7e08b8818c3cffb32bba05",
+    "expected_pairs": 18301565,
+    "expected_sha_prefix": "4c8321f8",
+    "seconds": 23.6,
+    "cache": "off",
+    "ok": true
+   },
+   {
+    "cell": "chembl_full:union1155",
+    "mode": "miss",
+    "pairs": 18301565,
+    "sha256": "4c8321f8b24e58dab9c24082773bf4d290f48432bf7e08b8818c3cffb32bba05",
+    "expected_pairs": 18301565,
+    "expected_sha_prefix": "4c8321f8",
+    "seconds": 20.9,
+    "cache": "miss",
+    "ok": true
+   },
+   {
+    "cell": "chembl_full:union1155",
+    "mode": "hit",
+    "pairs": 18301565,
+    "sha256": "4c8321f8b24e58dab9c24082773bf4d290f48432bf7e08b8818c3cffb32bba05",
+    "expected_pairs": 18301565,
+    "expected_sha_prefix": "4c8321f8",
+    "seconds": 5.8,
+    "cache": "hit",
+    "ok": true
+   },
+   {
+    "cell": "chembl_full:n300",
+    "mode": "off",
+    "pairs": 11523771,
+    "sha256": "142ea184f376c55c5fc94ce2c8b89b5be05dcd27f4df8ed55856298d993e19e9",
+    "expected_pairs": 11523771,
+    "expected_sha_prefix": "142ea184f376c55c5fc94ce2c8b89b5be05dcd27f4df8ed55856298d993e19e9",
+    "seconds": 18.4,
+    "cache": "off",
+    "ok": true
+   },
+   {
+    "cell": "chembl_full:n300",
+    "mode": "miss",
+    "pairs": 11523771,
+    "sha256": "142ea184f376c55c5fc94ce2c8b89b5be05dcd27f4df8ed55856298d993e19e9",
+    "expected_pairs": 11523771,
+    "expected_sha_prefix": "142ea184f376c55c5fc94ce2c8b89b5be05dcd27f4df8ed55856298d993e19e9",
+    "seconds": 20.2,
+    "cache": "miss",
+    "ok": true
+   },
+   {
+    "cell": "chembl_full:n300",
+    "mode": "hit",
+    "pairs": 11523771,
+    "sha256": "142ea184f376c55c5fc94ce2c8b89b5be05dcd27f4df8ed55856298d993e19e9",
+    "expected_pairs": 11523771,
+    "expected_sha_prefix": "142ea184f376c55c5fc94ce2c8b89b5be05dcd27f4df8ed55856298d993e19e9",
+    "seconds": 5.1,
+    "cache": "hit",
+    "ok": true
+   }
+  ],
+  "all_ok": true
+ },
+ "R1_chemblfull_rc2_median_wall_s": {
+  "source": "per-arm medians over the repeats from summaries_per_run (per-run differences of cumulative fallback counters, commit d5072f7d); cgroup quota 54 cores, fallback_threads 52",
+  "arms": {
+   "gpu_countfilter": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 7.18,
+    "min_s": 7.15,
+    "max_s": 7.34,
+    "exact": "True",
+    "kernel_ms": 4174.5,
+    "loop_s": 6.36,
+    "tail_s": 0.855,
+    "decode_s": 1.99,
+    "fallback_mols_per_run": 14345,
+    "fallback_cpu_s_per_run": 351.4,
+    "fallback_threads": 52.0
+   },
+   "gpu_countfilter_a128": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 23.07,
+    "min_s": 22.08,
+    "max_s": 23.79,
+    "exact": "True",
+    "kernel_ms": 3591.2,
+    "loop_s": 5.82,
+    "tail_s": 17.236,
+    "decode_s": 1.96,
+    "fallback_mols_per_run": 23509,
+    "fallback_cpu_s_per_run": 1152.0,
+    "fallback_threads": 52.0
+   },
+   "gpu_perpair": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 16.27,
+    "min_s": 16.06,
+    "max_s": 16.46,
+    "exact": "True",
+    "kernel_ms": 13345.9,
+    "loop_s": 15.56,
+    "tail_s": 0.697,
+    "decode_s": 1.99,
+    "fallback_mols_per_run": 16457,
+    "fallback_cpu_s_per_run": 364.2,
+    "fallback_threads": 52.0
+   },
+   "gpu_perpair0": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 14.49,
+    "min_s": 14.29,
+    "max_s": 14.73,
+    "exact": "True",
+    "kernel_ms": 11613.2,
+    "loop_s": 13.73,
+    "tail_s": 0.748,
+    "decode_s": 1.89,
+    "fallback_mols_per_run": 36582,
+    "fallback_cpu_s_per_run": 373.4,
+    "fallback_threads": 52.0
+   },
+   "gpu_perpair0_a128": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 22.93,
+    "min_s": 22.41,
+    "max_s": 24.04,
+    "exact": "True",
+    "kernel_ms": 10771.2,
+    "loop_s": 13.0,
+    "tail_s": 9.852,
+    "decode_s": 1.96,
+    "fallback_mols_per_run": 41777,
+    "fallback_cpu_s_per_run": 1146.5,
+    "fallback_threads": 52.0
+   },
+   "gpu_perpair_a128": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 23.66,
+    "min_s": 23.47,
+    "max_s": 23.88,
+    "exact": "True",
+    "kernel_ms": 12348.1,
+    "loop_s": 14.42,
+    "tail_s": 9.12,
+    "decode_s": 1.86,
+    "fallback_mols_per_run": 25619,
+    "fallback_cpu_s_per_run": 1187.2,
+    "fallback_threads": 52.0
+   },
+   "gpu_sharedpred": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 8.66,
+    "min_s": 8.59,
+    "max_s": 8.92,
+    "exact": "True",
+    "kernel_ms": 5907.3,
+    "loop_s": 8.01,
+    "tail_s": 0.651,
+    "decode_s": 1.92,
+    "fallback_mols_per_run": 16397,
+    "fallback_cpu_s_per_run": 358.9,
+    "fallback_threads": 52.0
+   },
+   "gpu_trie": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 7.81,
+    "min_s": 7.54,
+    "max_s": 8.15,
+    "exact": "True",
+    "kernel_ms": 4796.7,
+    "loop_s": 7.0,
+    "tail_s": 0.821,
+    "decode_s": 2.04,
+    "fallback_mols_per_run": 13837,
+    "fallback_cpu_s_per_run": 356.9,
+    "fallback_threads": 52.0
+   },
+   "gpu_trieonly": {
+    "cell": "chemblfull",
+    "n_runs": 5,
+    "median_wall_s": 10.2,
+    "min_s": 10.02,
+    "max_s": 10.51,
+    "exact": "True",
+    "kernel_ms": 7318.3,
+    "loop_s": 9.42,
+    "tail_s": 0.753,
+    "decode_s": 1.89,
+    "fallback_mols_per_run": 15790,
+    "fallback_cpu_s_per_run": 362.0,
+    "fallback_threads": 52.0
+   }
+  },
+  "medians_wall_s_original": {
+   "countfilter": 7.18,
+   "trie": 7.81,
+   "sharedpred": 8.66,
+   "trieonly": 10.2,
+   "perpair0": 14.49,
+   "perpair": 16.27,
+   "perpair0_a128": 22.93,
+   "countfilter_a128": 23.07,
+   "perpair_a128": 23.66
+  }
+ },
+ "R3_size_union1155_rc2_median_wall_s": {
+  "source": "per-arm medians over the repeats from summaries_per_run (per-run differences of cumulative fallback counters, commit d5072f7d); cgroup quota 54 cores, fallback_threads 52",
+  "arms": {
+   "gpu_countfilter": {
+    "cell": "size_union1155",
+    "n_runs": 5,
+    "median_wall_s": 7.16,
+    "min_s": 7.11,
+    "max_s": 7.2,
+    "exact": "True",
+    "kernel_ms": 4102.4,
+    "loop_s": 6.13,
+    "tail_s": 1.034,
+    "decode_s": 1.82,
+    "fallback_mols_per_run": 14345,
+    "fallback_cpu_s_per_run": 353.6,
+    "fallback_threads": 52.0
+   },
+   "gpu_perpair": {
+    "cell": "size_union1155",
+    "n_runs": 5,
+    "median_wall_s": 15.99,
+    "min_s": 15.81,
+    "max_s": 16.04,
+    "exact": "True",
+    "kernel_ms": 13336.8,
+    "loop_s": 15.33,
+    "tail_s": 0.655,
+    "decode_s": 1.82,
+    "fallback_mols_per_run": 16457,
+    "fallback_cpu_s_per_run": 368.7,
+    "fallback_threads": 52.0
+   },
+   "gpu_sharedpred": {
+    "cell": "size_union1155",
+    "n_runs": 5,
+    "median_wall_s": 8.74,
+    "min_s": 8.67,
+    "max_s": 8.78,
+    "exact": "True",
+    "kernel_ms": 5851.0,
+    "loop_s": 8.0,
+    "tail_s": 0.702,
+    "decode_s": 1.94,
+    "fallback_mols_per_run": 16397,
+    "fallback_cpu_s_per_run": 365.6,
+    "fallback_threads": 52.0
+   },
+   "gpu_trie": {
+    "cell": "size_union1155",
+    "n_runs": 5,
+    "median_wall_s": 7.58,
+    "min_s": 7.55,
+    "max_s": 7.77,
+    "exact": "True",
+    "kernel_ms": 4772.2,
+    "loop_s": 6.87,
+    "tail_s": 0.741,
+    "decode_s": 1.95,
+    "fallback_mols_per_run": 13837,
+    "fallback_cpu_s_per_run": 355.4,
+    "fallback_threads": 52.0
+   },
+   "gpu_trieonly": {
+    "cell": "size_union1155",
+    "n_runs": 5,
+    "median_wall_s": 10.06,
+    "min_s": 9.91,
+    "max_s": 10.3,
+    "exact": "True",
+    "kernel_ms": 7264.1,
+    "loop_s": 9.37,
+    "tail_s": 0.715,
+    "decode_s": 1.86,
+    "fallback_mols_per_run": 15790,
+    "fallback_cpu_s_per_run": 364.5,
+    "fallback_threads": 52.0
+   }
+  },
+  "medians_wall_s_original": {
+   "countfilter": 7.16,
+   "trie": 7.58,
+   "sharedpred": 8.74,
+   "trieonly": 10.06,
+   "perpair": 15.99
+  }
+ }
+}

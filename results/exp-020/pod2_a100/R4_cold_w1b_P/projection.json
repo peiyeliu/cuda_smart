@@ -1,0 +1,24 @@
+{
+ "hours_used": 24.228213526871468,
+ "cold_cells": [
+  {
+   "cell": "cold_w1b",
+   "arms": {
+    "h_P_w1b": {
+     "probe_median_s": 34.51215842925012,
+     "runs_to_do": 1,
+     "hours": 0.3010495579783488
+    }
+   },
+   "hours": 0.3010495579783488
+  }
+ ],
+ "breakeven_hours": 0.0,
+ "breakeven_basis": "probe rate",
+ "breakeven_cells": [],
+ "overhead_hours": 0.5,
+ "with_breakeven": 25.029263084849816,
+ "without_breakeven": 25.029263084849816,
+ "cap_hours": 29.0,
+ "decision": "run all"
+}

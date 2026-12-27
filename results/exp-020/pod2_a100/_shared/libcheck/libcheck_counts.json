@@ -1,0 +1,84 @@
+{
+ "er/0_8_0": {
+  "lib_default": {
+   "n_pairs": 6470000,
+   "sha": "777cb877afdd9ba8"
+  },
+  "lib_nofp": {
+   "n_pairs": 6472063,
+   "sha": "1a7874dcf1b80199"
+  },
+  "raw": {
+   "n_pairs": 6472063,
+   "sha": "1a7874dcf1b80199"
+  },
+  "lib_default_minus_raw": 2063,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": false,
+  "pattern570_counts": {
+   "lib_default": 0,
+   "lib_nofp": 2063,
+   "raw": 2063
+  }
+ },
+ "er/0_7_0": {
+  "lib_default": {
+   "n_pairs": 6474650,
+   "sha": "741b8f2e8d568059"
+  },
+  "lib_nofp": {
+   "n_pairs": 6476713,
+   "sha": "66d9494b4c95caec"
+  },
+  "raw": {
+   "n_pairs": 6476713,
+   "sha": "66d9494b4c95caec"
+  },
+  "lib_default_minus_raw": 2063,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": false,
+  "pattern570_counts": {
+   "lib_default": 0,
+   "lib_nofp": 2063,
+   "raw": 2063
+  }
+ },
+ "c100k/0_8_0": {
+  "lib_default": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_nofp": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "raw": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_default_minus_raw": 0,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": true
+ },
+ "c100k/0_7_0": {
+  "lib_default": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_nofp": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "raw": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_default_minus_raw": 0,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": true
+ }
+}

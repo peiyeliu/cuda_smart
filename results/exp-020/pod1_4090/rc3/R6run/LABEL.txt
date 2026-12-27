@@ -1,0 +1,1 @@
+TIMING single-arm gpu_trie (R6 rounds_chembl, rc3 ccab8808; cpu_d2 comes from the A100); code tag rc3 commit ccab8808061930b1b1edee4d9e3834a939ca1ce7; cell rounds_chembl arms gpu_trie repeats 5 flags 

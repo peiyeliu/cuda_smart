@@ -1,0 +1,41 @@
+{
+ "gpu": "RTX4090",
+ "dataset": "chembl_100k_seed1",
+ "patterns": "union1155",
+ "dry_run": false,
+ "tuned": {
+  "gpu_countfilter": {
+   "budget": 1000,
+   "warps": 8
+  },
+  "gpu_perpair": {
+   "budget": 1000,
+   "warps": 8
+  },
+  "gpu_perpair0": {
+   "budget": 1000,
+   "warps": 16
+  },
+  "gpu_perpair0_base": {
+   "budget": 1000,
+   "warps": 16
+  },
+  "gpu_perpair_base": {
+   "budget": 1000,
+   "warps": 8
+  },
+  "gpu_sharedpred": {
+   "budget": 1000,
+   "warps": 16
+  },
+  "gpu_trie": {
+   "budget": 1000,
+   "warps": 16
+  },
+  "gpu_trieonly": {
+   "budget": 1000,
+   "warps": 16
+  }
+ },
+ "note": "merged from one tune.py call per arm (gpu_*/tuned.json); nvMolKit arms not tuned on this pod (not in its cells)"
+}

@@ -1,0 +1,24 @@
+nvmolkit 0.7.0 /workspace/pods/pod2/env/nv070/lib/python3.14/site-packages/nvmolkit/__init__.py
+SubstructLibrary.__init__ (self, config: 'SubstructSearchConfig | None' = None, usePatternFingerprints: 'bool' = True) -> 'None'
+getMatches (self, query: 'Mol', maxResults: 'int' = -1) -> 'Future[list[int]]'
+SubstructSearchConfig (self, batchSize: 'int' = 1024, workerThreads: 'int' = -1, preprocessingThreads: 'int' = -1, maxMatches: 'int' = 0, uniquify: 'bool' = False, gpuIds: 'list[int] | None' = None, algorithm: 'str' = 'dfs') -> 'None'
+y
+
+    library = SubstructLibrary()
+    library.addMols(Chem.MolFromSmiles(smiles) for smiles in ["CCO", "c1ccccc1O", "CCN"])
+    library.finalize()
+    library.getMatchesSync(Chem.MolFromSmarts("[OX2H]"))  # [0, 1]
+
+    # Start several queries, then collect their results.
+    futures = [library.hasMatch(Chem.MolFromSmarts(smarts)) for smarts in ["N", "S"]]
+    [future.result() for future in futures]  # [True, False]
+
+Args:
+    config: Search configuration. ``algorithm`` selects the ``"dfs"`` (default)
+        or ``"gsi"`` backend, and ``gpuIds`` spreads the molecules across
+        several GPUs. ``batchSize``, ``workerThreads``, and
+        ``preprocessingThreads`` tune throughput; ``maxMatches`` and
+        ``uniquify`` do not apply because queries return molecule indices.
+    usePatternFingerprints: Prescreen queries using RDKit pattern fingerprints before
+        doing a full match.
+

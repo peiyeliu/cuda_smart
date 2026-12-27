@@ -1,0 +1,1 @@
+attempt 0: run_stage exit 2 (R4 on a pod needs --pod-cap-hours and --pod-start-utc); no data; <worker> omitted the flags

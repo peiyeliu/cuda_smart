@@ -1,0 +1,12 @@
+{
+ "n_mols": 10000000,
+ "n_patterns": 1155,
+ "n_pairs": 51744860,
+ "n_invalid": 0,
+ "sha256": "66538b543d2670991117ef09ccb5e41de0246b953bd5d103099a9772abc827f8",
+ "rdkit": "2026.03.6",
+ "mol_lines_sha256": "eb7916cc90b39c14f53e3e13b099f899b4d3b10c51c8411ae887417f1d24719c",
+ "pattern_lines_sha256": "90cb1cec996bf4c423f2057447d4fc9f116263f6a802f50abe692b7a0a81c771",
+ "parts": 100,
+ "part_size": 100000
+}

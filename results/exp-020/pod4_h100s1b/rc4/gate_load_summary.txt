@@ -1,0 +1,1 @@
+n=333 reasons={'0x0000000000000001': 136, '0x0000000000000000': 197} thermal_samples(0x20|0x40|0x08)=0 tmax=40C sm_all=345-1980MHz sm_busy_min=1980.0 power=73-321W

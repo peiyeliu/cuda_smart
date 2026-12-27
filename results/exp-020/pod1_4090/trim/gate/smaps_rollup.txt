@@ -1,0 +1,2080 @@
+== 12:26:19 main 3637445
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:             3983188 kB
+Pss:             3929794 kB
+Pss_Dirty:       3910555 kB
+Pss_Anon:        3910555 kB
+Pss_File:          19239 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3452 kB
+Shared_Dirty:      51056 kB
+Private_Clean:     19116 kB
+Private_Dirty:   3909564 kB
+Referenced:      3983188 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760696 kB
+Pss:              396907 kB
+Pss_Dirty:        396846 kB
+Pss_Anon:         396846 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367368 kB
+Private_Clean:         0 kB
+Private_Dirty:    390012 kB
+Referenced:       397988 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              707712 kB
+Pss:              344369 kB
+Pss_Dirty:        344309 kB
+Pss_Anon:         344308 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366872 kB
+Private_Clean:         0 kB
+Private_Dirty:    337524 kB
+Referenced:       345516 kB
+== 12:27:29 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            19198868 kB
+Pss:            19153902 kB
+Pss_Dirty:      19079744 kB
+Pss_Anon:       19056052 kB
+Pss_File:          89649 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8912 kB
+Shared_Dirty:      38560 kB
+Private_Clean:     72356 kB
+Private_Dirty:  19079040 kB
+Referenced:     19198868 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:28:38 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            57768864 kB
+Pss:            57723921 kB
+Pss_Dirty:      57649884 kB
+Pss_Anon:       57625924 kB
+Pss_File:          89796 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8912 kB
+Shared_Dirty:      38540 kB
+Private_Clean:     72232 kB
+Private_Dirty:  57649180 kB
+Referenced:     57768864 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:29:48 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            71702316 kB
+Pss:            71657369 kB
+Pss_Dirty:      71583568 kB
+Pss_Anon:       71559376 kB
+Pss_File:          89793 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8912 kB
+Shared_Dirty:      38540 kB
+Private_Clean:     72000 kB
+Private_Dirty:  71582864 kB
+Referenced:     71702316 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:30:58 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            72733364 kB
+Pss:            72688437 kB
+Pss_Dirty:      72614672 kB
+Pss_Anon:       72590420 kB
+Pss_File:          89817 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8912 kB
+Shared_Dirty:      38520 kB
+Private_Clean:     71964 kB
+Private_Dirty:  72613968 kB
+Referenced:     72733364 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:32:08 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            18321840 kB
+Pss:            18276972 kB
+Pss_Dirty:      18195563 kB
+Pss_Anon:       18171187 kB
+Pss_File:          97585 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8920 kB
+Shared_Dirty:      38460 kB
+Private_Clean:     79600 kB
+Private_Dirty:  18194860 kB
+Referenced:     18321820 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:33:17 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            58458100 kB
+Pss:            58413227 kB
+Pss_Dirty:      58331975 kB
+Pss_Anon:       58307447 kB
+Pss_File:          97580 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8920 kB
+Shared_Dirty:      38460 kB
+Private_Clean:     79448 kB
+Private_Dirty:  58331272 kB
+Referenced:     58458100 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:34:27 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            70784588 kB
+Pss:            70739715 kB
+Pss_Dirty:      70658679 kB
+Pss_Anon:       70633935 kB
+Pss_File:          97580 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8920 kB
+Shared_Dirty:      38460 kB
+Private_Clean:     79232 kB
+Private_Dirty:  70657976 kB
+Referenced:     70784588 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:35:38 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            76888832 kB
+Pss:            76843956 kB
+Pss_Dirty:      76763167 kB
+Pss_Anon:       76738155 kB
+Pss_File:          97600 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8924 kB
+Shared_Dirty:      38460 kB
+Private_Clean:     78984 kB
+Private_Dirty:  76762464 kB
+Referenced:     76888832 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:36:48 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            66743328 kB
+Pss:            66698452 kB
+Pss_Dirty:      66617915 kB
+Pss_Anon:       66592651 kB
+Pss_File:          97600 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8924 kB
+Shared_Dirty:      38460 kB
+Private_Clean:     78732 kB
+Private_Dirty:  66617212 kB
+Referenced:     66743328 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:37:58 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            69026476 kB
+Pss:            68981603 kB
+Pss_Dirty:      68901259 kB
+Pss_Anon:       68875803 kB
+Pss_File:          97600 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8924 kB
+Shared_Dirty:      38456 kB
+Private_Clean:     78540 kB
+Private_Dirty:  68900556 kB
+Referenced:     69026476 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:39:08 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            69354140 kB
+Pss:            69309267 kB
+Pss_Dirty:      69228934 kB
+Pss_Anon:       69203430 kB
+Pss_File:          97636 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38452 kB
+Private_Clean:     78528 kB
+Private_Dirty:  69228232 kB
+Referenced:     69354140 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:40:19 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65895880 kB
+Pss:            65851778 kB
+Pss_Dirty:      65770666 kB
+Pss_Anon:       65745162 kB
+Pss_File:          98415 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38448 kB
+Private_Clean:     78540 kB
+Private_Dirty:  65769964 kB
+Referenced:     65895880 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:41:29 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            68043380 kB
+Pss:            67999285 kB
+Pss_Dirty:      67918166 kB
+Pss_Anon:       67892662 kB
+Pss_File:          98422 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38448 kB
+Private_Clean:     78540 kB
+Private_Dirty:  67917464 kB
+Referenced:     68043380 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:42:40 main 3637445
+200000000-7ffe7d529000 ---p 00000000 00:00 0                             [rollup]
+Rss:            71649184 kB
+Pss:            71604955 kB
+Pss_Dirty:      71523970 kB
+Pss_Anon:       71498466 kB
+Pss_File:          98288 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38448 kB
+Private_Clean:     78540 kB
+Private_Dirty:  71523268 kB
+Referenced:     71649184 kB
+-- worker 3639083
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              760708 kB
+Pss:              397247 kB
+Pss_Dirty:        397187 kB
+Pss_Anon:         397187 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     367036 kB
+Private_Clean:         0 kB
+Private_Dirty:    390356 kB
+Referenced:       398328 kB
+-- worker 3639084
+5edb4cb17000-7ffe7d529000 ---p 00000000 00:00 0                          [rollup]
+Rss:              751064 kB
+Pss:              387840 kB
+Pss_Dirty:        387780 kB
+Pss_Anon:         387779 kB
+Pss_File:             60 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     366760 kB
+Private_Clean:         0 kB
+Private_Dirty:    380988 kB
+Referenced:       388980 kB
+== 12:46:04 main 3681945
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              911128 kB
+Pss:              857849 kB
+Pss_Dirty:        838611 kB
+Pss_Anon:         838611 kB
+Pss_File:          19237 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3452 kB
+Shared_Dirty:      50956 kB
+Private_Clean:     19116 kB
+Private_Dirty:    837604 kB
+Referenced:       911128 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              742516 kB
+Pss:              382907 kB
+Pss_Dirty:        382851 kB
+Pss_Anon:         382851 kB
+Pss_File:             55 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3012 kB
+Shared_Dirty:     363464 kB
+Private_Clean:         0 kB
+Private_Dirty:    376040 kB
+Referenced:       383372 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              670352 kB
+Pss:              314226 kB
+Pss_Dirty:        314158 kB
+Pss_Anon:         314157 kB
+Pss_File:             68 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359524 kB
+Private_Clean:         0 kB
+Private_Dirty:    307512 kB
+Referenced:       315368 kB
+== 12:47:13 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            22247136 kB
+Pss:            22195773 kB
+Pss_Dirty:      22117758 kB
+Pss_Anon:       22093814 kB
+Pss_File:          93759 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8936 kB
+Shared_Dirty:      45080 kB
+Private_Clean:     76196 kB
+Private_Dirty:  22116924 kB
+Referenced:     22247136 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396655 kB
+Pss_Dirty:        396594 kB
+Pss_Anon:         396594 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359356 kB
+Private_Clean:         0 kB
+Private_Dirty:    389924 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399347 kB
+Pss_Dirty:        399286 kB
+Pss_Anon:         399286 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:48:22 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            70162876 kB
+Pss:            70112292 kB
+Pss_Dirty:      70033802 kB
+Pss_Anon:       70009546 kB
+Pss_File:          94546 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8912 kB
+Shared_Dirty:      45064 kB
+Private_Clean:     75932 kB
+Private_Dirty:  70032968 kB
+Referenced:     70162876 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396655 kB
+Pss_Dirty:        396594 kB
+Pss_Anon:         396594 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359356 kB
+Private_Clean:         0 kB
+Private_Dirty:    389924 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399347 kB
+Pss_Dirty:        399286 kB
+Pss_Anon:         399286 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:49:32 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            72682148 kB
+Pss:            72631599 kB
+Pss_Dirty:      72553141 kB
+Pss_Anon:       72528829 kB
+Pss_File:          94570 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8912 kB
+Shared_Dirty:      45028 kB
+Private_Clean:     75900 kB
+Private_Dirty:  72552308 kB
+Referenced:     72682148 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396655 kB
+Pss_Dirty:        396594 kB
+Pss_Anon:         396594 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359356 kB
+Private_Clean:         0 kB
+Private_Dirty:    389924 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399347 kB
+Pss_Dirty:        399286 kB
+Pss_Anon:         399286 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:50:42 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            14685844 kB
+Pss:            14641685 kB
+Pss_Dirty:      14563326 kB
+Pss_Anon:       14538854 kB
+Pss_File:          94630 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8924 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75796 kB
+Private_Dirty:  14562620 kB
+Referenced:     14685844 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:51:52 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            62874000 kB
+Pss:            62829845 kB
+Pss_Dirty:      62751498 kB
+Pss_Anon:       62727010 kB
+Pss_File:          94634 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8924 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75780 kB
+Private_Dirty:  62750792 kB
+Referenced:     62874000 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:53:02 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            66320724 kB
+Pss:            66276569 kB
+Pss_Dirty:      66198222 kB
+Pss_Anon:       66173734 kB
+Pss_File:          94634 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8924 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75780 kB
+Private_Dirty:  66197516 kB
+Referenced:     66320724 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:54:12 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            16008596 kB
+Pss:            15964433 kB
+Pss_Dirty:      15886146 kB
+Pss_Anon:       15861554 kB
+Pss_File:          94678 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75724 kB
+Private_Dirty:  15885440 kB
+Referenced:     16008596 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:55:21 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            63900368 kB
+Pss:            63856205 kB
+Pss_Dirty:      63777918 kB
+Pss_Anon:       63753326 kB
+Pss_File:          94678 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75724 kB
+Private_Dirty:  63777212 kB
+Referenced:     63900368 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:56:31 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            67016780 kB
+Pss:            66972617 kB
+Pss_Dirty:      66894330 kB
+Pss_Anon:       66869738 kB
+Pss_File:          94678 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75724 kB
+Private_Dirty:  66893624 kB
+Referenced:     67016780 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:57:42 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            16469204 kB
+Pss:            16424938 kB
+Pss_Dirty:      16346858 kB
+Pss_Anon:       16322162 kB
+Pss_File:          94575 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       9132 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75416 kB
+Private_Dirty:  16346152 kB
+Referenced:     16469204 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 12:58:51 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            64925624 kB
+Pss:            64881461 kB
+Pss_Dirty:      64803278 kB
+Pss_Anon:       64778582 kB
+Pss_File:          94678 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8928 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75620 kB
+Private_Dirty:  64802572 kB
+Referenced:     64925624 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 13:00:00 main 3681945
+200000000-7ffeefddb000 ---p 00000000 00:00 0                             [rollup]
+Rss:            67058432 kB
+Pss:            67012878 kB
+Pss_Dirty:      66936134 kB
+Pss_Anon:       66911390 kB
+Pss_File:          93287 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       8956 kB
+Shared_Dirty:      38504 kB
+Private_Clean:     75544 kB
+Private_Dirty:  66935428 kB
+Referenced:     67058432 kB
+-- worker 3684068
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752596 kB
+Pss:              396660 kB
+Pss_Dirty:        396599 kB
+Pss_Anon:         396598 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359352 kB
+Private_Clean:         0 kB
+Private_Dirty:    389928 kB
+Referenced:       397780 kB
+-- worker 3684069
+5c6134920000-7ffeefddb000 ---p 00000000 00:00 0                          [rollup]
+Rss:              755128 kB
+Pss:              399349 kB
+Pss_Dirty:        399288 kB
+Pss_Anon:         399288 kB
+Pss_File:             61 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359176 kB
+Private_Clean:         0 kB
+Private_Dirty:    392636 kB
+Referenced:       400480 kB
+== 13:03:21 main 3732955
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              399060 kB
+Pss:              398260 kB
+Pss_Dirty:        376680 kB
+Pss_Anon:         376680 kB
+Pss_File:          21580 kB
+Pss_Shmem:             0 kB
+Shared_Clean:        984 kB
+Shared_Dirty:          0 kB
+Private_Clean:     21396 kB
+Private_Dirty:    376680 kB
+Referenced:       399060 kB
+== 13:04:30 main 3732955
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:            15399832 kB
+Pss:            15347719 kB
+Pss_Dirty:      15328610 kB
+Pss_Anon:       15328602 kB
+Pss_File:          19108 kB
+Pss_Shmem:             8 kB
+Shared_Clean:       3664 kB
+Shared_Dirty:      49588 kB
+Private_Clean:     18904 kB
+Private_Dirty:  15327676 kB
+Referenced:     15399832 kB
+-- worker 3735555
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752592 kB
+Pss:              396694 kB
+Pss_Dirty:        396634 kB
+Pss_Anon:         396634 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359300 kB
+Private_Clean:         0 kB
+Private_Dirty:    389976 kB
+Referenced:       397968 kB
+-- worker 3735556
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              735256 kB
+Pss:              379183 kB
+Pss_Dirty:        379123 kB
+Pss_Anon:         379123 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359504 kB
+Private_Clean:         0 kB
+Private_Dirty:    372436 kB
+Referenced:       380420 kB
+== 13:05:38 main 3732955
+200000000-7ffe82f0a000 ---p 00000000 00:00 0                             [rollup]
+Rss:            55336888 kB
+Pss:            55286142 kB
+Pss_Dirty:      55207443 kB
+Pss_Anon:       55183651 kB
+Pss_File:          94290 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       9140 kB
+Shared_Dirty:      44968 kB
+Private_Clean:     76168 kB
+Private_Dirty:  55206612 kB
+Referenced:     55336888 kB
+-- worker 3735555
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752592 kB
+Pss:              396698 kB
+Pss_Dirty:        396638 kB
+Pss_Anon:         396638 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359296 kB
+Private_Clean:         0 kB
+Private_Dirty:    389980 kB
+Referenced:       397968 kB
+-- worker 3735556
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              735256 kB
+Pss:              379185 kB
+Pss_Dirty:        379125 kB
+Pss_Anon:         379125 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359504 kB
+Private_Clean:         0 kB
+Private_Dirty:    372436 kB
+Referenced:       380420 kB
+== 13:06:48 main 3732955
+200000000-7ffe82f0a000 ---p 00000000 00:00 0                             [rollup]
+Rss:            73589380 kB
+Pss:            73538630 kB
+Pss_Dirty:      73460195 kB
+Pss_Anon:       73436143 kB
+Pss_File:          94286 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       9140 kB
+Shared_Dirty:      44968 kB
+Private_Clean:     75908 kB
+Private_Dirty:  73459364 kB
+Referenced:     73589380 kB
+-- worker 3735555
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752592 kB
+Pss:              396698 kB
+Pss_Dirty:        396638 kB
+Pss_Anon:         396638 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359296 kB
+Private_Clean:         0 kB
+Private_Dirty:    389980 kB
+Referenced:       397968 kB
+-- worker 3735556
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              735256 kB
+Pss:              379185 kB
+Pss_Dirty:        379125 kB
+Pss_Anon:         379125 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359504 kB
+Private_Clean:         0 kB
+Private_Dirty:    372436 kB
+Referenced:       380420 kB
+== 13:07:58 main 3732955
+200000000-7ffe82f0a000 ---p 00000000 00:00 0                             [rollup]
+Rss:            76920728 kB
+Pss:            76870069 kB
+Pss_Dirty:      76791802 kB
+Pss_Anon:       76767498 kB
+Pss_File:          94371 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       9152 kB
+Shared_Dirty:      44868 kB
+Private_Clean:     75736 kB
+Private_Dirty:  76790972 kB
+Referenced:     76920728 kB
+-- worker 3735555
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752592 kB
+Pss:              396698 kB
+Pss_Dirty:        396638 kB
+Pss_Anon:         396638 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359296 kB
+Private_Clean:         0 kB
+Private_Dirty:    389980 kB
+Referenced:       397968 kB
+-- worker 3735556
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              735256 kB
+Pss:              379185 kB
+Pss_Dirty:        379125 kB
+Pss_Anon:         379125 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359504 kB
+Private_Clean:         0 kB
+Private_Dirty:    372436 kB
+Referenced:       380420 kB
+== 13:09:08 main 3732955
+200000000-7ffe82f0a000 ---p 00000000 00:00 0                             [rollup]
+Rss:            69168788 kB
+Pss:            69118156 kB
+Pss_Dirty:      69040181 kB
+Pss_Anon:       69015581 kB
+Pss_File:          94375 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       9152 kB
+Shared_Dirty:      44840 kB
+Private_Clean:     75444 kB
+Private_Dirty:  69039352 kB
+Referenced:     69168788 kB
+-- worker 3735555
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752592 kB
+Pss:              396698 kB
+Pss_Dirty:        396638 kB
+Pss_Anon:         396638 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359296 kB
+Private_Clean:         0 kB
+Private_Dirty:    389980 kB
+Referenced:       397968 kB
+-- worker 3735556
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              735256 kB
+Pss:              379185 kB
+Pss_Dirty:        379125 kB
+Pss_Anon:         379125 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359504 kB
+Private_Clean:         0 kB
+Private_Dirty:    372436 kB
+Referenced:       380420 kB
+== 13:10:18 main 3732955
+200000000-7ffe82f0a000 ---p 00000000 00:00 0                             [rollup]
+Rss:            71973004 kB
+Pss:            71922376 kB
+Pss_Dirty:      71844441 kB
+Pss_Anon:       71819801 kB
+Pss_File:          94375 kB
+Pss_Shmem:          8200 kB
+Shared_Clean:       9152 kB
+Shared_Dirty:      44836 kB
+Private_Clean:     75404 kB
+Private_Dirty:  71843612 kB
+Referenced:     71973004 kB
+-- worker 3735555
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              752592 kB
+Pss:              396698 kB
+Pss_Dirty:        396638 kB
+Pss_Anon:         396638 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359296 kB
+Private_Clean:         0 kB
+Private_Dirty:    389980 kB
+Referenced:       397968 kB
+-- worker 3735556
+63a7e8479000-7ffe82f0a000 ---p 00000000 00:00 0                          [rollup]
+Rss:              735256 kB
+Pss:              379185 kB
+Pss_Dirty:        379125 kB
+Pss_Anon:         379125 kB
+Pss_File:             59 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3316 kB
+Shared_Dirty:     359504 kB
+Private_Clean:         0 kB
+Private_Dirty:    372436 kB
+Referenced:       380420 kB
+== 13:13:45 main 3769533
+5d5bfd172000-7ffc93fea000 ---p 00000000 00:00 0                          [rollup]
+Rss:             7719512 kB
+Pss:              496268 kB
+Pss_Dirty:        476999 kB
+Pss_Anon:         476999 kB
+Pss_File:          19268 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3528 kB
+Shared_Dirty:    7353808 kB
+Private_Clean:     19072 kB
+Private_Dirty:    343104 kB
+Referenced:      7719512 kB
+-- worker 3771783
+5d5bfd172000-7ffc93fea000 ---p 00000000 00:00 0                          [rollup]
+Rss:             8013788 kB
+Pss:              496803 kB
+Pss_Dirty:        496747 kB
+Pss_Anon:         496747 kB
+Pss_File:             56 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3132 kB
+Shared_Dirty:    7653180 kB
+Private_Clean:         0 kB
+Private_Dirty:    357476 kB
+Referenced:       692636 kB
+-- worker 3771784
+5d5bfd172000-7ffc93fea000 ---p 00000000 00:00 0                          [rollup]
+Rss:             7948484 kB
+Pss:              431138 kB
+Pss_Dirty:        431081 kB
+Pss_Anon:         431081 kB
+Pss_File:             56 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3144 kB
+Shared_Dirty:    7653528 kB
+Private_Clean:         0 kB
+Private_Dirty:    291812 kB
+Referenced:       627024 kB
+== 13:14:54 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            24072032 kB
+Pss:            24068099 kB
+Pss_Dirty:      23981712 kB
+Pss_Anon:       23966176 kB
+Pss_File:          93731 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6432 kB
+Shared_Dirty:          0 kB
+Private_Clean:     83888 kB
+Private_Dirty:  23981712 kB
+Referenced:     24072032 kB
+== 13:16:02 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            61993416 kB
+Pss:            61989481 kB
+Pss_Dirty:      61903296 kB
+Pss_Anon:       61887520 kB
+Pss_File:          93769 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6440 kB
+Shared_Dirty:          0 kB
+Private_Clean:     83680 kB
+Private_Dirty:  61903296 kB
+Referenced:     61993416 kB
+== 13:17:15 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            55004704 kB
+Pss:            55000761 kB
+Pss_Dirty:      54915044 kB
+Pss_Anon:       54898732 kB
+Pss_File:          93837 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     83208 kB
+Private_Dirty:  54915044 kB
+Referenced:     55004704 kB
+== 13:18:29 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            35969080 kB
+Pss:            35965137 kB
+Pss_Dirty:      35879816 kB
+Pss_Anon:       35863092 kB
+Pss_File:          93853 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     82812 kB
+Private_Dirty:  35879816 kB
+Referenced:     35969076 kB
+== 13:19:37 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65669092 kB
+Pss:            65665151 kB
+Pss_Dirty:      65579916 kB
+Pss_Anon:       65563104 kB
+Pss_File:          93855 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     82724 kB
+Private_Dirty:  65579916 kB
+Referenced:     65669092 kB
+== 13:20:50 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            50356956 kB
+Pss:            50353013 kB
+Pss_Dirty:      50268588 kB
+Pss_Anon:       50250968 kB
+Pss_File:          93853 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81916 kB
+Private_Dirty:  50268588 kB
+Referenced:     50356956 kB
+== 13:22:02 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            37735284 kB
+Pss:            37731341 kB
+Pss_Dirty:      37646928 kB
+Pss_Anon:       37629296 kB
+Pss_File:          93853 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81904 kB
+Private_Dirty:  37646928 kB
+Referenced:     37735284 kB
+== 13:23:10 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            64376048 kB
+Pss:            64372105 kB
+Pss_Dirty:      64287960 kB
+Pss_Anon:       64270060 kB
+Pss_File:          93853 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81636 kB
+Private_Dirty:  64287960 kB
+Referenced:     64376048 kB
+== 13:24:24 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            43792424 kB
+Pss:            43788484 kB
+Pss_Dirty:      43704432 kB
+Pss_Anon:       43686436 kB
+Pss_File:          93856 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81540 kB
+Private_Dirty:  43704432 kB
+Referenced:     43792424 kB
+== 13:25:33 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            77144972 kB
+Pss:            77141029 kB
+Pss_Dirty:      77057088 kB
+Pss_Anon:       77038984 kB
+Pss_File:          93853 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81432 kB
+Private_Dirty:  77057088 kB
+Referenced:     77144564 kB
+== 13:26:45 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            42414852 kB
+Pss:            42410909 kB
+Pss_Dirty:      42326936 kB
+Pss_Anon:       42308832 kB
+Pss_File:          93885 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81464 kB
+Private_Dirty:  42326936 kB
+Referenced:     42414852 kB
+== 13:27:54 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            43547556 kB
+Pss:            43543425 kB
+Pss_Dirty:      43459584 kB
+Pss_Anon:       43441480 kB
+Pss_File:          93753 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6452 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81520 kB
+Private_Dirty:  43459584 kB
+Referenced:     43547556 kB
+== 13:29:02 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            43532908 kB
+Pss:            43528255 kB
+Pss_Dirty:      43444936 kB
+Pss_Anon:       43426832 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81516 kB
+Private_Dirty:  43444936 kB
+Referenced:     43532908 kB
+== 13:30:10 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            38265028 kB
+Pss:            38260371 kB
+Pss_Dirty:      38177108 kB
+Pss_Anon:       38158952 kB
+Pss_File:          93227 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81464 kB
+Private_Dirty:  38177108 kB
+Referenced:     38265028 kB
+== 13:31:22 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            36637892 kB
+Pss:            36633235 kB
+Pss_Dirty:      36549972 kB
+Pss_Anon:       36531816 kB
+Pss_File:          93227 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81464 kB
+Private_Dirty:  36549972 kB
+Referenced:     36637892 kB
+== 13:32:33 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            63685412 kB
+Pss:            63680759 kB
+Pss_Dirty:      63597544 kB
+Pss_Anon:       63579336 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81412 kB
+Private_Dirty:  63597544 kB
+Referenced:     63685412 kB
+== 13:33:47 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65588768 kB
+Pss:            65584061 kB
+Pss_Dirty:      65500952 kB
+Pss_Anon:       65482692 kB
+Pss_File:          93177 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81360 kB
+Private_Dirty:  65500952 kB
+Referenced:     65588764 kB
+== 13:34:59 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            33545816 kB
+Pss:            33541123 kB
+Pss_Dirty:      33458052 kB
+Pss_Anon:       33439740 kB
+Pss_File:          93191 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81308 kB
+Private_Dirty:  33458052 kB
+Referenced:     33545816 kB
+-- worker 3865971
+00400000-7ffddf788000 ---p 00000000 00:00 0                              [rollup]
+Rss:               19600 kB
+Pss:               17165 kB
+Pss_Dirty:         16560 kB
+Pss_Anon:          16560 kB
+Pss_File:            605 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       3032 kB
+Shared_Dirty:          0 kB
+Private_Clean:         8 kB
+Private_Dirty:     16560 kB
+Referenced:        19600 kB
+== 13:36:10 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            36267508 kB
+Pss:            36262851 kB
+Pss_Dirty:      36179792 kB
+Pss_Anon:       36161432 kB
+Pss_File:          93227 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81260 kB
+Private_Dirty:  36179792 kB
+Referenced:     36267508 kB
+-- worker 3871159
+00400000-7ffdd4d4c000 ---p 00000000 00:00 0                              [rollup]
+Rss:               19064 kB
+Pss:               16931 kB
+Pss_Dirty:         16484 kB
+Pss_Anon:          16484 kB
+Pss_File:            447 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       2580 kB
+Shared_Dirty:          0 kB
+Private_Clean:         0 kB
+Private_Dirty:     16484 kB
+Referenced:        19064 kB
+== 13:37:19 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            55664160 kB
+Pss:            55659503 kB
+Pss_Dirty:      55576600 kB
+Pss_Anon:       55558084 kB
+Pss_File:          93227 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81104 kB
+Private_Dirty:  55576600 kB
+Referenced:     55664160 kB
+== 13:38:31 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            43078264 kB
+Pss:            43073607 kB
+Pss_Dirty:      42990800 kB
+Pss_Anon:       42972188 kB
+Pss_File:          93227 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     81008 kB
+Private_Dirty:  42990800 kB
+Referenced:     43078264 kB
+== 13:39:40 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            77130720 kB
+Pss:            77126049 kB
+Pss_Dirty:      77043304 kB
+Pss_Anon:       77024644 kB
+Pss_File:          93213 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80960 kB
+Private_Dirty:  77043304 kB
+Referenced:     77130720 kB
+== 13:40:52 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            50691652 kB
+Pss:            50686996 kB
+Pss_Dirty:      50604280 kB
+Pss_Anon:       50585572 kB
+Pss_File:          93232 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80916 kB
+Private_Dirty:  50604280 kB
+Referenced:     50691652 kB
+== 13:42:04 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            35569864 kB
+Pss:            35565207 kB
+Pss_Dirty:      35482492 kB
+Pss_Anon:       35463784 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80916 kB
+Private_Dirty:  35482492 kB
+Referenced:     35569864 kB
+-- worker 3897357
+00400000-7ffc33f8b000 ---p 00000000 00:00 0                              [rollup]
+Rss:                1748 kB
+Pss:                 665 kB
+Pss_Dirty:           412 kB
+Pss_Anon:            412 kB
+Pss_File:            253 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       1312 kB
+Shared_Dirty:          0 kB
+Private_Clean:        24 kB
+Private_Dirty:       412 kB
+Referenced:         1748 kB
+== 13:43:16 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            32670660 kB
+Pss:            32666003 kB
+Pss_Dirty:      32583336 kB
+Pss_Anon:       32564580 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80868 kB
+Private_Dirty:  32583336 kB
+Referenced:     32670660 kB
+== 13:44:23 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            71749840 kB
+Pss:            71745188 kB
+Pss_Dirty:      71662568 kB
+Pss_Anon:       71643760 kB
+Pss_File:          93236 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80816 kB
+Private_Dirty:  71662568 kB
+Referenced:     71749840 kB
+== 13:45:37 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65042836 kB
+Pss:            65038179 kB
+Pss_Dirty:      64955668 kB
+Pss_Anon:       64936756 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80712 kB
+Private_Dirty:  64955668 kB
+Referenced:     65042836 kB
+== 13:46:51 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            40985424 kB
+Pss:            40980714 kB
+Pss_Dirty:      40898308 kB
+Pss_Anon:       40879344 kB
+Pss_File:          93178 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80660 kB
+Private_Dirty:  40898308 kB
+Referenced:     40985424 kB
+== 13:47:59 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            72846652 kB
+Pss:            72841996 kB
+Pss_Dirty:      72759632 kB
+Pss_Anon:       72740572 kB
+Pss_File:          93232 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80564 kB
+Private_Dirty:  72759632 kB
+Referenced:     72846652 kB
+== 13:49:11 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            66430192 kB
+Pss:            66425532 kB
+Pss_Dirty:      66343268 kB
+Pss_Anon:       66324112 kB
+Pss_File:          93228 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80468 kB
+Private_Dirty:  66343268 kB
+Referenced:     66430192 kB
+== 13:50:24 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            44289240 kB
+Pss:            44284583 kB
+Pss_Dirty:      44202316 kB
+Pss_Anon:       44183160 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80468 kB
+Private_Dirty:  44202316 kB
+Referenced:     44289240 kB
+== 13:51:33 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            68795836 kB
+Pss:            68791179 kB
+Pss_Dirty:      68708960 kB
+Pss_Anon:       68689756 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80420 kB
+Private_Dirty:  68708960 kB
+Referenced:     68795836 kB
+== 13:52:45 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            63829488 kB
+Pss:            63824831 kB
+Pss_Dirty:      63742660 kB
+Pss_Anon:       63723408 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80372 kB
+Private_Dirty:  63742660 kB
+Referenced:     63829488 kB
+== 13:53:58 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65408832 kB
+Pss:            65404127 kB
+Pss_Dirty:      65322052 kB
+Pss_Anon:       65302752 kB
+Pss_File:          93183 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80324 kB
+Private_Dirty:  65322052 kB
+Referenced:     65408832 kB
+== 13:55:11 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            34876876 kB
+Pss:            34872219 kB
+Pss_Dirty:      34790144 kB
+Pss_Anon:       34770796 kB
+Pss_File:          93231 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6456 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80276 kB
+Private_Dirty:  34790144 kB
+Referenced:     34876876 kB
+== 13:56:20 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            52482468 kB
+Pss:            52478540 kB
+Pss_Dirty:      52395788 kB
+Pss_Anon:       52376388 kB
+Pss_File:          93960 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6424 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80256 kB
+Private_Dirty:  52395788 kB
+Referenced:     52482468 kB
+== 13:57:32 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            43235916 kB
+Pss:            43231986 kB
+Pss_Dirty:      43149340 kB
+Pss_Anon:       43129836 kB
+Pss_File:          93958 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6424 kB
+Shared_Dirty:          0 kB
+Private_Clean:     80152 kB
+Private_Dirty:  43149340 kB
+Referenced:     43235916 kB
+== 13:58:44 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            44270672 kB
+Pss:            44266742 kB
+Pss_Dirty:      44184500 kB
+Pss_Anon:       44164592 kB
+Pss_File:          93958 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6424 kB
+Shared_Dirty:          0 kB
+Private_Clean:     79748 kB
+Private_Dirty:  44184500 kB
+Referenced:     44270672 kB
+-- worker 3970685
+00400000-7ffe801e2000 ---p 00000000 00:00 0                              [rollup]
+Rss:               10944 kB
+Pss:                8872 kB
+Pss_Dirty:          8364 kB
+Pss_Anon:           8364 kB
+Pss_File:            508 kB
+Pss_Shmem:             0 kB
+Shared_Clean:       2580 kB
+Shared_Dirty:          0 kB
+Private_Clean:         0 kB
+Private_Dirty:      8364 kB
+Referenced:        10944 kB
+== 13:59:52 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            77121908 kB
+Pss:            77117775 kB
+Pss_Dirty:      77036328 kB
+Pss_Anon:       77015828 kB
+Pss_File:          93755 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6428 kB
+Shared_Dirty:          0 kB
+Private_Clean:     79152 kB
+Private_Dirty:  77036328 kB
+Referenced:     77121908 kB
+== 14:01:03 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            30815516 kB
+Pss:            30811398 kB
+Pss_Dirty:      30730248 kB
+Pss_Anon:       30709436 kB
+Pss_File:          93770 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6424 kB
+Shared_Dirty:          0 kB
+Private_Clean:     78844 kB
+Private_Dirty:  30730248 kB
+Referenced:     30815516 kB
+== 14:02:11 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            68651996 kB
+Pss:            68647357 kB
+Pss_Dirty:      68566904 kB
+Pss_Anon:       68545916 kB
+Pss_File:          93249 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6424 kB
+Shared_Dirty:          0 kB
+Private_Clean:     78668 kB
+Private_Dirty:  68566904 kB
+Referenced:     68651996 kB
+== 14:03:24 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            63769248 kB
+Pss:            63764600 kB
+Pss_Dirty:      63684584 kB
+Pss_Anon:       63663168 kB
+Pss_File:          93240 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     78220 kB
+Private_Dirty:  63684584 kB
+Referenced:     63769248 kB
+== 14:04:37 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65627092 kB
+Pss:            65622441 kB
+Pss_Dirty:      65542784 kB
+Pss_Anon:       65521012 kB
+Pss_File:          93237 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77864 kB
+Private_Dirty:  65542784 kB
+Referenced:     65627092 kB
+-- worker 3996885
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            65641644 kB
+Pss:            65636996 kB
+Pss_Dirty:      65557336 kB
+Pss_Anon:       65535564 kB
+Pss_File:          93240 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77864 kB
+Private_Dirty:  65557336 kB
+Referenced:     65641644 kB
+== 14:05:50 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            47031440 kB
+Pss:            47026789 kB
+Pss_Dirty:      46947180 kB
+Pss_Anon:       46925360 kB
+Pss_File:          93237 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77816 kB
+Private_Dirty:  46947180 kB
+Referenced:     47031440 kB
+== 14:07:03 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            40014472 kB
+Pss:            40009822 kB
+Pss_Dirty:      39930308 kB
+Pss_Anon:       39908392 kB
+Pss_File:          93238 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77720 kB
+Private_Dirty:  39930308 kB
+Referenced:     40014472 kB
+== 14:08:12 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            71254688 kB
+Pss:            71250039 kB
+Pss_Dirty:      71170628 kB
+Pss_Anon:       71148608 kB
+Pss_File:          93239 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77616 kB
+Private_Dirty:  71170628 kB
+Referenced:     71254688 kB
+== 14:09:27 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            45401592 kB
+Pss:            45396945 kB
+Pss_Dirty:      45317584 kB
+Pss_Anon:       45295512 kB
+Pss_File:          93241 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77564 kB
+Private_Dirty:  45317584 kB
+Referenced:     45401592 kB
+== 14:10:35 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            76715368 kB
+Pss:            76710718 kB
+Pss_Dirty:      76631360 kB
+Pss_Anon:       76609288 kB
+Pss_File:          93238 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77564 kB
+Private_Dirty:  76631360 kB
+Referenced:     76715368 kB
+== 14:11:48 main 3769533
+200000000-7ffc93fea000 ---p 00000000 00:00 0                             [rollup]
+Rss:            42387116 kB
+Pss:            42382465 kB
+Pss_Dirty:      42303160 kB
+Pss_Anon:       42281036 kB
+Pss_File:          93237 kB
+Pss_Shmem:          8192 kB
+Shared_Clean:       6444 kB
+Shared_Dirty:          0 kB
+Private_Clean:     77512 kB
+Private_Dirty:  42303160 kB
+Referenced:     42387116 kB

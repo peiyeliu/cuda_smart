@@ -1,0 +1,2 @@
+TIMING R1 chemblfull; code tag rc4 commit d7b4bb70b94e328f10f766c6fdb7facbad7935a2; stage R1 cell chemblfull arms gpu_countfilter,gpu_sharedpred,gpu_trie,gpu_trieonly,gpu_countfilter_a128 repeats 5 flags  time_limit none
+idle at cell start: 28, 0x0000000000000001

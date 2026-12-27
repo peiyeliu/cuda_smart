@@ -1,0 +1,60 @@
+{
+ "gpu": "H100",
+ "dataset": "chembl_100k_seed1",
+ "patterns": "union1155",
+ "dry_run": false,
+ "tuned": {
+  "gpu_countfilter": {
+   "budget": 3000,
+   "warps": 4
+  },
+  "gpu_countfilter_pyfb": {
+   "budget": 3000,
+   "warps": 4
+  },
+  "gpu_perpair": {
+   "budget": 1000,
+   "warps": 8
+  },
+  "gpu_perpair0": {
+   "budget": 1000,
+   "warps": 4
+  },
+  "gpu_perpair0_base": {
+   "budget": 1000,
+   "warps": 4
+  },
+  "gpu_perpair0_base_pyfb": {
+   "budget": 1000,
+   "warps": 4
+  },
+  "gpu_perpair0_pyfb": {
+   "budget": 1000,
+   "warps": 4
+  },
+  "gpu_perpair_base": {
+   "budget": 1000,
+   "warps": 8
+  },
+  "gpu_perpair_base_pyfb": {
+   "budget": 3000,
+   "warps": 8
+  },
+  "gpu_perpair_pyfb": {
+   "budget": 3000,
+   "warps": 8
+  },
+  "gpu_sharedpred": {
+   "budget": 1000,
+   "warps": 4
+  },
+  "gpu_trie": {
+   "budget": 3000,
+   "warps": 8
+  },
+  "gpu_trieonly": {
+   "budget": 1000,
+   "warps": 8
+  }
+ }
+}

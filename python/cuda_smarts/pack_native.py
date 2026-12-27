@@ -49,7 +49,7 @@ def build():
     prefix = _prefix()
     cxx = os.environ.get("CUDA_SMARTS_CXX") or next((p for p in (os.path.join(prefix, "bin", "x86_64-conda-linux-gnu-g++"),
                                                                os.path.join(prefix, "bin", "g++")) if os.path.exists(p)), None) or shutil.which("g++")
-    return _native.find("pack_native", source="cpu/pack_native.cpp", compiler=cxx, flags=build_flags(prefix, header_version(prefix)), libs=LIBS)
+    return _native.find("pack_native", sources=["cpu/pack_native.cpp", "cpu/fallback_native.cpp"], compiler=cxx, flags=build_flags(prefix, header_version(prefix)), libs=LIBS)
 
 
 def load():
@@ -64,10 +64,13 @@ def load():
             L = ctypes.CDLL(build())
             P, C, I, I64 = ctypes.c_void_p, ctypes.c_char_p, ctypes.c_int, ctypes.c_int64
             for name, res, args in (("cs_pk_error", C, []), ("cs_pk_build_rdkit_version", C, []), ("cs_pk_linked_rdkit_version", C, []),
-                                    ("cs_pk_parse", P, [C, I64, I64, I, P, P]), ("cs_pk_fill", I, [P, I, P, I64, P, P, P, I]),
+                                    ("cs_pk_parse", P, [C, I64, I64, I, P, P, I]), ("cs_pk_fill", I, [P, I, P, I64, P, P, P, I]),
                                     ("cs_pk_blobs", I64, [P, P, I]), ("cs_pk_blobs_copy", None, [P, P]), ("cs_pk_queries", P, [C, I64, I64]),
                                     ("cs_pk_queries_free", None, [P]), ("cs_pk_match", I64, [P, P, P, I64, I, P]), ("cs_pk_hits", None, [P, P, P]),
-                                    ("cs_pk_free", None, [P, I]), ("cs_pk_match_pairs", I, [P, C, I64, I64, P, P, P, I])):
+                                    ("cs_pk_free", None, [P, I]), ("cs_pk_match_pairs", I, [P, C, I64, I64, P, P, P, I]),
+                                    ("cs_fb_error", C, []), ("cs_fb_error_item", I64, []), ("cs_fb_whole", P, [P, I, P, I64, P, I64, P, I64, I, P, P]),
+                                    ("cs_fb_result_n", I64, [P]), ("cs_fb_result_copy", None, [P, P, P]), ("cs_fb_result_free", None, [P]),
+                                    ("cs_fb_pairs", I, [P, I, P, I64, P, I64, P, P, P, I, P])):
                 f = getattr(L, name); f.restype = res; f.argtypes = args
             built, linked = L.cs_pk_build_rdkit_version().decode(), L.cs_pk_linked_rdkit_version().decode()
             if not built == linked == rdBase.rdkitVersion:
@@ -114,7 +117,7 @@ class Queries:
         return hit.view(bool)
 
 
-def pack(smiles, threads, queries=None, rest=(), blobs=False, other=False):
+def pack(smiles, threads, queries=None, rest=(), blobs=False, other=False, oversized=False):
     """smiles: list of str. -> dict(n, parts [(W, local ids uint32, dict(atom_off, atoms, adj))], fallback [ids], invalid [ids],
     times dict of (t0, t1) monotonic intervals; with queries: R, C (RDKit hits of `rest` on packed molecules and of all patterns on
     fallback molecules) and rdkit_pairs; with other: other = (ids, atom_off, atoms) of the fallback molecules, atom records holding
@@ -123,13 +126,13 @@ def pack(smiles, threads, queries=None, rest=(), blobs=False, other=False):
     t0 = time.monotonic()
     b = join(smiles) if n else b""
     cls = np.zeros(n, np.int8); na = np.zeros(n, np.uint32)
-    h = L.cs_pk_parse(b, len(b), n, threads, _ptr(cls), _ptr(na))
+    h = L.cs_pk_parse(b, len(b), n, threads, _ptr(cls), _ptr(na), int(bool(oversized)))
     if not h:
         raise _err(L)
     try:
         t1 = time.monotonic(); times["parse"] = (t0, t1)
         parts = []
-        for W in (1, 2, 4):
+        for W in ((1, 2, 4, 8, 16) if oversized else (1, 2, 4)):
             ids = np.nonzero(cls == W)[0].astype(np.uint32)
             if not len(ids):
                 continue

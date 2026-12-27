@@ -1,0 +1,119 @@
+{
+ "er/0_8_0": {
+  "lib_default": {
+   "n_pairs": 6470000,
+   "sha": "777cb877afdd9ba8"
+  },
+  "lib_nofp": {
+   "n_pairs": 6472063,
+   "sha": "1a7874dcf1b80199"
+  },
+  "raw": {
+   "n_pairs": 6472063,
+   "sha": "1a7874dcf1b80199"
+  },
+  "lib_default_minus_raw": 2063,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": false,
+  "pattern570_counts": {
+   "lib_default": 0,
+   "lib_nofp": 2063,
+   "raw": 2063
+  }
+ },
+ "er/0_7_0": {
+  "lib_default": {
+   "n_pairs": 6474650,
+   "sha": "741b8f2e8d568059"
+  },
+  "lib_nofp": {
+   "n_pairs": 6476713,
+   "sha": "66d9494b4c95caec"
+  },
+  "raw": {
+   "n_pairs": 6476713,
+   "sha": "66d9494b4c95caec"
+  },
+  "lib_default_minus_raw": 2063,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": false,
+  "pattern570_counts": {
+   "lib_default": 0,
+   "lib_nofp": 2063,
+   "raw": 2063
+  }
+ },
+ "c100k/0_8_0": {
+  "lib_default": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_nofp": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "raw": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_default_minus_raw": 0,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": true
+ },
+ "c100k/0_7_0": {
+  "lib_default": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_nofp": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "raw": {
+   "n_pairs": 629829,
+   "sha": "173fff9da104f6af"
+  },
+  "lib_default_minus_raw": 0,
+  "raw_minus_lib_default": 0,
+  "nofp_equals_raw": true,
+  "nofp_equals_default": true
+ },
+ "prop_missed": {
+  "n": 2063,
+  "mean_heavy": 21.743092583616093,
+  "max_heavy": 58,
+  "frac_charged": 0.20746485700436257,
+  "frac_explicitH": 0.5113911778962675,
+  "frac_stereo": 0.5191468734852157,
+  "mean_rings": 2.174503150751333,
+  "frac_multi_match": 0.04992729035385361,
+  "neighbour_top": [
+   [
+    "C",
+    1663
+   ],
+   [
+    "N",
+    254
+   ],
+   [
+    "O",
+    151
+   ],
+   [
+    "S",
+    1
+   ]
+  ],
+  "examples": [
+   "Brc1c(S(=O)(=O)Oc2c(c3c(cc2)cccc3)C=O)cccc1",
+   "O=Cc1c(c2c(cccc2)C=O)c(c3c(c1C)cccc3)C",
+   "[O-][N+](=O)c1cc(c(OCC(=O)NC(=O)C=2N(C=CC2)C)cc1)C=O",
+   "BrC=1OC(C(=O)N2CCN(C=O)CC2)=CC1",
+   "O=C(N[C@@H](C=O)[C@H](O)[C@H](O)[C@@H](O)CO)c1ccccc1"
+  ]
+ }
+}

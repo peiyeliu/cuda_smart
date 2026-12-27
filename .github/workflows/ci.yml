@@ -1,8 +1,16 @@
 # CI (CPU only). GPU and baseline tests are skipped by marker (pyproject addopts: -m "not gpu and not slow and not baseline").
-# Not run on GitHub by the project (nothing was pushed); the same steps were run locally in a fresh conda env (release/RELEASE_CHECK.md).
+# Not run on GitHub by the project (nothing was pushed); the same steps were run locally in a fresh conda env (release/RELEASE_CHECK_v0.2.0.md).
 name: ci
 on: [push, pull_request]
 jobs:
+  format:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: clang-format 19.1.7 (the version the files were formatted with, see .clang-format)
+        run: |
+          pip install clang-format==19.1.7
+          clang-format --dry-run --Werror $(git ls-files 'csrc/*.h' 'csrc/*.hpp' 'csrc/*.cpp' 'csrc/*.cu' 'csrc/*.cuh')
   cpu:
     runs-on: ubuntu-24.04
     steps:

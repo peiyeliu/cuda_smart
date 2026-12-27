@@ -1,0 +1,138 @@
+{
+ "stage": "R1",
+ "commit": "ccab8808061930b1b1edee4d9e3834a939ca1ce7",
+ "config_sha256": "f3ea5f7c6fe69f126cf541367980738c2ef572a379da693ec0a02c92439f5af4",
+ "config": {
+  "stage": "R1",
+  "cells": [
+   {
+    "id": "chemblfull",
+    "audit": true,
+    "dataset": "chembl_full",
+    "patterns": "union1155",
+    "arms": [
+     "rdkit_pool",
+     "cpu_d2",
+     "nvmolkit_0.8.0",
+     "nvmolkit_0.7.0",
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly",
+     "gpu_perpair0",
+     "gpu_perpair0_a128",
+     "gpu_perpair_a128",
+     "gpu_countfilter_a128",
+     "gpu_countfilter_pyfb",
+     "gpu_perpair_pyfb",
+     "rdkit_sublib"
+    ],
+    "repeats": 5,
+    "slow": [
+     "rdkit_pool",
+     "nvmolkit_0.7.0",
+     "nvmolkit_0.8.0",
+     "rdkit_sublib"
+    ]
+   }
+  ],
+  "dry_run": false,
+  "threads": 27,
+  "arms": "rdkit_sublib,cpu_d2",
+  "repeats": 0,
+  "tuned": {
+   "gpu_perpair": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair_base": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair0": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair0_base": {
+    "budget": 1000,
+    "warps": 4
+   },
+   "gpu_sharedpred": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_countfilter": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_trie": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_trieonly": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "nvmolkit_0.7.0": {
+    "algorithm": "dfs",
+    "api": "lib",
+    "batch": 16384,
+    "selected_by": "nv_select (consistency rule, review 2026-12-21)",
+    "stages": [
+     2,
+     3
+    ],
+    "commit": "f93d304ff66f00b5a5c414479e2fe232c50d2b4b"
+   },
+   "nvmolkit_0.8.0": {
+    "algorithm": "dfs",
+    "api": "lib",
+    "batch": 16384,
+    "selected_by": "nv_select (consistency rule, review 2026-12-21)",
+    "stages": [
+     2,
+     3
+    ],
+    "commit": "f93d304ff66f00b5a5c414479e2fe232c50d2b4b"
+   }
+  },
+  "gpu": "A100"
+ },
+ "system": {
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.14.10",
+  "time": "2026-12-21T22:01:23Z",
+  "cpu_model": "AMD EPYC 7713 64-Core Processor",
+  "vcpus": 255,
+  "core_budget": 27,
+  "gpu": [
+   "NVIDIA A100-SXM4-80GB, 595.112.07, 81920 MiB, <pci>"
+  ]
+ },
+ "argv": [
+  "--stage",
+  "R1",
+  "--pod",
+  "a100",
+  "--out",
+  "/workspace/pods/pod2/out/run1/R1l_chemblfull_1M_sublib_cpu_d2",
+  "--gpu",
+  "A100",
+  "--tuned",
+  "/workspace/pods/pod2/out/run1/tuned.json",
+  "--truth-dir",
+  "/workspace/truth",
+  "--data-dir",
+  "<pod-home>/pod2/data",
+  "--cells",
+  "chemblfull",
+  "--stages-config",
+  "/workspace/pods/pod2/out/run1/R1_overlay/stages_audit.json",
+  "--arms",
+  "rdkit_sublib,cpu_d2",
+  "--max-mols",
+  "1000000"
+ ],
+ "inject_fault": null
+}

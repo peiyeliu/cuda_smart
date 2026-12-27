@@ -1,0 +1,10 @@
+{"cell": "size_n7605", "cg_anon_gib": 0.336, "cg_file_gib": 7.517, "cg_max_gib": 116.415, "hwm_gib": 0.367, "kind": "mem", "rss_gib": 0.355, "step": "cell start", "time": 1797852372.8177724}
+{"cell": "size_n7605", "cg_anon_gib": 12.303, "cg_file_gib": 7.542, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "lazy": false, "rss_gib": 7.32, "step": "truth", "time": 1797852937.2649512}
+{"arm": "gpu_perpair", "cell": "size_n7605", "cg_anon_gib": 42.065, "cg_file_gib": 7.541, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rss_gib": 21.966, "step": "prepared", "time": 1797853033.5640304}
+{"arm": "gpu_sharedpred", "cell": "size_n7605", "cg_anon_gib": 42.063, "cg_file_gib": 7.541, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rss_gib": 21.955, "step": "prepared", "time": 1797853063.3988996}
+{"arm": "gpu_countfilter", "cell": "size_n7605", "cg_anon_gib": 42.063, "cg_file_gib": 7.541, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rss_gib": 21.955, "step": "prepared", "time": 1797853093.09876}
+{"arm": "gpu_trie", "cell": "size_n7605", "cg_anon_gib": 42.063, "cg_file_gib": 7.541, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rss_gib": 21.955, "step": "prepared", "time": 1797853122.870598}
+{"arm": "gpu_trieonly", "cell": "size_n7605", "cg_anon_gib": 42.063, "cg_file_gib": 7.541, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rss_gib": 21.955, "step": "prepared", "time": 1797853152.4221466}
+{"arm": "gpu_perpair", "cell": "size_n7605", "cg_anon_gib": 95.775, "cg_file_gib": 7.549, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rep": 0, "rss_gib": 75.821, "step": "run", "time": 1797853388.8226163}
+{"arm": "gpu_perpair", "cell": "size_n7605", "cg_anon_gib": 93.364, "cg_file_gib": 7.549, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rep": 0, "rss_gib": 73.41, "step": "narrowed", "time": 1797853390.5273962}
+{"arm": "gpu_perpair", "cell": "size_n7605", "cg_anon_gib": 93.364, "cg_file_gib": 7.549, "cg_max_gib": 116.415, "hwm_gib": 91.899, "kind": "mem", "rep": 0, "rss_gib": 73.411, "step": "checked", "time": 1797853481.613921}

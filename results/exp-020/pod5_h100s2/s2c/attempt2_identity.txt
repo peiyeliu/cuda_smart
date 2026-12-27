@@ -1,0 +1,4 @@
+identity read 2026-12-22T15:09:32Z
+uuid, serial, pci.bus_id, temperature.gpu, clocks.current.sm [MHz], power.draw [W]
+<gpu-D>, <gpu-D-serial>, <pci>, 27, 345 MHz, 81.64 W
+<host-6>

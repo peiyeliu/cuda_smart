@@ -1,0 +1,192 @@
+{
+ "nvmolkit": "0.7.0",
+ "rdkit": "2026.03.6",
+ "molecules_requested": 10000,
+ "molecules_parsed": 10000,
+ "patterns": {
+  "[h3C]": {
+   "rdkit_hits": 6416,
+   "lib": {
+    "hits": 6414,
+    "fn": 2,
+    "fp": 0,
+    "fn_examples": [
+     "[H]C([H])([H])Br",
+     "[CH3][Zn]1234[CH]5[CH]1[CH]2[CH]3[CH]54"
+    ],
+    "fp_examples": [],
+    "fn_features_share": {
+     "explicit_H_atom": 0.0,
+     "isotope": 0.0,
+     "charged": 0.0,
+     "radical": 0.0,
+     "aromatic_N": 0.0,
+     "explicit_Hs_on_atoms": 1.0,
+     "no_implicit_flag": 0.5,
+     "stereo": 0.0,
+     "aromatic": 0.0,
+     "n_atoms_ge_50": 0.0
+    },
+    "all_rdkit_hits_features_share": {
+     "explicit_H_atom": 0.005,
+     "isotope": 0.014,
+     "charged": 0.261,
+     "radical": 0.001,
+     "aromatic_N": 0.192,
+     "explicit_Hs_on_atoms": 0.699,
+     "no_implicit_flag": 0.74,
+     "stereo": 0.657,
+     "aromatic": 0.429,
+     "n_atoms_ge_50": 0.201
+    }
+   },
+   "raw": {
+    "hits": 6414,
+    "fn": 2,
+    "fp": 0,
+    "fn_examples": [
+     "[H]C([H])([H])Br",
+     "[CH3][Zn]1234[CH]5[CH]1[CH]2[CH]3[CH]54"
+    ],
+    "fp_examples": [],
+    "fn_features_share": {
+     "explicit_H_atom": 0.0,
+     "isotope": 0.0,
+     "charged": 0.0,
+     "radical": 0.0,
+     "aromatic_N": 0.0,
+     "explicit_Hs_on_atoms": 1.0,
+     "no_implicit_flag": 0.5,
+     "stereo": 0.0,
+     "aromatic": 0.0,
+     "n_atoms_ge_50": 0.0
+    },
+    "all_rdkit_hits_features_share": {
+     "explicit_H_atom": 0.005,
+     "isotope": 0.014,
+     "charged": 0.261,
+     "radical": 0.001,
+     "aromatic_N": 0.192,
+     "explicit_Hs_on_atoms": 0.699,
+     "no_implicit_flag": 0.74,
+     "stereo": 0.657,
+     "aromatic": 0.429,
+     "n_atoms_ge_50": 0.201
+    }
+   }
+  },
+  "[h0c]": {
+   "rdkit_hits": 4199,
+   "lib": {
+    "hits": 4200,
+    "fn": 0,
+    "fp": 1,
+    "fn_examples": [],
+    "fp_examples": [
+     "[H]c1cc([H])cc([H])c([H])c([H])c([H])cc([H])cc([H])cc([H])c([H])c([H])c([H])c1"
+    ]
+   },
+   "raw": {
+    "hits": 4200,
+    "fn": 0,
+    "fp": 1,
+    "fn_examples": [],
+    "fp_examples": [
+     "[H]c1cc([H])cc([H])c([H])c([H])c([H])cc([H])cc([H])cc([H])c([H])c([H])c([H])c1"
+    ]
+   }
+  },
+  "[h1;c]": {
+   "rdkit_hits": 4053,
+   "lib": {
+    "hits": 4053,
+    "fn": 0,
+    "fp": 0,
+    "fn_examples": [],
+    "fp_examples": []
+   },
+   "raw": {
+    "hits": 4053,
+    "fn": 0,
+    "fp": 0,
+    "fn_examples": [],
+    "fp_examples": []
+   }
+  },
+  "[#7;h2&C]": {
+   "rdkit_hits": 0,
+   "lib": {
+    "hits": 7917,
+    "fn": 0,
+    "fp": 7917,
+    "fn_examples": [],
+    "fp_examples": [
+     "CN(CCOc1ccc(CC2SC(=O)NC2=O)cc1)c1ccccn1",
+     "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+     "CCCCC/C=C\\CCCCCCCCCCC(N)=O",
+     "CCCCCCCC/C=C\\CCCCCCCC(=O)O[C@H](CO/C=C\\CCCCCCCCCCCCCC)COP(=O)(O)OCCN",
+     "C/C=C/C=C/C=C/[C@@H](O)C/C=C/C[NH3+]"
+    ]
+   },
+   "raw": {
+    "hits": 7917,
+    "fn": 0,
+    "fp": 7917,
+    "fn_examples": [],
+    "fp_examples": [
+     "CN(CCOc1ccc(CC2SC(=O)NC2=O)cc1)c1ccccn1",
+     "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+     "CCCCC/C=C\\CCCCCCCCCCC(N)=O",
+     "CCCCCCCC/C=C\\CCCCCCCC(=O)O[C@H](CO/C=C\\CCCCCCCCCCCCCC)COP(=O)(O)OCCN",
+     "C/C=C/C=C/C=C/[C@@H](O)C/C=C/C[NH3+]"
+    ]
+   }
+  },
+  "[H1;h0]": {
+   "rdkit_hits": 5,
+   "lib": {
+    "hits": 6235,
+    "fn": 0,
+    "fp": 6230,
+    "fn_examples": [],
+    "fp_examples": [
+     "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+     "CCCCCCCC/C=C\\CCCCCCCC(=O)O[C@H](CO/C=C\\CCCCCCCCCCCCCC)COP(=O)(O)OCCN",
+     "C/C=C/C=C/C=C/[C@@H](O)C/C=C/C[NH3+]",
+     "OC[C@H]1O[C@@H](Oc2cc3c(O)cc(O)cc3[o+]c2-c2ccc(O)cc2)[C@H](O[C@@H]2OC[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+     "CCCCCCCCCCCCCCCCCCCCCCCC(=O)N[C@@H](CCCCCCCCCC)CO[C@@H]1O[C@H](CO)[C@@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2O)[C@H](O[C@@H]2O[C@@H](C)[C@@H](O)[C@@H](O)[C@@H]2O)[C@H]1NC(C)=O"
+    ]
+   },
+   "raw": {
+    "hits": 6235,
+    "fn": 0,
+    "fp": 6230,
+    "fn_examples": [],
+    "fp_examples": [
+     "C/C(=C\\CNc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)([O-])OP(=O)([O-])OP(=O)([O-])[O-])[C@@H](O)[C@H]1O)CO",
+     "CCCCCCCC/C=C\\CCCCCCCC(=O)O[C@H](CO/C=C\\CCCCCCCCCCCCCC)COP(=O)(O)OCCN",
+     "C/C=C/C=C/C=C/[C@@H](O)C/C=C/C[NH3+]",
+     "OC[C@H]1O[C@@H](Oc2cc3c(O)cc(O)cc3[o+]c2-c2ccc(O)cc2)[C@H](O[C@@H]2OC[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+     "CCCCCCCCCCCCCCCCCCCCCCCC(=O)N[C@@H](CCCCCCCCCC)CO[C@@H]1O[C@H](CO)[C@@H](O[C@@H]2O[C@H](CO)[C@H](O)[C@H](O)[C@H]2O)[C@H](O[C@@H]2O[C@@H](C)[C@@H](O)[C@@H](O)[C@@H]2O)[C@H]1NC(C)=O"
+    ]
+   }
+  },
+  "[CH3]": {
+   "rdkit_hits": 6417,
+   "lib": {
+    "hits": 6417,
+    "fn": 0,
+    "fp": 0,
+    "fn_examples": [],
+    "fp_examples": []
+   },
+   "raw": {
+    "hits": 6417,
+    "fn": 0,
+    "fp": 0,
+    "fn_examples": [],
+    "fp_examples": []
+   }
+  }
+ }
+}

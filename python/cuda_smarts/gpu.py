@@ -1,10 +1,10 @@
-"""ctypes wrapper for the CUDA matcher (csrc/cuda/matcher.cu; library name arm_a). Layout: experiments/exp-002/INTERFACE.md."""
+"""ctypes wrapper for the CUDA matcher (csrc/cuda/include/cuda_smarts/cuda_c_api.h; library name arm_a). Layout: experiments/exp-002/INTERFACE.md."""
 import ctypes, os, subprocess, numpy as np
 
 INSTR = np.dtype([("op", "u1"), ("prim", "u1"), ("lo", "<i2"), ("hi", "<i2"), ("pad", "<u2")])
 STEP = np.dtype([("pred", "<u2"), ("parent", "i1"), ("n_back", "u1"), ("bond", "<u2"), ("back_off", "<u2")])
 BACK = np.dtype([("other", "u1"), ("pad", "u1"), ("bond", "<u2")])
-MAX_STEPS = 32   # kMaxSteps in csrc/cuda/kernel_common.cuh (per-pattern step arrays: cand[], mp[], s_pm[])
+MAX_STEPS = 32   # kMaxSteps in csrc/common/types.hpp (per-pattern step arrays: cand[], mp[], s_pm[])
 OP_END, OP_PRIM, OP_AND, OP_OR, OP_NOT, OP_TRUE, OP_REC = range(7)
 
 def cuda_flags():
@@ -20,7 +20,7 @@ def build():
     nvcc = None if os.environ.get("CUDA_SMARTS_ARM_A_LIB") else _native.find_cuda_compiler()
     if nvcc is None and not os.environ.get("CUDA_SMARTS_ARM_A_LIB") and not os.path.exists(os.path.join(os.path.dirname(__file__), "_libs", "libarm_a.so")):
         raise RuntimeError("CUDA compiler not found (sm_120 needs CUDA >= 12.8): install the CUDA toolkit (nvcc on PATH, CUDA_HOME or NVCC) or install a wheel built with CUDA")
-    return _native.find("arm_a", source="cuda/matcher.cu", compiler=nvcc, flags=cuda_flags())
+    return _native.find("arm_a", sources=_native.sources_in("cuda"), compiler=nvcc, flags=cuda_flags())   # every .cu / .cpp under csrc/cuda
 
 # process-wide counters of kernel launches (one `passes` per sub-catalog per chunk) and of re-launches after a full output list
 COUNTERS = dict(passes=0, relaunch_esc=0, relaunch_coo=0)
@@ -30,18 +30,30 @@ def lib():
     global _lib
     if _lib is None:
         L = ctypes.CDLL(build()); P = ctypes.c_void_p; I = ctypes.c_int
-        L.cs_set_device.argtypes = [I]; L.cs_match_coo.restype = I; L.cs_match_coo.argtypes = [P, P, ctypes.c_longlong, I, I, I, P, P, I, P, I, P, P]; L.cs_set_rq.argtypes = [P, I, P, P]; L.cs_set_debug.argtypes = [P, I, I, I]; L.cs_get_stats.argtypes = [P, P]; L.cs_set_trie.argtypes = [P, I, I, I, I, P, I, P, P, P, P, P, I, P, P, P, P, P, I, P, I]; L.cs_set_filter.argtypes = [P, P, I, P, P, P, P]; L.cs_set_sched.argtypes = [P, I, I, I, P, P]; L.cs_set_perm.argtypes = [P, P]; L.cs_set_leaves.argtypes = [P, I, P, P, P]
+        L.cs_last_error.restype = ctypes.c_char_p; L.cs_last_error.argtypes = []; L.cs_set_device.argtypes = [I]; L.cs_match_coo.restype = I; L.cs_match_coo.argtypes = [P, P, ctypes.c_longlong, I, I, I, P, P, I, P, I, P, P]; L.cs_set_rq.argtypes = [P, I, P, P]; L.cs_set_variant.argtypes = [P, I]; L.cs_set_debug.argtypes = [P, I, I, I]; L.cs_get_stats.argtypes = [P, P]; L.cs_set_trie.argtypes = [P, I, I, I, I, P, I, P, P, P, P, P, I, P, P, P, P, P, I, P, I]; L.cs_set_filter.argtypes = [P, P, I, P, P, P, P]; L.cs_set_sched.argtypes = [P, I, I, I, P, P]; L.cs_set_perm.argtypes = [P, P]; L.cs_set_leaves.argtypes = [P, I, P, P, P]
         L.cs_catalog_create.restype = P
         L.cs_catalog_create.argtypes = [I, I, I, P, P, I, P, I, P, P, P, I, I, P, I, P, P, I, P, P]
-        L.cs_catalog_destroy.argtypes = [P]
+        L.cs_catalog_destroy.restype = None; L.cs_catalog_destroy.argtypes = [P]
         L.cs_chunk_create.restype = P; L.cs_chunk_create.argtypes = [I, I, I, P, P, P]
         L.cs_chunk_h2d_ms.restype = ctypes.c_float; L.cs_chunk_h2d_ms.argtypes = [P]
-        L.cs_chunk_destroy.argtypes = [P]
+        L.cs_chunk_destroy.restype = None; L.cs_chunk_destroy.argtypes = [P]
         L.cs_match.restype = I; L.cs_match.argtypes = [P, P, ctypes.c_longlong, I, I, I, P, P, I, P]
-        L.cs_set_device(0); _lib = L
+        if L.cs_set_device(0) < 0: raise RuntimeError("cs_set_device failed: " + L.cs_last_error().decode(errors="replace"))
+        _lib = L
     return _lib
 
 def _p(a): return a.ctypes.data_as(ctypes.c_void_p)
+
+class LaunchTooLarge(RuntimeError):
+    """The launch needs more dynamic shared memory than the device allows (the library's status kStatusTooLarge = -2): a configuration the device cannot run,
+    not a fault. Every other failure (an illegal memory access too) is a plain RuntimeError."""
+
+
+def _check(status, what):
+    """Raise RuntimeError (LaunchTooLarge for status -2) with the library's message when a cs_* call returned a negative status."""
+    if status == -2: raise LaunchTooLarge("%s failed: %s" % (what, lib().cs_last_error().decode(errors="replace")))
+    if status < 0: raise RuntimeError("%s failed: %s" % (what, lib().cs_last_error().decode(errors="replace")))
+    return status
 
 def pattern_envs(cat):
     """per pattern: environments needed (transitively), in dependency order. Also flags patterns needing >32 (-> CPU)."""
@@ -101,8 +113,8 @@ class GpuCatalog:
         self.h = L.cs_catalog_create(P, len(a["pred_off"]) - 1, len(a["pred_code"]), _p(a["pred_off"]), _p(a["pred_code"]), len(a["steps"]), _p(a["steps"]),
                                      len(a["back"]), _p(a["back"]), _p(a["pat_step_off"]), _p(a["pat_ok"]), len(a["rec_step_off"]) - 1, len(a["rec_steps"]),
                                      _p(a["rec_steps"]), len(a["rec_back"]), _p(a["rec_back"]), _p(a["rec_step_off"]), len(pr), _p(pr_off), _p(pr))
-        assert self.h, "catalog upload failed"
-        if leaf: L.cs_set_leaves(self.h, self.n_leaf, _p(self._leaf[0]), _p(self._leaf[1]), _p(self._leaf[2]))
+        if not self.h: raise RuntimeError("catalog upload failed: " + L.cs_last_error().decode(errors="replace"))
+        if leaf: _check(L.cs_set_leaves(self.h, self.n_leaf, _p(self._leaf[0]), _p(self._leaf[1]), _p(self._leaf[2])), "cs_set_leaves")
         self.hwords = 2 * ((P + 63) // 64)
     def set_sched(self, sched=None):
         """arms b/c/d: level-ordered schedule of predicate (k) and environment (0x8000|r) entries. sched: optional u16[K+R] from catalog v2 (dependency order);
@@ -123,7 +135,7 @@ class GpuCatalog:
         nl = max(lv.values()) + 1; order = sorted(ents, key=lambda e: (lv[e], e)); off = np.zeros(nl + 1, np.int32)
         for e in ents: off[lv[e] + 1] += 1
         off = np.cumsum(off).astype(np.int32); self._sched = (off, np.array(order, np.uint16)); self.n_levels = nl
-        lib().cs_set_sched(self.h, K, R, nl, _p(off), _p(self._sched[1])); self.K, self.R = K, R
+        _check(lib().cs_set_sched(self.h, K, R, nl, _p(off), _p(self._sched[1])), "cs_set_sched"); self.K, self.R = K, R
     def set_filter(self, v2=None):
         """count filter (arm c): from catalog v2 arrays if given (pat_natoms, pat_nring_bonds, cf_off, cf_pred, cf_cnt), else derived from v1.2 steps."""
         k = self._keep; M = self.M
@@ -139,7 +151,7 @@ class GpuCatalog:
                 off[p + 1] = len(cp)
             cp, cc = np.array(cp or [0], np.uint16), np.array(cc or [0], np.uint8)
         self._cf = (np.ascontiguousarray(off, np.int32), np.ascontiguousarray(cp, np.uint16), np.ascontiguousarray(cc, np.uint8), np.ascontiguousarray(nat, np.uint8), np.ascontiguousarray(nrb, np.uint8))
-        o, a, b, c, d = self._cf; lib().cs_set_filter(self.h, _p(o), len(a), _p(a), _p(b), _p(c), _p(d))
+        o, a, b, c, d = self._cf; _check(lib().cs_set_filter(self.h, _p(o), len(a), _p(a), _p(b), _p(c), _p(d)), "cs_set_filter")
     def set_trie(self, v):
         """arm d: trie arrays from catalog v2 (INTERFACE_v2 sect. 4). tn_pos = inverse of tn_order (computed if absent)."""
         g = lambda k, dt: np.ascontiguousarray(v[k], dt)
@@ -150,13 +162,16 @@ class GpuCatalog:
                  first=g("tn_first_child", np.uint32), nchild=g("tn_n_child", np.uint16), end_off=g("tn_end_off", np.uint32), end_pat=g("tn_end_pat", np.uint16),
                  lo=g("tn_sub_lo", np.uint32), hi=g("tn_sub_hi", np.uint32), order=order, pos=pos, child=g("tn_child_idx", np.uint32))
         a["step"] = np.ascontiguousarray(a["step"]); self._trie = a; N = len(a["step"])
-        lib().cs_set_trie(self.h, N, int(v["trie_root_first"]), int(v["trie_root_n"]), len(order), _p(a["step"]), len(a["back"]), _p(a["back"]), _p(a["depth"]), _p(a["first"]), _p(a["nchild"]),
-                          _p(a["end_off"]), len(a["end_pat"]), _p(a["end_pat"]), _p(a["lo"]), _p(a["hi"]), _p(a["order"]), _p(a["pos"]), self.M, _p(a["child"]), len(a["child"]))
+        _check(lib().cs_set_trie(self.h, N, int(v["trie_root_first"]), int(v["trie_root_n"]), len(order), _p(a["step"]), len(a["back"]), _p(a["back"]), _p(a["depth"]), _p(a["first"]), _p(a["nchild"]),
+                          _p(a["end_off"]), len(a["end_pat"]), _p(a["end_pat"]), _p(a["lo"]), _p(a["hi"]), _p(a["order"]), _p(a["pos"]), self.M, _p(a["child"]), len(a["child"])), "cs_set_trie")
     def set_debug(self, phase=0, f1=1, stats=False):
         """phase 1=predicate/env only, 2=+filter, 0=full; f1=1: budget = steps per (mol, pattern, root atom) in every arm (a1: x n_atoms, d: x live patterns of the root subtree); stats resets counters"""
-        lib().cs_set_debug(self.h, phase, f1, int(stats))
+        _check(lib().cs_set_debug(self.h, phase, f1, int(stats)), "cs_set_debug")
     def get_stats(self):
-        o = np.zeros(4, np.uint64); lib().cs_get_stats(self.h, _p(o)); return dict(pattern_steps=int(o[0]), env_steps=int(o[1]), pairs_pruned=int(o[2]), pairs_considered=int(o[3]))
+        o = np.zeros(4, np.uint64); _check(lib().cs_get_stats(self.h, _p(o)), "cs_get_stats"); return dict(pattern_steps=int(o[0]), env_steps=int(o[1]), pairs_pruned=int(o[2]), pairs_considered=int(o[3]))
+    def set_variant(self, variant=0):
+        """kernel variant of later launches: 0 = the paper's kernels, 1 = exp-019 T3 (the warps of a block fetch pattern positions from a shared counter; mode 10)"""
+        _check(lib().cs_set_variant(self.h, int(variant)), "cs_set_variant"); self.variant = int(variant)
     def set_rq(self, v, split=True):
         """d v2 work queue: items = (root child, first-level child) so heavy root subtrees are split across threads (split=False: one item per root child)."""
         rf, rn = int(v["trie_root_first"]), int(v["trie_root_n"]); ci = v["tn_child_idx"]; rcs = ci[rf:rf + rn]; nch = v["tn_n_child"]; rc, kk = [], []
@@ -164,9 +179,9 @@ class GpuCatalog:
             n = int(nch[r])
             if split and n > 0: rc += [int(r)] * (n + 1); kk += [-2] + list(range(n))
             else: rc.append(int(r)); kk.append(-1)
-        self._rq = (np.array(rc, np.int32), np.array(kk, np.int32)); self.n_rq = len(rc); lib().cs_set_rq(self.h, len(rc), _p(self._rq[0]), _p(self._rq[1]))
+        self._rq = (np.array(rc, np.int32), np.array(kk, np.int32)); self.n_rq = len(rc); _check(lib().cs_set_rq(self.h, len(rc), _p(self._rq[0]), _p(self._rq[1])), "cs_set_rq")
     def set_perm(self, perm):
-        self._perm = np.ascontiguousarray(perm, np.int32); lib().cs_set_perm(self.h, _p(self._perm))
+        self._perm = np.ascontiguousarray(perm, np.int32); _check(lib().cs_set_perm(self.h, _p(self._perm)), "cs_set_perm")
     def cost_perm(self, mode="steps"):
         """order patterns by (needs recursion, step count) so lanes in a warp have similar work"""
         k = self._keep; ns = np.diff(k["pat_step_off"]); nr = np.diff(k["pat_rec_off"])
@@ -179,7 +194,8 @@ class GpuChunk:
         """packed: dict from read_cspk (W, n_mols, n_atoms, atom_off, atoms, adj)."""
         L = lib(); self.n = int(packed["n_mols"]); self.W = int(packed["W"])
         ao = np.ascontiguousarray(packed["atom_off"], np.int32); at = np.ascontiguousarray(packed["atoms"]); adj = np.ascontiguousarray(packed["adj"])
-        self.h = L.cs_chunk_create(self.W, self.n, int(packed["n_atoms"]), _p(ao), _p(at), _p(adj)); assert self.h, "chunk upload failed"
+        self.h = L.cs_chunk_create(self.W, self.n, int(packed["n_atoms"]), _p(ao), _p(at), _p(adj))
+        if not self.h: raise RuntimeError("chunk upload failed: " + L.cs_last_error().decode(errors="replace"))
         self.h2d_ms = L.cs_chunk_h2d_ms(self.h)
     def __del__(self):
         if getattr(self, "h", None): lib().cs_chunk_destroy(self.h)
@@ -192,11 +208,10 @@ def match(cat, chunk, budget=100000, esc_cap=1 << 20, blocks=0, mode=1, warps=4)
         return hits, np.concatenate(escs), (float(t[0]), float(t[1])), k
     """returns hits uint32[n, hwords] (== u64[n, ceil(M/64)] little-endian), escapes int32[k,2], (kernel_ms, d2h_ms)."""
     hits = np.empty((chunk.n, cat.hwords), np.uint32); esc = np.empty((esc_cap, 2), np.int32); t = np.zeros(2, np.float32)
-    k = lib().cs_match(cat.h, chunk.h, budget, blocks, mode, warps, _p(hits), _p(esc), esc_cap, _p(t)); COUNTERS["passes"] += 1
+    k = _check(lib().cs_match(cat.h, chunk.h, budget, blocks, mode, warps, _p(hits), _p(esc), esc_cap, _p(t)), "cs_match"); COUNTERS["passes"] += 1
     if k > esc_cap:
         COUNTERS["relaunch_esc"] += 1   # escape list too small: re-run with room for all of them (silently truncated before exp-007)
-        esc_cap = k + 1024; esc = np.empty((esc_cap, 2), np.int32); k = lib().cs_match(cat.h, chunk.h, budget, blocks, mode, warps, _p(hits), _p(esc), esc_cap, _p(t))
-    if k < 0: raise RuntimeError("cs_match failed (see stderr: e.g. unknown mode, unsupported warps or word width, or a dynamic shared memory request above the device limit)")
+        esc_cap = k + 1024; esc = np.empty((esc_cap, 2), np.int32); k = _check(lib().cs_match(cat.h, chunk.h, budget, blocks, mode, warps, _p(hits), _p(esc), esc_cap, _p(t)), "cs_match")
     if k > esc_cap: raise RuntimeError("escape list still too small after re-launch (%d > %d)" % (k, esc_cap))
     return hits, esc[:min(k, esc_cap)].copy(), (float(t[0]), float(t[1])), k
 
@@ -211,8 +226,7 @@ def match_coo(cat, chunk, budget=100000, esc_cap=1 << 20, blocks=0, coo_cap=None
     COUNTERS["passes"] += 1
     for _ in range(4):
         cm = np.empty(cap, np.uint32); cp = np.empty(cap, np.uint16)
-        r = lib().cs_match_coo(cat.h, chunk.h, budget, blocks, mode, warps, _p(cm), _p(cp), cap, _p(esc), esc_cap, _p(t), _p(out)); 
-        if r != 0: raise RuntimeError("cs_match_coo failed (see stderr: e.g. unknown mode, unsupported warps or word width, or a dynamic shared memory request above the device limit)")
+        _check(lib().cs_match_coo(cat.h, chunk.h, budget, blocks, mode, warps, _p(cm), _p(cp), cap, _p(esc), esc_cap, _p(t), _p(out)), "cs_match_coo")
         if out[0] <= cap and out[1] <= esc_cap: break
         if out[0] > cap: COUNTERS["relaunch_coo"] += 1
         if out[1] > esc_cap: COUNTERS["relaunch_esc"] += 1
@@ -225,9 +239,11 @@ def match_coo(cat, chunk, budget=100000, esc_cap=1 << 20, blocks=0, coo_cap=None
 
 class SplitGpuCatalog:
     """exp-007 B: sub-catalogs (each a GpuCatalog over the full pattern-id space, keep=group) launched in sequence on the same uploaded chunk; hits are OR-ed, escapes and COO pairs concatenated."""
-    def __init__(self, parts, configure, limit_envs=False):
+    def set_variant(self, variant=0):
+        for g in self.subs: g.set_variant(variant)
+    def __init__(self, parts, configure, limit_envs=False, leaf=False):
         """parts: list of Z dicts; configure(GpuCatalog, Z): applies perm/sched/filter/trie/rq like the unsplit catalog"""
         self.subs = []
         for Z in parts:
-            g = GpuCatalog(Z, limit_envs=limit_envs); configure(g, Z); self.subs.append(g)
+            g = GpuCatalog(Z, limit_envs=limit_envs, leaf=leaf); configure(g, Z); self.subs.append(g)
         self.gpu_unsupported = sorted(set().union(*(set(g.gpu_unsupported) for g in self.subs))); self.M = self.subs[0].M; self.hwords = self.subs[0].hwords; self.n_sub = len(self.subs)

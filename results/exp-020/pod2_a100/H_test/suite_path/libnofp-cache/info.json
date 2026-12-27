@@ -1,0 +1,18 @@
+{
+ "version": "0.8.0",
+ "build_s": 2.3362476769834757,
+ "query_s": 0.992787251714617,
+ "build": "library: addMols + finalize",
+ "match_s": 0.020842738915234804,
+ "n_answered": 3,
+ "n_rejected": 0,
+ "api": "lib",
+ "algorithm": "dfs",
+ "batch": 16384,
+ "probe_cached": false,
+ "probe_s": 0.9925836338661611,
+ "mol_cache": "hit",
+ "mols_s": 0.42317773727700114,
+ "threads_seen": 261,
+ "cpus_visible": 255
+}

@@ -1,0 +1,4 @@
+{"_comment": "files of the private dataset repository <HF user>/cuda_smart-data that a pod fetches (prepare_data.py --what fetch): relative path under the data folder -> SHA-256 of the file. A null checksum stops the fetch: record it when the file is uploaded (on upload). zinc/zinc10m.smi.gz is the 10 M sample (179 MB), lines_sha256 is that of the decompressed lines (research/results/exp-004/zinc/zinc10m.sha256). The edge arrays are converted from our existing pickle (prepare_data.py --what edge-convert) and uploaded as they are.",
+ "zinc": {"zinc/zinc10m.smi.gz": {"sha256": "64984e98b31dc3c943c76ed07acc407c6877d3d11a110842be354f14de93597d", "lines_sha256": "947fe0ba728a89f146496a95c62e1c3158b41b79f811c7531a679dd64977f75c"}},
+ "edge": {"edge/edge100k_blobs.bin": {"sha256": "da7357b6ebc7bfbad5742ceb83ca30236c950b9d76424b3b540bae76c8e4b339"}, "edge/edge100k_offsets.npy": {"sha256": "8241d5483dc29e708767971a9e79f0a8df0981e3ca55f3a393541cb3a002e2ae"}}
+}

@@ -1,0 +1,1 @@
+R4 cold_w1a CUT: run_stage exit 8 (arms h_G_w1a and h_CE_d2_w1a need the pinned exp-010 environment, CS_EXP010_PYTHON with datamol, and the exp-010 pattern files; not set up on this pod). No timed data. See r4b.log in run_state_logs.

@@ -1,0 +1,50 @@
+{
+ "command": "tools/libcheck.sh (copy in _shared/tools_r4cfg? no: pod tools/libcheck.sh): per set and version: nvmolkit_run.py --smiles <molecules> --patterns <patterns> --algorithm dfs --batch 16384 --api lib|raw (lib_default, lib_nofp via nvmolkit_run_nofp.py, raw) --answered-cache --mol-cache --cache-procs 25; analyse_lib.py",
+ "code": "rc3 code3 (ccab8808)",
+ "sets": {
+  "er": {
+   "molecules": {
+    "file": "data/er/molecules.smi",
+    "sha256": "7fc31c4226fd258f58814a8540f06cb6766e955ce68262d948d3a2c8aa23ffa8",
+    "lines": 114901
+   },
+   "patterns": {
+    "file": "out/run1/proof/in/er616.csv",
+    "sha256": "d1ebea6d4fee2ea20b9badbbcacad6566b7ca31cb45cfbf71edece10493c0f66",
+    "lines": 617
+   }
+  },
+  "c100k": {
+   "molecules": {
+    "file": "data/chembl36/subsample_100k_seed0.smi",
+    "sha256": "b36022374533c1573fbf6160c910dfd9dce42f74818b131716d6ff8b571c96cd",
+    "lines": 100000
+   },
+   "patterns": {
+    "file": "code3/experiments/exp-001/catalogs/union.csv",
+    "sha256": "265ccfa5fa13c5b5a05337b62e6922b5c31b30c401ce70c9421e2374a504c9ad",
+    "lines": 1156
+   }
+  }
+ },
+ "raw_equals_lib_default_c100k_0_8_0": true,
+ "fn_split_c100k_0_8_0_raw": {
+  "829": {
+   "pattern_id": 829,
+   "smarts": "[$([!#1&!#6&!#7&!#8&!#9&!#15&!#16&!#17&!#35&!#53]~*),$([!#1&!#6&!#7&!#8&!#9&!#15&!#16&!#17&!#35&!#53&h])]",
+   "rdkit_matches": 512,
+   "nvmolkit_raw_pairs": 504,
+   "false_negatives": 8,
+   "false_positives": 0
+  },
+  "1042": {
+   "pattern_id": 1042,
+   "smarts": "[C&!$(CN)](=O)!@[C;h1,h2;H1,H2][F,Cl,Br,I]",
+   "rdkit_matches": 53,
+   "nvmolkit_raw_pairs": 51,
+   "false_negatives": 2,
+   "false_positives": 0
+  }
+ },
+ "sum_fn_of_the_two_patterns": 10
+}

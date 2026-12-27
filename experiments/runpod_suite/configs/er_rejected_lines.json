@@ -1,0 +1,8 @@
+{
+ "_comment": "0-based line numbers of data/er/query.smarts (619 lines, SIGMo pinned commit) left out of the E&R pattern set (616 remain): the queries that exp-005 sent to RDKit as unsupported by the compiler. Fixed in git; computed with this code's compile_v2 on 2026-12-20 (matches exp-005's 616 supported); confirmed for the paper.",
+ "lines": [
+  378,
+  390,
+  436
+ ]
+}

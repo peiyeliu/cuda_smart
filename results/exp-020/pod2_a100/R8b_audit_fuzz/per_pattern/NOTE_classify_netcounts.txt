@@ -1,0 +1,1 @@
+Superseded: this file used net hit counts (truth - fn + fp) for the classes; the classes overlapped and did not partition the FN patterns (fn_any 2,028 vs 11 + 73 + 1,937). Replaced by r8_classify.json (r8_classify.py at the commit named in NOTE_classify.txt), which partitions them from the separate fn and fp counts.

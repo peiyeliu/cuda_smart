@@ -1,0 +1,8 @@
+{"_comment": "ground truth made once on the CPU pod (make_truth.py): one job per dataset, with the largest pattern list used with it. Every other cell of stages.json is a column and row selection of one of these (truth_store.py finds it by the text of molecules and patterns; make_truth.py --cover checks that none is left over). Reproducers are tiny and included so that no GPU pod computes anything.",
+ "jobs": [
+  {"name": "chembl_full__n7605", "dataset": "chembl_full", "patterns": "n7605"},
+  {"name": "zinc_10m__union1155", "dataset": "zinc_10m", "patterns": "union1155"},
+  {"name": "er_114901__er616", "dataset": "er_114901", "patterns": "er616"},
+  {"name": "edge_100k__fuzz_100k", "dataset": "edge_100k", "patterns": "fuzz_100k"},
+  {"name": "reproducers__reproducers", "dataset": "reproducers", "patterns": "reproducers"}
+ ]}

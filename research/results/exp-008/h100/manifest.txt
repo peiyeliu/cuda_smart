@@ -1,5 +1,0 @@
-final=complete
-seconds_total=9075
-bundle_commit=1b6064b056115787bfd8ebd77601a47ff600f663
-arch=90
-nproc=224

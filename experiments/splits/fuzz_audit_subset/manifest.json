@@ -1,0 +1,15 @@
+{
+ "seed": 42,
+ "uniform_n": 10000,
+ "universe": 99983,
+ "disagreeing_in_universe": 2935,
+ "disagreeing_inside_uniform": 300,
+ "union_n": 12635,
+ "rule": "numpy default_rng(seed).choice(len(universe), n, replace=False) over the ascending exp-004 ids without the 17 excluded; union with the exp-004 nvMolKit-disagreeing ids; sorted ascending",
+ "disagree_source": "exp-004 fuzz_gpu_raw batch_*.json arms.nv.per_pattern keys (100 files)",
+ "sha256": {
+  "ids": "d451fbe4902cd24aaee56ddd1a015d7189deb7a9b145e6f56bebcf86b357826e",
+  "uniform_ids": "426a3656a5adbdf25b46dd7ef4b438fc92149b3bb5db6d3c86f0e133eb31d875",
+  "disagreeing_ids": "d2d2ac4ab15223bcd1bb0f5d543c14366d45e0c71d81b43f35047ef7abfaa9a4"
+ }
+}

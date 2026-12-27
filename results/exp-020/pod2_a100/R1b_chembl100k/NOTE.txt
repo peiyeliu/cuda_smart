@@ -1,0 +1,1 @@
+of record for rdkit_1t only (1 + 2: reps 0,1,2, interleaved with all arms on rc3); other arms of this folder not used (stopped 18:42Z by the watcher, <coordinator> ruling); the other 19 arms are in R1c_chembl100k_19arms

@@ -5,7 +5,7 @@
 
 Steps: download (pinned commit, SHA-256 checked; data/scripts/download_er.py) -> parse -> compile the catalog -> pack -> match -> RDKit ground truth
 (process pool, same machine) -> compare. Pairs the engine does not handle (3 unsupported patterns, step-budget escapes) are answered by RDKit, as in the paper.
-Expected output (deterministic): total hits 6,597,667 over 619 patterns; 0 FP / 0 FN. Timings are indicative (paper hardware: Core Ultra 9 275HX, WSL2)."""
+Expected output (deterministic): total hits 6,597,667 over 619 patterns; 0 FP / 0 FN. Timings are indicative (development machine: Core Ultra 9 275HX, WSL2)."""
 import argparse, os, sys, time, multiprocessing as mp
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "data", "scripts"))

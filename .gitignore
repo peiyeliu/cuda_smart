@@ -22,10 +22,6 @@ data/zinc/
 data/exp007/
 data/exp010/
 data/exp013/
-research/results/exp-007/catalogs/raw/
-research/results/exp-007/catalogs/pool.tsv
-research/results/exp-007/catalogs/drops.tsv
-research/results/exp-007/catalogs/catalog_K*.smarts
 experiments/exp-001/gt/
 # reproduction outputs
 repro/figures/out/

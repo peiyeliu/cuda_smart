@@ -1,0 +1,97 @@
+{
+ "stage": "R3",
+ "commit": "af9bef932baab87c3e984c78aff4f5da1da57997",
+ "config_sha256": "9e508ed57efbe6d99156f103bc44d47bb560a75f185c382b8632b5e72f93f208",
+ "config": {
+  "stage": "R3",
+  "cells": [
+   {
+    "id": "size_n7605",
+    "dataset": "chembl_full",
+    "patterns": "n7605",
+    "arms": [
+     "gpu_perpair",
+     "gpu_sharedpred",
+     "gpu_countfilter",
+     "gpu_trie",
+     "gpu_trieonly"
+    ],
+    "repeats": 5
+   }
+  ],
+  "dry_run": false,
+  "threads": 54,
+  "arms": "gpu_perpair,gpu_sharedpred",
+  "repeats": 1,
+  "tuned": {
+   "gpu_countfilter": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_perpair0": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_perpair0_base": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_perpair_base": {
+    "budget": 1000,
+    "warps": 8
+   },
+   "gpu_sharedpred": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_trie": {
+    "budget": 1000,
+    "warps": 16
+   },
+   "gpu_trieonly": {
+    "budget": 1000,
+    "warps": 16
+   }
+  },
+  "gpu": "RTX4090"
+ },
+ "system": {
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.14.10",
+  "time": "2026-12-21T12:25:15Z",
+  "cpu_model": "AMD EPYC 7702 64-Core Processor",
+  "vcpus": 256,
+  "core_budget": 54,
+  "gpu": [
+   "NVIDIA GeForce RTX 4090, 595.112.13, 24564 MiB, <pci>"
+  ]
+ },
+ "argv": [
+  "--pod",
+  "rtx4090",
+  "--stage",
+  "R3",
+  "--cells",
+  "size_n7605",
+  "--arms",
+  "gpu_perpair,gpu_sharedpred",
+  "--repeats",
+  "1",
+  "--out",
+  "/workspace/pods/pod1/out/trim/gate/R",
+  "--tuned",
+  "/workspace/pods/pod1/out/run1/tuned.json",
+  "--truth-dir",
+  "<pod-home>/pod1/truth",
+  "--data-dir",
+  "<pod-home>/pod1/data",
+  "--time-limit-s",
+  "3000",
+  "--trim-after-run"
+ ],
+ "inject_fault": null
+}

@@ -1,0 +1,22 @@
+w1a cold_w1a/h_G_w1a                           median   169.55  min   169.03  max   171.80  n=3
+w1a cold_w1a/h_CE_d2_w1a                       median   201.56  min   195.20  max   204.04  n=3
+w1a cold_w1a/h_P_w1a                           median  2268.72  min  2248.88  max  2288.56  n=2
+w1a cold_w1a_probe/h_L_w1a                     median   234.76  min   232.62  max   241.37  n=3
+w1a cold_w1a_probe/h_P_w1a                     median    89.97  min    87.12  max    98.45  n=3
+w1b cold_w1b/h_G_w1b                           median   181.18  min   180.22  max   182.15  n=2
+w1b cold_w1b/h_CE_d2_w1b                       median   192.56  min   192.40  max   192.72  n=2
+w1b cold_w1b/h_L_w1b                           median   625.32  min   625.32  max   625.32  n=1
+w1b cold_w1b_probe/h_L_w1b                     median    21.18  min    20.99  max    21.37  n=2
+w1b cold_w1b_probe/h_G_w1b                     median    24.88  min    24.88  max    24.88  n=1
+w1b cold_w1b_probe/h_CE_d2_w1b                 median    25.03  min    25.03  max    25.03  n=1
+w1b P (R4_cold_w1b_P) cold_w1b/h_P_w1b         median   882.96  min   882.96  max   882.96  n=1
+w1b P probe cold_w1b_probe/h_P_w1b             median    34.51  min    34.30  max    34.72  n=2
+medchem ratios: pool/GPU 13.38  pool/CPU engine 11.26  CPU engine/GPU 1.189
+rd_filters ratios: library/GPU 3.45  library/CPU engine 3.25  pool/GPU 4.87  CPU engine/GPU 1.063
+w2 probe h_L_w2       median of repeats>=1 72.44  (n=2)
+w2 probe h_P_w2       median of repeats>=1 123.62  (n=2)
+w2 probe h_CE_d2_w2   median of repeats>=1 46.74  (n=1)
+w2 probe h_G_w2       median of repeats>=1 49.52  (n=1)
+R4_cold_w1a_ph3 info.n_patterns [2458.0]
+R4_cold_w1b info.n_patterns [1251.0]
+R4_cold_w2 info.n_patterns [4860.0]

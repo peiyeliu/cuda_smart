@@ -11,10 +11,17 @@ BT = Chem.BondType
 BOND_ROW = {BT.SINGLE: 0, BT.DOUBLE: 1, BT.TRIPLE: 2, BT.AROMATIC: 3}
 ROW_RING = 5
 
-def size_class(m):
-    n = m.GetNumAtoms()
-    if any(a.GetIsotope() > 255 for a in m.GetAtoms()): return 0
-    return 1 if n <= 64 else (2 if n <= 128 else (4 if n <= 256 else 0))   # W=4: 129-256 atoms (exp-003)
+def size_class(m, oversized=False):
+    """words per molecule bit set: 1 (<=64 atoms), 2 (<=128), 4 (<=256), and with oversized=True also 8 (257-512) and 16 (513-1024; mode 13);
+    0 = not packable (RDKit)"""
+    return size_class_n(m.GetNumAtoms(), any(a.GetIsotope() > 255 for a in m.GetAtoms()), oversized)
+
+def size_class_n(n, big_isotope=False, oversized=False):
+    if big_isotope: return 0
+    if n <= 64: return 1
+    if n <= 128: return 2
+    if n <= 256: return 4      # W=4: 129-256 atoms (exp-003)
+    return (8 if n <= 512 else 16 if n <= 1024 else 0) if oversized else 0
 
 def atom_fields(m):
     """returns list of tuples (fields...) per atom using RDKit's own accessors (the same ones the SMARTS query functions use)."""

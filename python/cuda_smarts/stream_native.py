@@ -39,7 +39,7 @@ def _py_pack(m, items, blobs):
 def _pack_task(m, items, blobs=False, match=True):
     q = m._native_queries() if match and m.delegate == "native" and m.M else None
     try:
-        return pack_native.pack(items, m.threads, queries=q, rest=m.rdkit_patterns, blobs=blobs, other=m.extra_packed is not None)
+        return pack_native.pack(items, m.threads, queries=q, rest=m.rdkit_patterns, blobs=blobs, other=m.extra_packed is not None, oversized=getattr(m, "oversized", "rdkit") == "gpu")
     except TypeError:
         if not all(isinstance(x, str) for x in items):
             return _py_pack(m, items, blobs)

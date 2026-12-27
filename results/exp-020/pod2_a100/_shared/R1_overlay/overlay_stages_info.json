@@ -1,0 +1,11 @@
+{
+ "cells": [
+  "chembl100k",
+  "chemblfull",
+  "chembl100k_common",
+  "chemblfull_common",
+  "er"
+ ],
+ "bundle_stages_sha256": "648e0dc2e73cb392b4a01e80494b2e8b10832434470a8a8d03af6826ef23b18a",
+ "overlay_sha256": "5ee5f8c00ba6f1a24108e10aa5918e46d418e03a61bd8c2a932542b6ec0f652c"
+}

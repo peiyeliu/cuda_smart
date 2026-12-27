@@ -1,0 +1,8 @@
+Nothing to sync.
+commit d7b4bb70b94e328f10f766c6fdb7facbad7935a2
+c5fbfdc49aeb3fa89b6c61fe163c68ffe5cbe13d6b9b5c790c122f01ef56a581  /workspace/pods/pod4/bundle_s2b/MANIFEST.json
+verify: OK
+[ ok ] core budget 28 (affinity and cgroup quota)
+tests skipped (SKIP_TESTS=1); build only
+gpu lib ok
+DONE_s2b

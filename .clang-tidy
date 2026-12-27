@@ -5,4 +5,4 @@ Checks: >
   performance-*,
   readability-*
 WarningsAsErrors: ''
-HeaderFilterRegex: 'src/.*'
+HeaderFilterRegex: 'csrc/.*'

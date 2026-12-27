@@ -1,0 +1,119 @@
+{
+ "pod": "<removed: cost statement>",
+ "first_host_deleted": "<pod>",
+ "truth": {
+  "reproducers__reproducers": {
+   "molecules": 48,
+   "patterns": 48,
+   "pairs": 600,
+   "sha256": "62d6982613b2e3b5089715f2c482ba844b3d624bd15a9aa2c175f64d1362b130",
+   "code": "3c75d01c"
+  },
+  "er_114901__er616": {
+   "molecules": 114901,
+   "patterns": 616,
+   "pairs": 6472063,
+   "code": "3c75d01c"
+  },
+  "chembl_full__n7605": {
+   "molecules": 2854800,
+   "patterns": 7605,
+   "pairs": 935896879,
+   "sha256": "508797b04c8e77996ca969047ca2edd12c1e62943e07a0549bd99a8b76de04a4",
+   "code": "3c75d01c",
+   "parts": 29
+  },
+  "zinc_10m__union1155": {
+   "molecules": 10000000,
+   "patterns": 1155,
+   "pairs": 51744860,
+   "sha256": "66538b543d2670991117ef09ccb5e41de0246b953bd5d103099a9772abc827f8",
+   "code": "3c75d01c",
+   "parts": 100
+  },
+  "edge_100k__fuzz_100k": {
+   "molecules": 99999,
+   "patterns": 99983,
+   "pairs": 437566642,
+   "sha256": "2fcafa5fa65e75108b44b746ed0f1301497e2b29e1342146b32984b848529690",
+   "code": "e1496f11 (rc2)",
+   "parts": 10
+  }
+ },
+ "projection_20k_seed42": {
+  "chembl_n7605": {
+   "n_total": 2854800,
+   "n_patterns": 7605,
+   "n_sample": 20000,
+   "seconds": 47.96478056907654,
+   "rc": 0,
+   "projected_hours": 1.9018035495638848
+  },
+  "zinc_union1155": {
+   "n_total": 10000000,
+   "n_patterns": 1155,
+   "n_sample": 20000,
+   "seconds": 5.739229202270508,
+   "rc": 0,
+   "projected_hours": 0.797115166982015
+  },
+  "er616": {
+   "n_total": 114901,
+   "n_patterns": 616,
+   "n_sample": 20000,
+   "seconds": 3.870243549346924,
+   "rc": 0,
+   "projected_hours": 0.006176317417548763
+  },
+  "fuzz_rc2": {
+   "n_total": 99999,
+   "n_patterns": 99983,
+   "n_sample": 20000,
+   "seconds": 755.2049825191498,
+   "rc": 0,
+   "projected_hours": 1.0488853200962842
+  }
+ },
+ "fuzz_rc1_sample_killed": "100,000 patterns x 20,000 molecules: no result after about 45 min (17 pathological patterns), killed",
+ "fullsize": {
+  "ok": true,
+  "peak_gb": 92.19472885131836,
+  "recommended_min_mem_gb": 124,
+  "cells": {
+   "R3:size_n7605": {
+    "truth_pairs": 935896879,
+    "result_pairs": 935896879,
+    "load_truth_s": 155.5527526079677,
+    "steps": {
+     "join_blocks": 0.8,
+     "warmup_full_sha": 53.7,
+     "repeat_fingerprint": 10.4
+    },
+    "peak_gb": 92.18827056884766
+   },
+   "R6:rounds_chembl": {
+    "truth_pairs": 935896879,
+    "result_pairs": 1422654626,
+    "load_truth_s": 154.8656630080659,
+    "steps": {
+     "join_blocks": 1.0,
+     "warmup_full_sha": 127.6,
+     "repeat_fingerprint": 15.2
+    },
+    "peak_gb": 92.19472885131836
+   }
+  }
+ },
+ "checks": {
+  "cover_check_selection": "exit 0, 13 cells, each selection equals a direct RDKit run",
+  "r6_chembl_manifest": "matches",
+  "r6_zinc_manifest": "matches",
+  "split_info": "exit 0"
+ },
+ "tests_cpu": {
+  "passed": 187,
+  "failed": 2,
+  "skipped": 10,
+  "deselected": 1
+ }
+}

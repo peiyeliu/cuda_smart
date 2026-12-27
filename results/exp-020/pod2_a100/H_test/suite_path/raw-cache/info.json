@@ -1,0 +1,18 @@
+{
+ "version": "0.8.0",
+ "build_s": 0.0,
+ "query_s": 0.7403413876891136,
+ "build": "raw API: conversion inside the matching, not separable",
+ "match_s": 0.9902217048220336,
+ "n_answered": 3,
+ "n_rejected": 0,
+ "api": "raw",
+ "algorithm": "dfs",
+ "batch": 16384,
+ "probe_cached": false,
+ "probe_s": 0.7401347202248871,
+ "mol_cache": "hit",
+ "mols_s": 0.5370674231089652,
+ "threads_seen": 258,
+ "cpus_visible": 255
+}

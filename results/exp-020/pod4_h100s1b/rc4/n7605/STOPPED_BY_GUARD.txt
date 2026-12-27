@@ -1,0 +1,1 @@
+five arms in default mode: anon after each warm-up 82.7, 124.4, 166.1, 207.8 GiB (+41.5 per arm kept), fifth arm pushed it to 226.3 GiB > sampler stop 0.96 L = 224 GiB; sampler killed the stage (exit 137) at about 20:33Z. Guard 0.90 L = 210 GiB reached at 4 arms (88.9%). 4 warm-up rows exact, no repeats done. NOT A RESULT.
